@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Permainan Bola Besar — Bola Voli | Buku PJOK | Diego Armando Fajri</title>
+<meta name="description" content="Materi Pertemuan 3: Bola voli — servis, passing bawah, passing atas, dan permainan sederhana. Dilengkapi uji formatif interaktif.">
+<style>
+  :root{
+    --navy:#123c6e; --blue:#1e6fd9; --sky:#eaf3fd; --yellow:#ffd54a;
+    --green:#3fae4a; --orange:#f59e0b; --red:#e11d48; --ink:#1c2b3a; --muted:#5b6b7c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.7}
+  a{text-decoration:none;color:var(--blue)}
+  .container{width:min(960px,94%);margin-inline:auto}
+  img{max-width:100%}
+
+  /* NAVBAR */
+  .navbar{position:fixed;inset:0 0 auto 0;z-index:1000;background:linear-gradient(90deg,var(--navy),var(--blue));box-shadow:0 3px 14px rgba(0,0,0,.25)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+  .brand{color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+  .brand span{background:var(--yellow);color:var(--navy);padding:2px 8px;border-radius:6px;font-size:.75rem}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{color:#dce9fb;font-size:.85rem;font-weight:600;padding:7px 11px;border-radius:8px;transition:.2s}
+  .nav-links a:hover{background:rgba(255,255,255,.15);color:#fff}
+  .nav-links a.nav-resp{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff}
+
+  /* HERO BAB */
+  .chapter-hero{background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--green));color:#fff;padding:130px 0 56px;text-align:center}
+  .chapter-badge{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:6px 18px;border-radius:999px;letter-spacing:1px;font-size:.85rem;margin-bottom:14px}
+  .chapter-hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15}
+  .chapter-hero p{max-width:680px;margin:14px auto 26px;color:#e6f0fb}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 22px;border-radius:12px;transition:.25s;font-size:.92rem;cursor:pointer;border:none}
+  .btn-primary{background:var(--yellow);color:var(--navy)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-gray{background:#64748b;color:#fff}
+
+  /* KONTEN */
+  .content{padding:50px 0 10px}
+  h2.sec{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--yellow)}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--blue);font-size:1.18rem;margin:26px 0 10px}
+  h4{color:var(--navy);font-size:1.02rem;margin:20px 0 8px}
+  .content p{margin-bottom:14px;text-align:justify}
+  .content ul,.content ol{margin:0 0 16px 26px}
+  .content li{margin-bottom:6px}
+
+  .box{border-radius:14px;padding:20px 24px;margin:22px 0;box-shadow:0 6px 16px rgba(18,60,110,.08)}
+  .box h4{margin-top:0}
+  .box.key{background:#fff8e1;border-left:6px solid var(--yellow)}
+  .box.case{background:var(--sky);border-left:6px solid var(--blue)}
+  .box.reflect{background:#eaf9ec;border-left:6px solid var(--green)}
+  .box.tips{background:#eef4ff;border-left:6px solid #60a5fa}
+  .box.warn{background:#fdeef2;border-left:6px solid var(--red)}
+  .box.ref{background:#f1f5f9;border-left:6px solid #64748b}
+  .box p:last-child{margin-bottom:0}
+
+  .table-wrap{overflow-x:auto;margin:20px 0;border-radius:12px;box-shadow:0 6px 16px rgba(18,60,110,.1)}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;min-width:560px}
+  th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px}
+  td{padding:11px 14px;border-bottom:1px solid #e8eef5;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fafd}
+  tr:last-child td{border-bottom:none}
+
+  .video-box{background:linear-gradient(135deg,#0b2a4d,var(--navy));color:#fff;border-radius:16px;padding:28px;text-align:center;margin:26px 0;border:2px dashed rgba(255,213,74,.5)}
+  .video-box .play{font-size:2.4rem}
+  .video-box h4{color:var(--yellow);margin:8px 0 6px}
+  .video-box p{color:#c9d9ec;font-size:.9rem;margin:0}
+  .video-box small{color:#9db8dd}
+
+  .nav-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:40px 0 10px}
+
+  /* UJI FORMATIF */
+  .quiz-section{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(18,60,110,.12);padding:34px;margin:56px 0;border-top:8px solid var(--green)}
+  .quiz-section h2{color:var(--navy);font-size:1.5rem;margin-bottom:6px}
+  .quiz-meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 26px}
+  .chip{background:var(--sky);color:var(--navy);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px}
+  fieldset{border:2px solid #dbe7f3;border-radius:14px;padding:20px;margin-bottom:24px}
+  legend{font-weight:800;color:var(--navy);padding:0 10px;font-size:1.02rem}
+  .q{margin-bottom:18px;padding-bottom:14px;border-bottom:1px dashed #dbe7f3}
+  .q:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .q-text{font-weight:700;margin-bottom:8px}
+  .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:var(--sky)}
+  .opt input{margin-right:10px}
+  textarea{width:100%;min-height:90px;border:2px solid #dbe7f3;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+  textarea:focus,input:focus,select:focus{outline:none;border-color:var(--blue)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{font-weight:700;font-size:.88rem;color:var(--navy);display:block;margin-bottom:4px}
+  input[type=text],input[type=number],input[type=date],select{width:100%;border:2px solid #dbe7f3;border-radius:10px;padding:10px 12px;font:inherit}
+  .req{color:var(--red)}
+  .score-panel{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:16px;padding:26px;text-align:center;margin:26px 0}
+  .score-panel .big{font-size:3.2rem;font-weight:900;color:var(--yellow);line-height:1}
+  .score-panel .breakdown{margin-top:8px;font-size:.95rem;color:#dce9fb}
+  .score-panel .pred{display:inline-block;margin-top:10px;background:var(--green);padding:6px 18px;border-radius:999px;font-weight:800}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  #statusMsg{margin-top:16px;text-align:center;font-weight:700;min-height:24px}
+  #statusMsg.ok{color:var(--green)} #statusMsg.err{color:var(--red)} #statusMsg.wait{color:var(--orange)}
+
+  footer{background:#0b2a4d;color:#c9d9ec;text-align:center;padding:28px 0;font-size:.88rem;margin-top:60px}
+  footer a{color:var(--yellow)}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.quiz-section{padding:20px}}
+
+  /* PRINT (UNDUH PDF) */
+  @media print{
+    .navbar,.hero-actions,.nav-bottom,.quiz-actions,.no-print,.video-box{display:none!important}
+    .chapter-hero{background:#fff;color:#000;padding:20px 0}
+    .chapter-hero p,.chapter-badge{color:#000}
+    .quiz-section{box-shadow:none;border:none;padding:0}
+    body{background:#fff}
+    .box{box-shadow:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================================================================
+     📌 CATATAN FORMSUBMIT.CO:
+     1. Aktivasi sudah dilakukan melalui submisi pertama (1.html).
+        Semua jawaban Pertemuan 3 langsung masuk sebagai email baru.
+     2. Email dikirim dengan _template=table → rapi berbasis tabel.
+     3. Ganti "index.html" di bawah jika nama file landing Anda
+        "Index.html" (huruf kapital) dan hosting Anda case-sensitive.
+================================================================ -->
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">🏅 PJOK <span>Pertemuan 3</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener" class="nav-resp">💬 Respon Pembaca</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="chapter-hero">
+  <div class="container">
+    <span class="chapter-badge">🏐 PERTEMUAN 3 • BAB 2</span>
+    <h1>Permainan Bola Besar: Bola Voli</h1>
+    <p>Menguasai teknik dasar <strong>servis</strong>, <strong>passing bawah</strong>, <strong>passing atas</strong>, dan penerapannya dalam <strong>permainan sederhana</strong> untuk membangun fondasi bermain voli yang efektif dan sportif.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="index.html#toc">← Kembali ke Daftar Bab</a>
+      <a class="btn btn-ghost" href="#sub1">Mulai Membaca ↓</a>
+      <a class="btn btn-green" href="#uji">📋 Ke Uji Formatif</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MATERI ================= -->
+<main class="container content">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Bola voli adalah olahraga beregu yang dimainkan oleh dua tim yang dipisahkan oleh sebuah net. Setiap tim berusaha memukul bola melewati net agar jatuh di lapangan lawan, sekaligus mencegah bola jatuh di lapangannya sendiri. Dibandingkan sepak bola atau basket, bola voli memiliki karakteristik unik: <strong>setiap pemain menyentuh bola maksimal satu kali secara berurutan</strong> (kecuali blok), dan bola tidak boleh ditahan atau dilempar — harus dipukul. Aturan ini menuntut kerja sama tim yang sangat tinggi; tidak ada pemain yang bisa "mendominasi bola" seperti dribbling di sepak bola.</p>
+<p>Di Indonesia, bola voli adalah salah satu olahraga paling populer setelah sepak bola — dimainkan di lapangan sekolah, pantai, hingga turnamen resmi seperti Proliga. Voli pantai bahkan telah menjadi cabang olahraga yang dipertandingkan di Olimpiade. Kabar baiknya, voli adalah olahraga yang <strong>relatif aman</strong> karena tidak ada kontak fisik langsung antar pemain (dipisahkan net), sehingga cocok untuk pembelajaran di sekolah.</p>
+<p>Pertemuan 3 ini mengupas tiga teknik paling fundamental dalam bola voli: <strong>servis</strong> (pembuka rally), <strong>passing bawah</strong> (fondasi penerimaan bola), dan <strong>passing atas</strong> (fondasi pengumpanan). Ketiganya adalah "huruf, kata, dan kalimat" dalam bahasa bola voli — dikuasai satu per satu, lalu dirangkai menjadi permainan yang utuh (PBVSI, 2020).</p>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><strong>Servis:</strong> Pukulan pertama untuk memulai rally. Bola dipukul dari belakang garis servis agar melewati net dan jatuh di lapangan lawan.</p>
+  <p><strong>Passing Bawah (Bump/Forearm Pass):</strong> Teknik menerima bola rendah menggunakan kedua lengan bawah yang dirapatkan. Fondasi penerimaan servis dan smash lawan.</p>
+  <p><strong>Passing Atas (Set/Overhead Pass):</strong> Teknik mengumpan bola menggunakan ujung jari di atas kepala. Fondasi pengumpanan untuk smash.</p>
+  <p><strong>Permainan Sederhana:</strong> Modifikasi aturan voli standar (misal: 3 sentuhan wajib, lapangan diperkecil) untuk pembelajaran di sekolah.</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: Tim yang Selalu Gagal di Servis</h4>
+  <p>Sebuah tim voli SMP sering kalah bukan karena kurang jago smash, tetapi karena <strong>servisnya sering keluar atau menyangkut net</strong>. Setiap kali servis gagal, lawan langsung dapat poin tanpa perlu bermain. Guru PJOK lalu mengalokasikan 15 menit pertama setiap latihan khusus untuk latihan servis: servis bawah untuk pemula, servis atas untuk yang sudah mahir. Setelah 4 minggu, tingkat keberhasilan servis meningkat dari 40% menjadi 85%, dan tim mulai menang lebih sering.</p>
+  <p><strong>Pembelajaran:</strong> Servis adalah "pintu gerbang" setiap rally. Servis yang buruk = poin gratis untuk lawan. Kuasai servis, kuasai permainan.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Konteks Indonesia</h4>
+  <p>Tidak semua sekolah memiliki lapangan voli standar dengan net yang layak. Jangan khawatir — teknik dasar voli bisa dilatih di mana saja: passing bawah ke dinding, passing atas berpasangan di halaman sempit, servis ke target yang digambar di dinding. Voli pantai juga bisa menjadi alternatif menyenangkan di daerah pesisir. Yang penting: pahami prinsip tekniknya, latih dengan konsisten, dan nikmati permainannya.</p>
+</div>
+
+<!-- 3.1 -->
+<h2 class="sec" id="sub1">3.1 Hakikat dan Fakta Dasar Permainan Bola Voli</h2>
+<p>Bola voli diciptakan pada tahun <strong>1895</strong> oleh <strong>William G. Morgan</strong>, seorang instruktur pendidikan jasmani di YMCA, Holyoke, Massachusetts, Amerika Serikat. Morgan menciptakan permainan ini sebagai alternatif basket yang lebih ringan untuk anggota YMCA yang lebih tua. Awalnya disebut "Mintonette", permainan ini kemudian dinamai "Volleyball" karena karakteristiknya yang memukul bola bolak-balik (volley) di atas net.</p>
+<p>Di Indonesia, bola voli masuk pada masa penjajahan Belanda dan berkembang pesat setelah kemerdekaan. <strong>PBVSI (Persatuan Bola Voli Seluruh Indonesia)</strong> didirikan pada 22 Januari 1955 di Jakarta, dan menjadi induk organisasi resmi yang menaungi perkembangan voli di tanah air.</p>
+
+<h3>3.1.1 Fakta dan Spesifikasi Dasar</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Komponen</th><th>Spesifikasi (FIVB/PBVSI)</th></tr>
+  <tr><td>Lapangan</td><td>Panjang 18 m × Lebar 9 m (dibagi dua oleh net)</td></tr>
+  <tr><td>Net</td><td>Tinggi 2,43 m (putra) / 2,24 m (putri); lebar 1 m, panjang 9,5–10 m</td></tr>
+  <tr><td>Bola</td><td>Keliling 65–67 cm; berat 260–280 g; tekanan 0,30–0,325 kg/cm²</td></tr>
+  <tr><td>Pemain</td><td>6 orang per tim di lapangan; maksimal 6 pemain cadangan</td></tr>
+  <tr><td>Sistem Skor</td><td>Rally point system; 25 poin per set (menang selisih 2); 5 set (best of five)</td></tr>
+  <tr><td>Rotasi</td><td>Tim berotasi searah jarum jam setiap kali mendapat servis</td></tr>
+  <tr><td>Sentuhan</td><td>Maksimal 3 sentuhan per tim sebelum bola kembali ke lawan (blok tidak dihitung)</td></tr>
+  <tr><td>Induk organisasi</td><td>Dunia: <strong>FIVB</strong> (berdiri 1947) • Indonesia: <strong>PBVSI</strong> (berdiri 22 Januari 1955)</td></tr>
+</table>
+</div>
+
+<h3>3.1.2 Bola Voli sebagai Keterampilan Terbuka (Open Skill)</h3>
+<p>Seperti sepak bola, bola voli adalah <strong>open skill</strong> — lingkungan berubah terus (arah bola, posisi lawan, posisi teman), sehingga pemain harus <em>mengambil keputusan sambil bergerak</em>. Namun, voli memiliki kekhususan: <strong>setiap pemain hanya boleh menyentuh bola satu kali secara berurutan</strong>, sehingga kerja sama tim dan komunikasi menjadi lebih krusial. Pemain harus selalu siap menerima bola, mengumpan, atau menyerang — seringkali dalam hitungan detik.</p>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Teknik Dasar Bola Voli — Servis, Passing Bawah, Passing Atas</h4>
+  <p>Demonstrasi lengkap tiga teknik fundamental dengan sudut pandang lambat.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 3.2 -->
+<h2 class="sec">3.2 Teknik Dasar Servis</h2>
+<p>Servis adalah <strong>pukulan pertama yang memulai rally</strong>. Bola dipukul dari belakang garis servis (garis belakang lapangan) agar melewati net dan jatuh di lapangan lawan. Servis yang baik adalah servis yang <strong>sulit diterima lawan</strong> — bisa dengan penempatan di sudut lapangan, kecepatan tinggi, atau putaran bola yang tidak terduga.</p>
+
+<h3>3.2.1 Jenis-Jenis Servis</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Jenis Servis</th><th>Teknik</th><th>Karakteristik</th><th>Kapan Digunakan</th></tr>
+  <tr><td><strong>Servis Bawah (Underhand Serve)</strong></td><td>Bola dipegang satu tangan, dipukul dengan tangan lain dari bawah ke atas</td><td>Mudah dipelajari, akurasi tinggi, kecepatan rendah</td><td>Pemula, pembelajaran di sekolah</td></tr>
+  <tr><td><strong>Servis Atas (Overhand Serve)</strong></td><td>Bola dilambungkan, dipukul dengan telapak tangan di atas kepala</td><td>Kecepatan sedang-tinggi, akurasi baik</td><td>Pemain menengah, kompetisi sekolah</td></tr>
+  <tr><td><strong>Servis Mengapung (Float Serve)</strong></td><td>Servis atas dengan pukulan tanpa putaran (bola "mengapung")</td><td>Bola bergerak tidak terduga, sulit diterima</td><td>Pemain mahir, kompetisi</td></tr>
+  <tr><td><strong>Servis Lompat (Jump Serve)</strong></td><td>Servis atas dengan awalan lompatan</td><td>Kecepatan sangat tinggi, agresif</td><td>Pemain profesional, kompetisi tinggi</td></tr>
+</table>
+</div>
+
+<h3>3.2.2 Teknik Servis Bawah (Untuk Pemula)</h3>
+<ol>
+  <li><strong>Sikap awal:</strong> Berdiri menghadap net, kaki kiri di depan (untuk pemain tangan kanan), kaki kanan di belakang. Lutut sedikit ditekuk.</li>
+  <li><strong>Pegangan bola:</strong> Bola dipegang dengan tangan kiri (non-dominan) di depan badan, setinggi pinggang.</li>
+  <li><strong>Ayunan:</strong> Tangan kanan (dominan) diayun dari belakang ke depan, lengan lurus.</li>
+  <li><strong>Perkenaan:</strong> Pukul bola dengan <strong>bagian bawah telapak tangan</strong> (tumit tangan) atau kepalan tangan. Bola dipukul dari bawah ke atas.</li>
+  <li><strong>Gerakan lanjutan:</strong> Tangan mengikuti arah bola ke depan-atas. Berat badan pindah dari kaki belakang ke kaki depan.</li>
+</ol>
+
+<h3>3.2.3 Teknik Servis Atas (Untuk Pemain Menengah)</h3>
+<ol>
+  <li><strong>Sikap awal:</strong> Berdiri menghadap net, kaki kiri di depan (untuk pemain tangan kanan).</li>
+  <li><strong>Lambungan bola:</strong> Bola dilambungkan dengan tangan kiri ke atas kepala, ± 1 meter di atas kepala.</li>
+  <li><strong>Ayunan:</strong> Tangan kanan ditarik ke belakang, siku ditekuk, telapak tangan menghadap depan.</li>
+  <li><strong>Perkenaan:</strong> Pukul bola dengan <strong>telapak tangan</strong> di bagian atas bola. Pukulan harus tegas dan cepat.</li>
+  <li><strong>Gerakan lanjutan:</strong> Tangan mengikuti arah bola ke depan. Berat badan pindah ke depan.</li>
+</ol>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan Umum Servis</h4>
+  <ul>
+    <li><strong>Servis bawah:</strong> Bola dipukul dengan jari (bukan telapak tangan) → bola tidak melambung.</li>
+    <li><strong>Servis bawah:</strong> Kaki tidak bergerak → tenaga tidak maksimal.</li>
+    <li><strong>Servis atas:</strong> Lambungan bola terlalu rendah/tinggi → timing berantakan.</li>
+    <li><strong>Servis atas:</strong> Pukulan dengan jari (bukan telapak) → bola tidak kencang.</li>
+    <li><strong>Keduanya:</strong> Bola dipukul setelah turun → bola menyangkut net.</li>
+    <li><strong>Keduanya:</strong> Tidak melihat target → bola keluar lapangan.</li>
+  </ul>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Mandiri: Servis ke Target</h4>
+  <ol>
+    <li>Gambar 3 target di dinding (kiri, tengah, kanan) setinggi 2 meter.</li>
+    <li>Lakukan servis bawah/atas ke target dari jarak 3 meter. Tingkatkan jarak secara bertahap.</li>
+    <li>Target: 7 dari 10 servis harus mengenai target. Jika belum, ulangi dengan jarak lebih dekat.</li>
+    <li>Variasi: servis ke sudut kiri, sudut kanan, dan tengah lapangan lawan.</li>
+  </ol>
+</div>
+
+<!-- 3.3 -->
+<h2 class="sec">3.3 Teknik Dasar Passing Bawah (Bump/Forearm Pass)</h2>
+<p>Passing bawah adalah <strong>teknik menerima bola rendah menggunakan kedua lengan bawah yang dirapatkan</strong>. Ini adalah teknik paling fundamental dalam bola voli — digunakan untuk menerima servis, menerima smash lawan, dan mengoper bola rendah. Penguasaan passing bawah yang baik adalah fondasi untuk semua teknik voli lainnya.</p>
+
+<h3>3.3.1 Teknik Passing Bawah yang Benar</h3>
+<ol>
+  <li><strong>Sikap awal:</strong> Berdiri dengan kaki selebar bahu, lutut ditekuk, badan condong ke depan, berat badan di ujung kaki.</li>
+  <li><strong>Posisi tangan:</strong> Kedua tangan dirapatkan, ibu jari sejajar, telapak tangan menghadap ke atas. Lengan bawah membentuk "platform" yang datar.</li>
+  <li><strong>Posisi tubuh:</strong> Bergerak ke arah bola, posisikan badan di bawah bola. Lengan diarahkan ke target (bukan ke atas).</li>
+  <li><strong>Perkenaan:</strong> Bola mengenai <strong>lengan bawah</strong> (bukan telapak tangan), tepat di atas pergelangan tangan. Kontak singkat, bukan ditahan.</li>
+  <li><strong>Gerakan:</strong> Lengan diayun dari bahu (bukan dari siku), mengikuti arah bola ke target. Kaki mendorong badan ke arah target.</li>
+  <li><strong>Posisi akhir:</strong> Kembali ke sikap siap, tangan di depan badan.</li>
+</ol>
+
+<h3>3.3.2 Prinsip Penting Passing Bawah</h3>
+<ul>
+  <li><strong>"Platform" datar:</strong> Lengan bawah harus membentuk permukaan datar untuk memantulkan bola dengan akurat.</li>
+  <li><strong>Gerak dari bahu, bukan siku:</strong> Ayunan dari bahu memberikan kontrol dan kekuatan yang lebih baik.</li>
+  <li><strong>Posisi di bawah bola:</strong> Bergerak ke arah bola, jangan menunggu bola datang. Posisikan badan di bawah bola.</li>
+  <li><strong>Arahkan ke target:</strong> Lengan diarahkan ke pengumpan (setter), bukan ke atas.</li>
+  <li><strong>Kontak singkat:</strong> Bola dipantulkan, bukan ditahan atau dilempar.</li>
+</ul>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: Passing Bawah yang "Lempar"</h4>
+  <p>Seorang siswa sering melakukan passing bawah dengan cara "melempar" bola menggunakan telapak tangan, bukan memantulkan dengan lengan bawah. Akibatnya, bola sering melambung tidak terkontrol dan sulit diumpan. Guru PJOK lalu melatihnya dengan drill: passing bawah ke dinding dari jarak 1 meter, fokus pada kontak lengan bawah dan ayunan dari bahu. Setelah 2 minggu, passingnya menjadi lebih terkontrol dan akurat.</p>
+  <p><strong>Pembelajaran:</strong> Passing bawah adalah <em>pantulan</em>, bukan <em>lemparan</em>. Kontak harus singkat, lengan bawah datar, dan gerakan dari bahu.</p>
+</div>
+
+<!-- 3.4 -->
+<h2 class="sec">3.4 Teknik Dasar Passing Atas (Set/Overhead Pass)</h2>
+<p>Passing atas adalah <strong>teknik mengumpan bola menggunakan ujung jari di atas kepala</strong>. Ini adalah teknik pengumpanan utama dalam bola voli — digunakan untuk menyiapkan bola agar bisa di-smash oleh penyerang. Passing atas yang baik menghasilkan bola yang <strong>tinggi, stabil, dan tepat di posisi penyerang</strong>.</p>
+
+<h3>3.4.1 Teknik Passing Atas yang Benar</h3>
+<ol>
+  <li><strong>Sikap awal:</strong> Berdiri dengan kaki selebar bahu, lutut ditekuk, badan condong ke depan.</li>
+  <li><strong>Posisi tangan:</strong> Kedua tangan diangkat di atas dahi, jari-jari terbuka membentuk "mangkuk". Ibu jari dan telunjuk membentuk segitiga/berlian.</li>
+  <li><strong>Posisi tubuh:</strong> Bergerak ke arah bola, posisikan badan di bawah bola. Bola berada di atas dahi.</li>
+  <li><strong>Perkenaan:</strong> Bola mengenai <strong>ujung jari</strong> (bukan telapak tangan). Jari-jari sedikit melengkung, kontak dengan bantalan jari.</li>
+  <li><strong>Gerakan:</strong> Jari-jari dan pergelangan tangan mendorong bola ke atas dan ke depan. Lutut diluruskan untuk menambah tenaga.</li>
+  <li><strong>Posisi akhir:</strong> Tangan mengikuti arah bola, kembali ke sikap siap.</li>
+</ol>
+
+<h3>3.4.2 Prinsip Penting Passing Atas</h3>
+<ul>
+  <li><strong>"Mangkuk" jari:</strong> Jari-jari terbuka dan melengkung membentuk mangkuk untuk mengontrol bola.</li>
+  <li><strong>Kontak dengan ujung jari:</strong> Bola mengenai bantalan jari, bukan telapak tangan.</li>
+  <li><strong>Posisi di bawah bola:</strong> Bergerak ke arah bola, posisikan badan di bawah bola.</li>
+  <li><strong>Dorong, bukan pukul:</strong> Bola didorong dengan jari dan pergelangan tangan, bukan dipukul.</li>
+  <li><strong>Arahkan ke penyerang:</strong> Bola diumpan ke posisi penyerang (biasanya di depan net, tinggi 2-3 meter).</li>
+</ul>
+
+<div class="table-wrap">
+<table>
+  <tr><th>Aspek</th><th>Passing Bawah</th><th>Passing Atas</th></tr>
+  <tr><td>Posisi bola</td><td>Rendah (di bawah pinggang)</td><td>Tinggi (di atas kepala)</td></tr>
+  <tr><td>Bagian tubuh</td><td>Lengan bawah (platform)</td><td>Ujung jari (mangkuk)</td></tr>
+  <tr><td>Fungsi utama</td><td>Menerima servis/smash</td><td>Mengumpan untuk smash</td></tr>
+  <tr><td>Kontrol</td><td>Lebih sulit, butuh latihan</td><td>Lebih mudah, lebih akurat</td></tr>
+  <tr><td>Kapan digunakan</td><td>Bola rendah, cepat, keras</td><td>Bola tinggi, lambat, terkontrol</td></tr>
+</table>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: Umpan yang Selalu "Terlalu Rendah"</h4>
+  <p>Seorang pengumpan (setter) sering mengumpan bola terlalu rendah, sehingga penyerang sulit melakukan smash. Analisis guru: ia melakukan passing atas dengan siku terlalu rendah dan tidak menggunakan dorongan kaki. Latihan diperbaiki: passing atas dengan fokus pada posisi tangan di atas dahi, siku tinggi, dan dorongan kaki saat mengumpan. Setelah 3 minggu, umpannya menjadi lebih tinggi dan penyerang bisa smash dengan nyaman.</p>
+  <p><strong>Pembelajaran:</strong> Passing atas bukan hanya tentang tangan — kaki dan badan juga berkontribusi. Dorongan kaki menambah tinggi dan kekuatan umpan.</p>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Mandiri: Passing ke Dinding</h4>
+  <ol>
+    <li><strong>Passing bawah ke dinding:</strong> Berdiri 1 meter dari dinding, passing bawah ke dinding, tangkap bola yang memantul. Ulangi 50 kali.</li>
+    <li><strong>Passing atas ke dinding:</strong> Berdiri 1 meter dari dinding, passing atas ke dinding, tangkap bola yang memantul. Ulangi 50 kali.</li>
+    <li><strong>Passing bawah-atas bergantian:</strong> Satu passing bawah, satu passing atas, bergantian. 30 repetisi.</li>
+    <li><strong>Passing berpasangan:</strong> Dengan teman, passing bawah dan atas bergantian. Target: 20 kali tanpa bola jatuh.</li>
+  </ol>
+</div>
+
+<!-- 3.5 -->
+<h2 class="sec">3.5 Permainan Sederhana Bola Voli</h2>
+<p>Setelah menguasai teknik dasar, siswa siap bermain voli. Namun, untuk pembelajaran di sekolah, aturan standar FIVB (6 pemain, 3 sentuhan, rotasi) seringkali terlalu kompleks. <strong>Permainan sederhana</strong> adalah modifikasi aturan yang disesuaikan dengan level pemain, agar siswa bisa bermain dengan menyenangkan sambil terus melatih teknik.</p>
+
+<h3>3.5.1 Modifikasi untuk Pembelajaran</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Aspek</th><th>Aturan Standar (FIVB)</th><th>Modifikasi Sekolah</th></tr>
+  <tr><td>Jumlah pemain</td><td>6 vs 6</td><td>4 vs 4 atau 3 vs 3 (lapangan diperkecil)</td></tr>
+  <tr><td>Sentuhan</td><td>Maksimal 3 sentuhan</td><td>Maksimal 3 sentuhan <strong>wajib</strong> (latihan kerja sama)</td></tr>
+  <tr><td>Rotasi</td><td>Rotasi searah jarum jam</td><td>Tanpa rotasi (posisi tetap) untuk pemula</td></tr>
+  <tr><td>Skor</td><td>25 poin per set</td><td>15 poin per set (lebih cepat selesai)</td></tr>
+  <tr><td>Servis</td><td>Servis atas/bawah bebas</td><td>Servis bawah wajib untuk pemula</td></tr>
+  <tr><td>Net</td><td>2,43 m / 2,24 m</td><td>Net lebih rendah (2 meter) untuk pemula</td></tr>
+</table>
+</div>
+
+<h3>3.5.2 Formasi Dasar (4 vs 4)</h3>
+<p>Untuk permainan 4 vs 4, formasi sederhana adalah:</p>
+<ul>
+  <li><strong>2 pemain depan:</strong> Bertugas di dekat net (blok dan smash).</li>
+  <li><strong>2 pemain belakang:</strong> Bertugas di belakang (passing bawah dan pertahanan).</li>
+</ul>
+<p>Setiap kali tim mendapat servis, pemain berotasi searah jarum jam. Ini memastikan semua pemain belajar semua posisi.</p>
+
+<h3>3.5.3 Aturan Permainan Sederhana</h3>
+<ol>
+  <li>Tim yang mendapat poin berhak melakukan servis.</li>
+  <li>Bola harus dipukul (bukan dilempar atau ditahan).</li>
+  <li>Maksimal 3 sentuhan per tim sebelum bola kembali ke lawan.</li>
+  <li>Bola yang menyentuh net dan masuk ke lapangan lawan tetap berlaku (let serve).</li>
+  <li>Pemain tidak boleh menyentuh net saat bermain.</li>
+  <li>Bola dianggap "out" jika jatuh di luar garis lapangan.</li>
+  <li>Tim yang mencapai 15 poin lebih dulu (dengan selisih 2) memenangkan set.</li>
+</ol>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Permainan Sederhana Bola Voli 4 vs 4</h4>
+  <p>Demonstrasi modifikasi aturan untuk pembelajaran di sekolah.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 3.6 -->
+<h2 class="sec">3.6 Aturan Keselamatan dalam Bola Voli</h2>
+<p>Bola voli relatif aman karena tidak ada kontak fisik langsung, tetapi tetap ada risiko cedera. Berikut aturan keselamatan yang wajib dipatuhi:</p>
+
+<h3>3.6.1 Keselamatan Umum</h3>
+<ul>
+  <li><strong>Pemanasan:</strong> Lakukan pemanasan 8-10 menit, fokus pada pergelangan tangan, bahu, lutut, dan pergelangan kaki — area yang paling bekerja dalam voli.</li>
+  <li><strong>Alas kaki:</strong> Gunakan sepatu olahraga dengan sol yang tidak licin. Jangan bermain dengan sandal atau kaki telanjang.</li>
+  <li><strong>Cek lapangan:</strong> Pastikan lapangan kering, tidak ada benda berbahaya, dan net terpasang dengan kuat.</li>
+  <li><strong>Perhiasan:</strong> Lepas cincin, gelang, jam tangan, dan anting-anting sebelum bermain.</li>
+  <li><strong>Kuku:</strong> Potong kuku jari tangan dan kaki agar tidak melukai diri sendiri atau teman.</li>
+</ul>
+
+<h3>3.6.2 Keselamatan Khusus</h3>
+<ul>
+  <li><strong>Jangan berdiri di bawah bola:</strong> Saat teman melakukan smash, jangan berdiri di bawah bola — bisa terkena bola atau kaki pemain.</li>
+  <li><strong>Blok dengan hati-hati:</strong> Saat melakukan blok, jangan meraih net atau menyentuh pemain lawan.</li>
+  <li><strong>Hindari tabrakan:</strong> Komunikasi dengan teman saat bola datang ke area yang sama. Teriakkan "saya!" atau "mine!" untuk menghindari tabrakan.</li>
+  <li><strong>Pendaratan yang benar:</strong> Saat melompat (smash/blok), mendarat dengan kedua kaki dan lutut ditekuk untuk meredam benturan.</li>
+  <li><strong>Penanganan cedera:</strong> Untuk keseleo atau memar, terapkan metode <strong>RICE</strong> (Pertemuan 1) dan laporkan ke guru.</li>
+</ul>
+
+<div class="box warn">
+  <h4>⚠️ Cedera Umum dalam Bola Voli</h4>
+  <ul>
+    <li><strong>Sprain pergelangan kaki:</strong> Terjadi saat mendarat salah atau menginjak kaki lawan.</li>
+    <li><strong>Jari terkilir:</strong> Terjadi saat menerima bola keras dengan jari yang tidak siap.</li>
+    <li><strong>Sakit bahu:</strong> Terjadi akibat servis atau smash berulang tanpa pemanasan.</li>
+    <li><strong>Lutut sakit:</strong> Terjadi akibat lompatan berulang di permukaan keras.</li>
+  </ul>
+  <p><strong>Pencegahan:</strong> Pemanasan yang cukup, teknik yang benar, dan istirahat yang cukup adalah kunci pencegahan cedera.</p>
+</div>
+
+<!-- 3.7 -->
+<h2 class="sec">3.7 Kesalahan Umum dan Cara Memperbaikinya</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Kesalahan</th><th>Penyebab</th><th>Solusi</th></tr>
+  <tr><td>Passing bawah bola melambung tinggi</td><td>Lengan tidak datar, ayunan dari siku</td><td>Latih platform datar, ayunan dari bahu</td></tr>
+  <tr><td>Passing atas bola tidak stabil</td><td>Jari terlalu kaku atau terlalu lembek</td><td>Latih "mangkuk" jari, kontak dengan bantalan jari</td></tr>
+  <tr><td>Servis sering keluar</td><td>Tidak melihat target, pukulan tidak terkontrol</td><td>Latih servis ke target, fokus pada akurasi</td></tr>
+  <tr><td>Servis menyangkut net</td><td>Bola dipukul setelah turun, tenaga kurang</td><td>Pukul bola di titik tertinggi, tambah tenaga</td></tr>
+  <tr><td>Tabrakan dengan teman</td><td>Tidak ada komunikasi</td><td>Teriakkan "saya!" saat bola datang</td></tr>
+  <tr><td>Menyentuh net</td><td>Tidak kontrol tubuh saat melompat</td><td>Latih pendaratan yang benar, jangan meraih net</td></tr>
+</table>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Bola voli dimulai dari tiga kata: <strong>servis, passing bawah, passing atas</strong>. Servis mengajarkan kita memulai rally dengan percaya diri — servis bawah untuk pemula, servis atas untuk yang sudah mahir. Passing bawah mengajarkan kita menerima bola rendah dengan lengan bawah yang datar. Passing atas mengajarkan kita mengumpan bola dengan ujung jari yang lembut. Semua itu dibungkus aturan keselamatan: pemanasan, sepatu yang layak, lapangan yang aman, dan komunikasi dengan teman. Kuasai tekniknya, pahami aturannya, nikmati permainannya — dan ingat: <em>voli adalah permainan tim, bukan individu. Kerja sama adalah kunci kemenangan.</em></p>
+
+<div class="box ref">
+  <h4>📚 Daftar Pustaka</h4>
+  <ul>
+    <li>FIVB. (2020). <em>Official Volleyball Rules 2020-2024</em>. Lausanne: Fédération Internationale de Volleyball.</li>
+    <li>Lutan, R. (2001). <em>Belajar Keterampilan Motorik: Pengantar Teori dan Metode</em>. Jakarta: Direktorat Jenderal Olahraga Depdikbud.</li>
+    <li>PBVSI. (2020). <em>Buku Panduan Bola Voli untuk Sekolah</em>. Jakarta: Persatuan Bola Voli Seluruh Indonesia.</li>
+    <li>Sukintaka. (2002). <em>Teori Bermain</em>. Jakarta: Direktorat Jenderal Olahraga Depdikbud.</li>
+    <li>Yunus, M. (2001). <em>Olahraga Pilihan Bola Voli</em>. Jakarta: Direktorat Jenderal Olahraga Depdikbud.</li>
+  </ul>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="2.html">← Pertemuan 2: Sepak Bola</a>
+  <a class="btn btn-green" href="4.html">Pertemuan 4: Bola Basket →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="quiz-section" id="uji">
+  <h2>📋 Uji Formatif 3: Permainan Bola Besar — Bola Voli</h2>
+  <div class="quiz-meta">
+    <span class="chip">📝 Bagian A: PG — 10 soal (skor 10/soal)</span>
+    <span class="chip">✍️ Bagian B: Essay — 5 soal (skor 20/soal)</span>
+    <span class="chip">📚 Materi: Servis, passing bawah, passing atas, dan permainan sederhana</span>
+  </div>
+  <p style="color:var(--red);font-weight:700">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</p>
+
+  <form id="ujiForm" action="https://formsubmit.co/da5470866@gmail.com" method="POST">
+    <!-- Hidden FormSubmit config -->
+    <input type="hidden" name="_subject" id="f_subject" value="Hasil Uji Formatif Pertemuan 3 PJOK">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_honey" style="display:none">
+    <input type="hidden" name="skor_pg" id="f_skorpg">
+    <input type="hidden" name="skor_essay" id="f_skoresay">
+    <input type="hidden" name="nilai_akhir" id="f_nilai">
+    <input type="hidden" name="predikat" id="f_pred">
+    <input type="hidden" name="waktu_submit" id="f_waktu">
+
+    <fieldset>
+      <legend>📋 Data Peserta Didik</legend>
+      <div class="grid2">
+        <div><label class="f">Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama_Lengkap" id="d_nama" placeholder="Nama lengkap"></div>
+        <div><label class="f">NIS / NISN <span class="req">*</span></label><input type="text" name="NIS_NISN" id="d_nis" placeholder="Nomor induk siswa"></div>
+        <div><label class="f">Kelas <span class="req">*</span></label>
+          <select name="Kelas" id="d_kelas">
+            <option value="">— Pilih Kelas —</option>
+            <option>VII</option><option>VIII</option><option>IX</option>
+            <option>X</option><option>XI</option><option>XII</option>
+          </select>
+        </div>
+        <div><label class="f">Asal Sekolah <span class="req">*</span></label><input type="text" name="Sekolah" id="d_sekolah" placeholder="Nama sekolah"></div>
+        <div><label class="f">Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal_Ujian" id="d_tanggal"></div>
+        <div><label class="f">Nomor Absen</label><input type="number" name="No_Absen" id="d_absen" placeholder="Opsional" min="1"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A — Pilihan Ganda</legend>
+      <div class="q"><div class="q-text">1. Bola voli diciptakan pada tahun 1895 oleh...</div>
+        <label class="opt"><input type="radio" name="pg1" value="a"> a. James Naismith</label>
+        <label class="opt"><input type="radio" name="pg1" value="b"> b. William G. Morgan</label>
+        <label class="opt"><input type="radio" name="pg1" value="c"> c. Thomas Edison</label>
+        <label class="opt"><input type="radio" name="pg1" value="d"> d. Alexander Graham Bell</label></div>
+      <div class="q"><div class="q-text">2. Induk organisasi bola voli di Indonesia adalah...</div>
+        <label class="opt"><input type="radio" name="pg2" value="a"> a. PSSI</label>
+        <label class="opt"><input type="radio" name="pg2" value="b"> b. PERBASI</label>
+        <label class="opt"><input type="radio" name="pg2" value="c"> c. PBVSI</label>
+        <label class="opt"><input type="radio" name="pg2" value="d"> d. PBSI</label></div>
+      <div class="q"><div class="q-text">3. Tinggi net bola voli untuk putra adalah...</div>
+        <label class="opt"><input type="radio" name="pg3" value="a"> a. 2,24 m</label>
+        <label class="opt"><input type="radio" name="pg3" value="b"> b. 2,43 m</label>
+        <label class="opt"><input type="radio" name="pg3" value="c"> c. 2,50 m</label>
+        <label class="opt"><input type="radio" name="pg3" value="d"> d. 2,60 m</label></div>
+      <div class="q"><div class="q-text">4. Teknik menerima bola rendah menggunakan kedua lengan bawah yang dirapatkan disebut...</div>
+        <label class="opt"><input type="radio" name="pg4" value="a"> a. Passing atas</label>
+        <label class="opt"><input type="radio" name="pg4" value="b"> b. Passing bawah</label>
+        <label class="opt"><input type="radio" name="pg4" value="c"> c. Servis</label>
+        <label class="opt"><input type="radio" name="pg4" value="d"> d. Smash</label></div>
+      <div class="q"><div class="q-text">5. Bagian tangan yang digunakan untuk passing bawah adalah...</div>
+        <label class="opt"><input type="radio" name="pg5" value="a"> a. Telapak tangan</label>
+        <label class="opt"><input type="radio" name="pg5" value="b"> b. Ujung jari</label>
+        <label class="opt"><input type="radio" name="pg5" value="c"> c. Lengan bawah</label>
+        <label class="opt"><input type="radio" name="pg5" value="d"> d. Pergelangan tangan</label></div>
+      <div class="q"><div class="q-text">6. Passing atas menggunakan bagian tangan...</div>
+        <label class="opt"><input type="radio" name="pg6" value="a"> a. Lengan bawah</label>
+        <label class="opt"><input type="radio" name="pg6" value="b"> b. Ujung jari</label>
+        <label class="opt"><input type="radio" name="pg6" value="c"> c. Telapak tangan</label>
+        <label class="opt"><input type="radio" name="pg6" value="d"> d. Kepalan tangan</label></div>
+      <div class="q"><div class="q-text">7. Servis bawah paling cocok untuk...</div>
+        <label class="opt"><input type="radio" name="pg7" value="a"> a. Pemain profesional</label>
+        <label class="opt"><input type="radio" name="pg7" value="b"> b. Pemula dan pembelajaran di sekolah</label>
+        <label class="opt"><input type="radio" name="pg7" value="c"> c. Kompetisi tingkat nasional</label>
+        <label class="opt"><input type="radio" name="pg7" value="d"> d. Pemain dengan tinggi badan di atas 180 cm</label></div>
+      <div class="q"><div class="q-text">8. Dalam permainan voli, maksimal sentuhan per tim sebelum bola kembali ke lawan adalah...</div>
+        <label class="opt"><input type="radio" name="pg8" value="a"> a. 2 sentuhan</label>
+        <label class="opt"><input type="radio" name="pg8" value="b"> b. 3 sentuhan</label>
+        <label class="opt"><input type="radio" name="pg8" value="c"> c. 4 sentuhan</label>
+        <label class="opt"><input type="radio" name="pg8" value="d"> d. 5 sentuhan</label></div>
+      <div class="q"><div class="q-text">9. Jumlah pemain bola voli di lapangan per tim adalah...</div>
+        <label class="opt"><input type="radio" name="pg9" value="a"> a. 5 orang</label>
+        <label class="opt"><input type="radio" name="pg9" value="b"> b. 6 orang</label>
+        <label class="opt"><input type="radio" name="pg9" value="c"> c. 7 orang</label>
+        <label class="opt"><input type="radio" name="pg9" value="d"> d. 8 orang</label></div>
+      <div class="q"><div class="q-text">10. Sistem skor bola voli menggunakan...</div>
+        <label class="opt"><input type="radio" name="pg10" value="a"> a. Time system</label>
+        <label class="opt"><input type="radio" name="pg10" value="b"> b. Rally point system</label>
+        <label class="opt"><input type="radio" name="pg10" value="c"> c. Set system</label>
+        <label class="opt"><input type="radio" name="pg10" value="d"> d. Point system</label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B — Essay</legend>
+      <div class="q"><div class="q-text">1. Jelaskan perbedaan antara servis bawah dan servis atas, termasuk teknik pelaksanaan dan kapan masing-masing digunakan!</div>
+        <textarea name="essay1" id="e1" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">2. Uraikan teknik passing bawah yang benar, mulai dari sikap awal, posisi tangan, perkenaan bola, hingga gerakan lanjutan!</div>
+        <textarea name="essay2" id="e2" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">3. Bandingkan passing bawah dengan passing atas! Kapan masing-masing teknik paling tepat digunakan dalam permainan?</div>
+        <textarea name="essay3" id="e3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">4. Rancang satu latihan sederhana untuk meningkatkan kemampuan passing berpasangan di sekolah, beserta indikator keberhasilannya!</div>
+        <textarea name="essay4" id="e4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">5. Analisis kasus: sebuah tim voli sering kalah karena servisnya sering keluar atau menyangkut net. Kaitkan dengan pentingnya servis dan tawarkan solusinya!</div>
+        <textarea name="essay5" id="e5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="score-panel" id="scorePanel">
+      <div style="font-size:.9rem;letter-spacing:1px;opacity:.85">HASIL UJI FORMATIF</div>
+      <div class="big" id="nilaiBig">0</div>
+      <div class="breakdown">Bagian A (PG): <span id="skorA">0</span>/100 &nbsp;|&nbsp; Bagian B (Essay): <span id="skorB">0</span>/100</div>
+      <div class="pred" id="predikat" style="display:none"></div>
+      <div style="font-size:.78rem;margin-top:10px;color:#c9d9ec">*Skor essay bersifat estimasi otomatis; nilai final ditetapkan guru.</div>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn btn-green" id="btnKirim">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-gray" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-red" id="btnEmail">✉️ KIRIM EMAIL DOSEN/GURU</button>
+      <button type="button" class="btn btn-primary" id="btnReset" style="background:var(--yellow);color:var(--navy)">🔄 MULAI ULANG</button>
+    </div>
+    <div id="statusMsg"></div>
+  </form>
+</section>
+
+<div class="nav-bottom" style="margin-bottom:20px">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="2.html">← Pertemuan 2: Sepak Bola</a>
+  <a class="btn btn-green" href="4.html">Pertemuan 4: Bola Basket →</a>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="thn">2026</span> DIEGO ARMANDO FAJRI — ABI CENTER | <a href="mailto:da5470866@gmail.com">da5470866@gmail.com</a></p>
+    <p style="font-style:italic;color:#9db8dd;margin-top:8px">"Voli adalah permainan tim — kerja sama adalah kunci kemenangan."</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('thn').textContent = new Date().getFullYear();
+
+/* ================= KUNCI JAWABAN & PENSKORAN ================= */
+const KUNCI_PG = {pg1:'b',pg2:'c',pg3:'b',pg4:'b',pg5:'c',pg6:'b',pg7:'b',pg8:'b',pg9:'b',pg10:'b'};
+const KEYWORD_ESSAY = {
+  essay1:['servis','bawah','atas','teknik','pemula','mahir','bola','pukulan','lambungan','telapak','akurasi','kecepatan','kompetisi','sekolah'],
+  essay2:['sikap','awal','tangan','lengan','bawah','platform','datar','perkenaan','ayunan','bahu','target','gerakan','lanjutan','lutut','tekuk'],
+  essay3:['bawah','atas','rendah','tinggi','lengan','jari','servis','smash','umpan','penerimaan','pengumpanan','kontrol','akurasi'],
+  essay4:['latihan','berpasangan','jarak','target','indikator','akurat','repetisi','kelompok','kunci','teknik','dinding','passing','bawah','atas'],
+  essay5:['servis','kalah','keluar','net','poin','lawan','latihan','target','akurasi','servis','bawah','atas','solusi','perbaikan','teknik']
+};
+
+function getVal(id){return document.getElementById(id).value.trim()}
+function getRadio(name){const el=document.querySelector(`input[name="${name}"]:checked`);return el?el.value:''}
+
+function validateAll(){
+  const data=[['d_nama','Nama Lengkap'],['d_nis','NIS/NISN'],['d_kelas','Kelas'],['d_sekolah','Asal Sekolah'],['d_tanggal','Tanggal Ujian']];
+  for(const [id,label] of data){ if(!getVal(id)){ alert('⚠️ Mohon isi: '+label); document.getElementById(id).focus(); return false; } }
+  for(let i=1;i<=10;i++){ if(!getRadio('pg'+i)){ alert('⚠️ Bagian A belum lengkap! Soal PG nomor '+i+' belum dijawab.'); return false; } }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10){ alert('⚠️ Bagian B belum lengkap! Essay nomor '+i+' terlalu pendek/kosong.'); document.getElementById('e'+i).focus(); return false; } }
+  return true;
+}
+
+function gradeEssay(name){
+  const txt=getVal(name).toLowerCase();
+  const kws=KEYWORD_ESSAY[name];
+  let matches=0; kws.forEach(k=>{ if(txt.includes(k)) matches++; });
+  const lenScore=Math.min(8, Math.floor(txt.length/25));      // kedalaman jawaban
+  const kwScore=Math.min(12, matches*2);                       // ketepatan konsep
+  return Math.min(20, lenScore+kwScore);
+}
+
+let hasil={pg:0,essay:0,akhir:0,pred:''};
+
+function grade(){
+  let pg=0;
+  for(let i=1;i<=10;i++){ if(getRadio('pg'+i)===KUNCI_PG['pg'+i]) pg+=10; }
+  let es=0; for(let i=1;i<=5;i++){ es+=gradeEssay('essay'+i); }
+  const akhir=Math.round((pg+es)/2);
+  hasil={pg,essay:es,akhir,pred: akhir>=85?'Sangat Baik 🏅': akhir>=70?'Baik 👍': akhir>=60?'Cukup 🙂':'Perlu Remedial 📚'};
+  document.getElementById('nilaiBig').textContent=akhir;
+  document.getElementById('skorA').textContent=pg;
+  document.getElementById('skorB').textContent=es;
+  const p=document.getElementById('predikat'); p.textContent=hasil.pred; p.style.display='inline-block';
+  p.style.background= akhir>=70?'var(--green)': akhir>=60?'var(--orange)':'var(--red)';
+}
+
+function fillHidden(){
+  document.getElementById('f_subject').value=`🏅 Uji Formatif Pertemuan 3 (PJOK) — ${getVal('d_nama')} — Kelas ${getVal('d_kelas')} — Nilai ${hasil.akhir}`;
+  document.getElementById('f_skorpg').value=hasil.pg;
+  document.getElementById('f_skoresay').value=hasil.essay;
+  document.getElementById('f_nilai').value=hasil.akhir;
+  document.getElementById('f_pred').value=hasil.pred;
+  document.getElementById('f_waktu').value=new Date().toLocaleString('id-ID');
+}
+
+function setStatus(msg,cls){const s=document.getElementById('statusMsg');s.textContent=msg;s.className=cls;}
+
+/* ================= KIRIM VIA FORMSUBMIT (AJAX) ================= */
+document.getElementById('btnKirim').addEventListener('click', async ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('⏳ Mengirim jawaban ke guru (da5470866@gmail.com)...','wait');
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/da5470866@gmail.com',{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(document.getElementById('ujiForm'))
+    });
+    if(res.ok){ setStatus('✅ Jawaban terkirim! Hasil di atas adalah skor Anda. Terima kasih.','ok'); }
+    else{ throw new Error('Gagal'); }
+  }catch(e){
+    setStatus('⚠️ Hasil dihitung, namun pengiriman email gagal. Coba tombol "KIRIM EMAIL DOSEN/GURU" atau periksa koneksi.','err');
+  }
+});
+
+/* ================= UNDUH PDF (PRINT) ================= */
+document.getElementById('btnPdf').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  setStatus('💡 Pada dialog print, pilih "Save as PDF" untuk menyimpan sebagai PDF.','wait');
+  setTimeout(()=>window.print(),350);
+});
+
+/* ================= UNDUH SKOR (TXT) ================= */
+document.getElementById('btnSkor').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  const t=`==========================================
+LAPORAN SKOR UJI FORMATIF — PERTEMUAN 3
+Bola Voli — Buku PJOK | Diego Armando Fajri
+==========================================
+Nama      : ${getVal('d_nama')}
+NIS/NISN  : ${getVal('d_nis')}
+Kelas     : ${getVal('d_kelas')}
+Sekolah   : ${getVal('d_sekolah')}
+Tanggal   : ${getVal('d_tanggal')}
+------------------------------------------
+Bagian A (PG)     : ${hasil.pg}/100
+Bagian B (Essay)  : ${hasil.essay}/100 (estimasi)
+NILAI AKHIR       : ${hasil.akhir}
+Predikat          : ${hasil.pred}
+------------------------------------------
+Dibuat: ${new Date().toLocaleString('id-ID')}
+==========================================`;
+  const blob=new Blob([t],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UjiFormatif3_${getVal('d_nama').replace(/\s+/g,'_')}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+  setStatus('📊 File skor berhasil diunduh.','ok');
+});
+
+/* ================= KIRIM EMAIL (SUBMIT LANGSUNG) ================= */
+document.getElementById('btnEmail').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('📤 Mengirim email ke guru...','wait');
+  document.getElementById('ujiForm').submit();
+});
+
+/* ================= MULAI ULANG ================= */
+document.getElementById('btnReset').addEventListener('click', ()=>{
+  if(!confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang?')) return;
+  document.getElementById('ujiForm').reset();
+  hasil={pg:0,essay:0,akhir:0,pred:''};
+  document.getElementById('nilaiBig').textContent='0';
+  document.getElementById('skorA').textContent='0';
+  document.getElementById('skorB').textContent='0';
+  document.getElementById('predikat').style.display='none';
+  setStatus('🔄 Form dikosongkan. Silakan mulai lagi!','ok');
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+});
+</script>
+</body>
+</html>

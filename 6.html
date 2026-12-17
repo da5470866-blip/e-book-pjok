@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 6: Atletik — Lari Jarak Pendek | Buku PJOK | Diego Armando Fajri</title>
+<meta name="description" content="Materi Pertemuan 6: Lari jarak pendek — teknik start, berlari, dan memasuki garis finis. Dilengkapi uji formatif interaktif.">
+<style>
+  :root{
+    --navy:#123c6e; --blue:#1e6fd9; --sky:#eaf3fd; --yellow:#ffd54a;
+    --green:#3fae4a; --orange:#f59e0b; --red:#e11d48; --ink:#1c2b3a; --muted:#5b6b7c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.7}
+  a{text-decoration:none;color:var(--blue)}
+  .container{width:min(960px,94%);margin-inline:auto}
+  img{max-width:100%}
+
+  /* NAVBAR */
+  .navbar{position:fixed;inset:0 0 auto 0;z-index:1000;background:linear-gradient(90deg,var(--navy),var(--blue));box-shadow:0 3px 14px rgba(0,0,0,.25)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+  .brand{color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+  .brand span{background:var(--yellow);color:var(--navy);padding:2px 8px;border-radius:6px;font-size:.75rem}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{color:#dce9fb;font-size:.85rem;font-weight:600;padding:7px 11px;border-radius:8px;transition:.2s}
+  .nav-links a:hover{background:rgba(255,255,255,.15);color:#fff}
+  .nav-links a.nav-resp{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff}
+
+  /* HERO BAB */
+  .chapter-hero{background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--green));color:#fff;padding:130px 0 56px;text-align:center}
+  .chapter-badge{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:6px 18px;border-radius:999px;letter-spacing:1px;font-size:.85rem;margin-bottom:14px}
+  .chapter-hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15}
+  .chapter-hero p{max-width:680px;margin:14px auto 26px;color:#e6f0fb}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 22px;border-radius:12px;transition:.25s;font-size:.92rem;cursor:pointer;border:none}
+  .btn-primary{background:var(--yellow);color:var(--navy)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-gray{background:#64748b;color:#fff}
+
+  /* KONTEN */
+  .content{padding:50px 0 10px}
+  h2.sec{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--yellow)}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--blue);font-size:1.18rem;margin:26px 0 10px}
+  h4{color:var(--navy);font-size:1.02rem;margin:20px 0 8px}
+  .content p{margin-bottom:14px;text-align:justify}
+  .content ul,.content ol{margin:0 0 16px 26px}
+  .content li{margin-bottom:6px}
+
+  .box{border-radius:14px;padding:20px 24px;margin:22px 0;box-shadow:0 6px 16px rgba(18,60,110,.08)}
+  .box h4{margin-top:0}
+  .box.key{background:#fff8e1;border-left:6px solid var(--yellow)}
+  .box.case{background:var(--sky);border-left:6px solid var(--blue)}
+  .box.reflect{background:#eaf9ec;border-left:6px solid var(--green)}
+  .box.tips{background:#eef4ff;border-left:6px solid #60a5fa}
+  .box.warn{background:#fdeef2;border-left:6px solid var(--red)}
+  .box.ref{background:#f1f5f9;border-left:6px solid #64748b}
+  .box p:last-child{margin-bottom:0}
+
+  .table-wrap{overflow-x:auto;margin:20px 0;border-radius:12px;box-shadow:0 6px 16px rgba(18,60,110,.1)}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;min-width:560px}
+  th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px}
+  td{padding:11px 14px;border-bottom:1px solid #e8eef5;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fafd}
+  tr:last-child td{border-bottom:none}
+
+  .video-box{background:linear-gradient(135deg,#0b2a4d,var(--navy));color:#fff;border-radius:16px;padding:28px;text-align:center;margin:26px 0;border:2px dashed rgba(255,213,74,.5)}
+  .video-box .play{font-size:2.4rem}
+  .video-box h4{color:var(--yellow);margin:8px 0 6px}
+  .video-box p{color:#c9d9ec;font-size:.9rem;margin:0}
+  .video-box small{color:#9db8dd}
+
+  .nav-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:40px 0 10px}
+
+  /* UJI FORMATIF */
+  .quiz-section{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(18,60,110,.12);padding:34px;margin:56px 0;border-top:8px solid var(--green)}
+  .quiz-section h2{color:var(--navy);font-size:1.5rem;margin-bottom:6px}
+  .quiz-meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 26px}
+  .chip{background:var(--sky);color:var(--navy);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px}
+  fieldset{border:2px solid #dbe7f3;border-radius:14px;padding:20px;margin-bottom:24px}
+  legend{font-weight:800;color:var(--navy);padding:0 10px;font-size:1.02rem}
+  .q{margin-bottom:18px;padding-bottom:14px;border-bottom:1px dashed #dbe7f3}
+  .q:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .q-text{font-weight:700;margin-bottom:8px}
+  .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:var(--sky)}
+  .opt input{margin-right:10px}
+  textarea{width:100%;min-height:90px;border:2px solid #dbe7f3;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+  textarea:focus,input:focus,select:focus{outline:none;border-color:var(--blue)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{font-weight:700;font-size:.88rem;color:var(--navy);display:block;margin-bottom:4px}
+  input[type=text],input[type=number],input[type=date],select{width:100%;border:2px solid #dbe7f3;border-radius:10px;padding:10px 12px;font:inherit}
+  .req{color:var(--red)}
+  .score-panel{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:16px;padding:26px;text-align:center;margin:26px 0}
+  .score-panel .big{font-size:3.2rem;font-weight:900;color:var(--yellow);line-height:1}
+  .score-panel .breakdown{margin-top:8px;font-size:.95rem;color:#dce9fb}
+  .score-panel .pred{display:inline-block;margin-top:10px;background:var(--green);padding:6px 18px;border-radius:999px;font-weight:800}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  #statusMsg{margin-top:16px;text-align:center;font-weight:700;min-height:24px}
+  #statusMsg.ok{color:var(--green)} #statusMsg.err{color:var(--red)} #statusMsg.wait{color:var(--orange)}
+
+  footer{background:#0b2a4d;color:#c9d9ec;text-align:center;padding:28px 0;font-size:.88rem;margin-top:60px}
+  footer a{color:var(--yellow)}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.quiz-section{padding:20px}}
+
+  /* PRINT (UNDUH PDF) */
+  @media print{
+    .navbar,.hero-actions,.nav-bottom,.quiz-actions,.no-print,.video-box{display:none!important}
+    .chapter-hero{background:#fff;color:#000;padding:20px 0}
+    .chapter-hero p,.chapter-badge{color:#000}
+    .quiz-section{box-shadow:none;border:none;padding:0}
+    body{background:#fff}
+    .box{box-shadow:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================================================================
+     📌 CATATAN FORMSUBMIT.CO:
+     1. Aktivasi sudah dilakukan melalui submisi pertama (1.html).
+        Semua jawaban Pertemuan 6 langsung masuk sebagai email baru.
+     2. Email dikirim dengan _template=table → rapi berbasis tabel.
+     3. Ganti "index.html" di bawah jika nama file landing Anda
+        "Index.html" (huruf kapital) dan hosting Anda case-sensitive.
+================================================================ -->
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">🏅 PJOK <span>Pertemuan 6</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener" class="nav-resp">💬 Respon Pembaca</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="chapter-hero">
+  <div class="container">
+    <span class="chapter-badge">🏃 PERTEMUAN 6 • BAB 4</span>
+    <h1>Atletik: Lari Jarak Pendek (Sprint)</h1>
+    <p>Menguasai teknik dasar <strong>start</strong>, <strong>berlari</strong>, dan <strong>memasuki garis finis</strong> pada lari jarak pendek (100 m, 200 m, 400 m) — cabang paling ikonik dalam dunia atletik.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="index.html#toc">← Kembali ke Daftar Bab</a>
+      <a class="btn btn-ghost" href="#sub1">Mulai Membaca ↓</a>
+      <a class="btn btn-green" href="#uji">📋 Ke Uji Formatif</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MATERI ================= -->
+<main class="container content">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Atletik sering disebut sebagai <em>"mother of all sports"</em> (induk segala olahraga) karena gerakannya — berlari, melompat, melempar — adalah fondasi dari hampir semua cabang olahraga lain. Di antara semua nomor atletik, <strong>lari jarak pendek (sprint)</strong> adalah yang paling murni: dua manusia, satu lintasan, dan tujuan tunggal — siapa yang tercepat sampai garis finis. Nomor-nomor standar sprint adalah <strong>100 m, 200 m, dan 400 m</strong>, baik untuk putra maupun putri.</p>
+<p>Indonesia memiliki tradisi sprint yang membanggakan. Nama-nama seperti <strong>Suryo Agung Wibowo</strong> (peraih medali emas SEA Games 100 m) dan <strong>Lalu Muhammad Zohri</strong> (juara dunia U20 100 m tahun 2018) membuktikan bahwa atlet sprint Indonesia mampu bersaing di panggung internasional. Zohri, yang berasal dari Lombok, bahkan menjadi simbol bahwa bakat sprint bisa lahir dari mana saja — asalkan diasah dengan teknik yang benar dan latihan yang konsisten.</p>
+<p>Pertemuan 6 ini mengupas tiga fase fundamental sprint: <strong>start</strong> (bagaimana memulai dengan eksplosif), <strong>berlari</strong> (fase akselerasi, kecepatan maksimum, dan pemeliharaan), serta <strong>memasuki garis finis</strong> (teknik finishing yang menentukan kemenangan). Ketiganya adalah satu kesatuan: start yang buruk bisa mengubur kecepatan maksimum; finishing yang salah bisa mengubah emas menjadi perak (Mureika, 2001).</p>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><strong>Lari Jarak Pendek (Sprint):</strong> Lari dengan kecepatan maksimal sepanjang jarak 100 m, 200 m, atau 400 m, menggunakan start jongkok dan start block.</p>
+  <p><strong>Start Jongkok (Crouch Start):</strong> Posisi start dengan kedua tangan dan satu lutut menyentuh tanah, menggunakan start block untuk tolakan awal.</p>
+  <p><strong>Fase Berlari:</strong> Terdiri dari tiga tahap — akselerasi (0–30 m), kecepatan maksimum (30–60 m), dan pemeliharaan kecepatan (60–finis).</p>
+  <p><strong>Finishing:</strong> Teknik memasuki garis finis dengan dada dicondongkan ke depan (lean) atau dada diputar (dip) untuk memastikan torso melewati garis lebih dulu.</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: Kalah 0,01 Detik di Garis Finis</h4>
+  <p>Pada kejuaraan provinsi, dua pelari SMP finish hampir bersamaan. Foto finish menunjukkan pelari A unggul 0,01 detik. Perbedaan? Pelari A melakukan <em>lean</em> (mendekatkan dada ke garis) dengan sempurna, sementara pelari B berlari tegak dan "terlambat" 0,01 detik. Perbedaan seukuran kedipan mata itu menentukan juara.</p>
+  <p><strong>Pembelajaran:</strong> Dalam sprint, setiap milidetik berharga. Teknik finishing yang benar bukan sekadar formalitas — ia bisa mengubah hasil pertandingan. Latihan finishing harus sama seriusnya dengan latihan start.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Konteks Indonesia</h4>
+  <p>Tidak semua sekolah memiliki lintasan atletik standar atau start block. Jangan khawatir — teknik sprint bisa dilatih di lapangan apa pun: start jongkok di rumput, sprint 30 m di halaman, latihan finishing dengan tali yang direntangkan. Yang paling penting: pahami prinsip biomekanika (sudut tolakan, ayunan lengan, posisi tubuh), lalu terapkan di mana pun Anda berada. Banyak pelari hebat dunia lahir dari lintasan tanah, bukan stadion ber-AC.</p>
+</div>
+
+<!-- 6.1 -->
+<h2 class="sec" id="sub1">6.1 Hakikat dan Fakta Dasar Lari Jarak Pendek</h2>
+<p>Lari jarak pendek adalah nomor atletik yang menguji <strong>kecepatan maksimal</strong> dan <strong>daya ledak otot</strong> dalam waktu singkat. Berbeda dengan lari jarak menengah atau jauh yang mengandalkan daya tahan aerobik, sprint mengandalkan sistem energi <strong>anaerobik alaktik</strong> (ATP-PC) untuk 10 detik pertama, lalu <strong>anaerobik laktik</strong> untuk sisanya (Mureika, 2001). Inilah sebabnya sprinter biasanya bertubuh berotot dan eksplosif, bukan kurus seperti pelari maraton.</p>
+
+<h3>6.1.1 Fakta dan Spesifikasi Dasar</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Komponen</th><th>Spesifikasi (World Athletics/PASI)</th></tr>
+  <tr><td>Nomor standar</td><td>100 m, 200 m, 400 m (putra &amp; putri)</td></tr>
+  <tr><td>Lintasan</td><td>Lebar 1,22 m ± 0,01 m; total 8 lintasan; permukaan sintetis (tartan/rubber)</td></tr>
+  <tr><td>Start block</td><td>Wajib untuk 100 m, 200 m, 400 m; dipasang di belakang garis start</td></tr>
+  <tr><td>Abang peluit</td><td>"On your marks" → "Set" → tembakan pistol start</td></tr>
+  <tr><td>False start</td><td>Satu kali false start = diskualifikasi (aturan IAAF 2010)</td></tr>
+  <tr><td>Waktu reaksi</td><td>≤ 0,100 detik dianggap false start (terlalu cepat untuk reaksi manusia)</td></tr>
+  <tr><td>Rekor dunia 100 m</td><td>Usain Bolt (Jamaica) — 9,58 detik (Berlin, 2009)</td></tr>
+  <tr><td>Rekor dunia 200 m</td><td>Usain Bolt (Jamaica) — 19,19 detik (Berlin, 2009)</td></tr>
+  <tr><td>Induk organisasi</td><td>Dunia: <strong>World Athletics</strong> (dulu IAAF, berdiri 1912) • Indonesia: <strong>PASI</strong> (Persatuan Atletik Seluruh Indonesia, berdiri 3 September 1950)</td></tr>
+</table>
+</div>
+
+<h3>6.1.2 Biomekanika Sprint</h3>
+<p>Sprint adalah aplikasi biomekanika murni. Tiga prinsip utama:</p>
+<ul>
+  <li><strong>Hukum Newton III (Aksi-Reaksi):</strong> Semakin kuat kaki menolak ke tanah, semakin besar dorongan ke depan. Inilah mengapa start block penting — ia memberikan permukaan untuk menolak dengan gaya maksimal.</li>
+  <li><strong>Frekuensi vs. Panjang Langkah:</strong> Kecepatan = frekuensi langkah × panjang langkah. Sprinter elit mencapai ~4,5 langkah/detik dengan panjang langkah ~2,5 m (Mureika, 2001).</li>
+  <li><strong>Posisi Tubuh:</strong> Semakin cepat, tubuh semakin tegak. Pada fase akselerasi, tubuh condong 45°; pada kecepatan maksimum, tubuh hampir tegak (±80°).</li>
+</ul>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Biomekanika Sprint — Analisis Gerak Usain Bolt</h4>
+  <p>Slow-motion analisis teknik start, akselerasi, dan finishing pelari tercepat dunia.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 6.2 -->
+<h2 class="sec">6.2 Teknik Start (Start Jongkok)</h2>
+<p>Start adalah <strong>fase paling kritis</strong> dalam sprint. Pada 100 m, 10 meter pertama menentukan hingga 30% hasil akhir (Mureika, 2001). Start yang buruk hampir tidak bisa dikompensasi oleh kecepatan maksimum yang tinggi. Karena itu, sprinter elit menghabiskan bertahun-tahun menyempurnakan teknik start mereka.</p>
+
+<h3>6.2.1 Tiga Jenis Start Jongkok</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Jenis Start</th><th>Jarak Kaki ke Garis Start</th><th>Karakteristik</th><th>Cocok Untuk</th></tr>
+  <tr><td><strong>Short Start (Bunch Start)</strong></td><td>Kaki depan ± 1,5 telapak kaki; kaki belakang ± 2 telapak kaki dari garis</td><td>Kedua kaki rapat, sudut lutut tajam, dorongan sangat eksplosif</td><td>Pelari dengan tungkai pendek atau yang mengutamakan akselerasi awal</td></tr>
+  <tr><td><strong>Medium Start</strong></td><td>Kaki depan ± 2 telapak kaki; kaki belakang ± 3 telapak kaki</td><td>Keseimbangan antara akselerasi dan dorongan; paling umum digunakan</td><td><strong>Pelari umum</strong>; direkomendasikan untuk pemula dan sekolah</td></tr>
+  <tr><td><strong>Long Start (Elongated Start)</strong></td><td>Kaki depan ± 2,5 telapak kaki; kaki belakang ± 3,5–4 telapak kaki</td><td>Dorongan lebih panjang, akselerasi lebih lambat tetapi stabil</td><td>Pelari dengan tungkai panjang atau yang kurang eksplosif</td></tr>
+</table>
+</div>
+
+<h3>6.2.2 Tiga Aba-Aba Start</h3>
+<p>Setiap perlombaan sprint menggunakan tiga aba-aba standar:</p>
+
+<h4>Aba-Aba 1: "On Your Marks" (Bersedia)</h4>
+<ol>
+  <li>Mendekati start block dari belakang.</li>
+  <li>Letakkan kaki depan di block depan, kaki belakang di block belakang (sesuai jenis start).</li>
+  <li>Tangan diletakkan di belakang garis start, sedikit lebih lebar dari bahu, jari-jari membentuk huruf "V" terbalik.</li>
+  <li>Lutut kaki belakang menyentuh tanah; pandangan ke bawah, leher rileks.</li>
+  <li>Tarik napas dalam, fokus pada aba-aba berikutnya.</li>
+</ol>
+
+<h4>Aba-Aba 2: "Set" (Siap)</h4>
+<ol>
+  <li>Angkat pinggul lebih tinggi dari bahu (sudut lutut depan ±90°, lutut belakang ±120°).</li>
+  <li>Berat badan bertumpu pada kedua tangan dan kaki depan.</li>
+  <li>Tarik napas, tahan, fokus pada suara pistol.</li>
+  <li>Jangan bergerak sebelum pistol — false start = diskualifikasi!</li>
+</ol>
+
+<h4>Aba-Aba 3: "Tembakan Pistol" (Ya!)</h4>
+<ol>
+  <li>Tolakan eksplosif dengan kedua kaki dari start block.</li>
+  <li>Lengan diayun berlawanan dengan kaki (kanan depan + kiri belakang).</li>
+  <li>Langkah pertama pendek dan cepat, tubuh condong 45°.</li>
+  <li>Kepala tetap sejajar tulang belakang — jangan mendongak terlalu dini.</li>
+</ol>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan Umum Saat Start</h4>
+  <ul>
+    <li><strong>Gerak sebelum pistol:</strong> False start → diskualifikasi. Solusi: latih reaksi dengan variasi aba-aba.</li>
+    <li><strong>Pinggul terlalu rendah saat "Set":</strong> Dorongan lemah. Solusi: latih posisi pinggul lebih tinggi dari bahu.</li>
+    <li><strong>Mendongak terlalu cepat:</strong> Tubuh tegak dini → akselerasi hilang. Solusi: pertahankan kepala sejajar tulang belakang 10–15 m pertama.</li>
+    <li><strong>Langkah pertama terlalu panjang:</strong> Kehilangan frekuensi. Solusi: latih langkah pendek dan cepat 5–10 m pertama.</li>
+    <li><strong>Tangan terlalu sempit/lebar:</strong> Kehilangan keseimbangan. Solusi: lebar bahu + 2 cm adalah posisi ideal.</li>
+  </ul>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Start Tanpa Start Block</h4>
+  <ol>
+    <li><strong>Start jongkok di rumput:</strong> Gunakan posisi yang sama, tolakan dengan kaki telanjang di tanah.</li>
+    <li><strong>Start dari posisi duduk:</strong> Latih reaksi cepat — duduk, lalu sprint 10 m saat ada aba-aba.</li>
+    <li><strong>Start dari posisi telentang:</strong> Bangun cepat, sprint 10 m — melatih kecepatan reaksi.</li>
+    <li><strong>Latih reaksi suara:</strong> Minta teman memberi aba-aba acak ("ya!", tepuk tangan, peluit).</li>
+  </ol>
+</div>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Teknik Start Jongkok yang Benar</h4>
+  <p>Demonstrasi tiga aba-aba dan perbandingan short, medium, long start.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 6.3 -->
+<h2 class="sec">6.3 Teknik Berlari (Fase Sprint)</h2>
+<p>Setelah start, pelari memasuki fase berlari yang terbagi menjadi <strong>tiga tahap</strong>. Setiap tahap memiliki karakteristik biomekanika dan tujuan yang berbeda. Menguasai transisi antar-tahap adalah kunci sprint yang efisien.</p>
+
+<h3>6.3.1 Tiga Fase Berlari</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Fase</th><th>Jarak</th><th>Karakteristik Tubuh</th><th>Tujuan Utama</th></tr>
+  <tr><td><strong>Akselerasi</strong></td><td>0–30 m</td><td>Tubuh condong 45°, langkah pendek &amp; cepat, kepala rendah</td><td>Mencapai kecepatan maksimal secepat mungkin</td></tr>
+  <tr><td><strong>Kecepatan Maksimum</strong></td><td>30–60 m</td><td>Tubuh hampir tegak (±80°), langkah panjang &amp; frekuensi tinggi</td><td>Mempertahankan kecepatan puncak</td></tr>
+  <tr><td><strong>Pemeliharaan Kecepatan</strong></td><td>60 m–finis</td><td>Tubuh tegak, relaksasi otot, fokus teknik</td><td>Meminimalkan perlambatan (decay)</td></tr>
+</table>
+</div>
+
+<h3>6.3.2 Teknik Lari yang Benar</h3>
+<p>Terlepas dari fase, teknik dasar sprint yang benar meliputi:</p>
+
+<h4>Posisi Tubuh</h4>
+<ul>
+  <li><strong>Kepala:</strong> Sejajar tulang belakang, pandangan 10–20 m ke depan (bukan ke bawah atau ke atas).</li>
+  <li><strong>Bahu:</strong> Rileks, tidak tegang; tidak naik-turun berlebihan.</li>
+  <li><strong>Pinggang:</strong> Stabil, tidak bergoyang ke kiri-kanan.</li>
+</ul>
+
+<h4>Ayunan Lengan</h4>
+<ul>
+  <li><strong>Siku:</strong> Ditekuk ±90°, tidak menyilang garis tengah badan.</li>
+  <li><strong>Ayunan:</strong> Dari bahu, bukan dari siku; tangan dari pipi ke pinggul.</li>
+  <li><strong>Tangan:</strong> Mengepal rileks (seperti memegang kupu-kupu — cukup erat untuk tidak jatuh, cukup lembut untuk tidak meremas).</li>
+  <li><strong>Prinsip:</strong> "Lengan cepat = kaki cepat." Ayunan lengan yang cepat memaksa kaki bergerak lebih cepat.</li>
+</ul>
+
+<h4>Ayunan Kaki</h4>
+<ul>
+  <li><strong>Angkat lutut (high knee):</strong> Lutut diangkat setinggi pinggul untuk langkah panjang.</li>
+  <li><strong>Pendaratan:</strong> Pada <strong>telapak kaki depan (ball of foot)</strong>, bukan tumit. Pendaratan tumit memperlambat dan meningkatkan risiko cedera.</li>
+  <li><strong>Dorongan (push-off):</strong> Kaki belakang mendorong kuat ke belakang-bawah sebelum terangkat.</li>
+  <li><strong>Recovery:</strong> Kaki yang terangkat dilipat rapat (heel to butt) untuk mempercepat ayunan ke depan.</li>
+</ul>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: Sprinter yang "Lari dengan Tumit"</h4>
+  <p>Seorang siswa SMP selalu kalah dalam lomba 100 m padahal kakinya paling panjang di kelas. Analisis guru: ia mendarat dengan tumit (heel strike) seperti lari jarak jauh, bukan dengan telapak kaki depan. Akibatnya, setiap langkah seperti "rem" yang memperlambat. Setelah 6 minggu latihan drill (A-skip, B-skip, high knee) yang memaksa pendaratan pada telapak kaki depan, waktunya membaik 0,8 detik — perbedaan besar di level sekolah.</p>
+  <p><strong>Pembelajaran:</strong> Teknik > genetika. Pelari dengan kaki pendek tetapi teknik benar bisa mengalahkan pelari berkaki panjang dengan teknik salah.</p>
+</div>
+
+<div class="box tips">
+  <h4>💡 Drills Sprint yang Wajib Dilatih</h4>
+  <ol>
+    <li><strong>A-Skip:</strong> Lompat kecil dengan lutut tinggi, pendaratan di telapak kaki depan. 2 × 20 m.</li>
+    <li><strong>B-Skip:</strong> Seperti A-skip, tetapi kaki diluruskan ke depan sebelum mendarat. 2 × 20 m.</li>
+    <li><strong>High Knee Run:</strong> Lari di tempat dengan lutut setinggi pinggul, cepat. 3 × 10 detik.</li>
+    <li><strong>Butt Kick:</strong> Lari dengan tumit menyentuh pantat, cepat. 3 × 10 detik.</li>
+    <li><strong>Stride:</strong> Lari 60 m dengan 80% kecepatan, fokus teknik. 4–6 repetisi.</li>
+  </ol>
+</div>
+
+<!-- 6.4 -->
+<h2 class="sec">6.4 Teknik Memasuki Garis Finis</h2>
+<p>Finishing adalah <strong>fase penentu</strong> dalam sprint ketat. Garis finis ditentukan oleh <strong>torso (badan, bukan kepala, tangan, atau kaki)</strong> yang pertama kali melewati bidang vertikal garis. Karena itu, teknik finishing yang benar bisa memberikan keuntungan 0,05–0,10 detik — cukup untuk mengubah peringkat (Mureika, 2001).</p>
+
+<h3>6.4.1 Dua Teknik Finishing</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Teknik</th><th>Cara Pelaksanaan</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+  <tr><td><strong>Lean (Dada Dicondongkan)</strong></td><td>Saat 1–2 langkah sebelum garis, condongkan dada ke depan dengan cepat, lengan ke belakang</td><td>Mudah dipelajari, risiko jatuh rendah</td><td>Keuntungan waktu lebih kecil</td></tr>
+  <tr><td><strong>Dip (Dada Diputar)</strong></td><td>Saat 1 langkah sebelum garis, putar dada ke satu sisi (bahu depan maju), lengan sisi depan diulurkan ke belakang</td><td>Keuntungan waktu lebih besar (hingga 0,10 dtk)</td><td>Butuh latihan lebih; risiko kehilangan keseimbangan</td></tr>
+</table>
+</div>
+
+<h3>6.4.2 Prinsip Finishing yang Benar</h3>
+<ol>
+  <li><strong>Jangan perlambat sebelum garis:</strong> Banyak pelari pemula "merayakan" 2 meter sebelum finis — ini kesalahan fatal. Sprint penuh sampai 5 meter <em>setelah</em> garis.</li>
+  <li><strong>Pertahankan teknik:</strong> Jangan mengubah langkah atau ayunan lengan mendadak.</li>
+  <li><strong>Lean/dip pada langkah terakhir:</strong> Bukan 3–4 langkah sebelumnya — terlalu dini justru memperlambat.</li>
+  <li><strong>Kepala tetap sejajar:</strong> Jangan mendongak atau menunduk berlebihan.</li>
+  <li><strong>Setelah garis:</strong> Perlambat bertahap, jangan berhenti mendadak (risiko cedera hamstring).</li>
+</ol>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan Umum Finishing</h4>
+  <ul>
+    <li><strong>Menoleh ke lawan:</strong> Kehilangan fokus, kepala berputar, torso terlambat melewati garis.</li>
+    <li><strong>Mengangkat tangan terlalu dini:</strong> Merayakan kemenangan sebelum melewati garis → torso mundur.</li>
+    <li><strong>Melompat ke garis:</strong> Melanggar aturan (harus berlari), risiko jatuh, dan justru memperlambat.</li>
+    <li><strong>Berhenti mendadak:</strong> Risiko cedera hamstring dan betis.</li>
+  </ul>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: Finishing yang Mengubah Peringkat</h4>
+  <p>Pada lomba 100 m antar-SMA, tiga pelari finish hampir bersamaan. Foto finish menunjukkan: pelari A (juara 1) melakukan dip sempurna, pelari B (juara 2) hanya lean, pelari C (juara 3) tidak melakukan teknik finishing sama saja. Perbedaan waktu: 0,08 detik antara A dan C — setara dengan setengah langkah.</p>
+  <p><strong>Pembelajaran:</strong> Finishing adalah "free speed" — keuntungan waktu tanpa usaha tambahan. Latihan finishing 10 menit per sesi bisa menghemat 0,1 detik dalam 4 minggu.</p>
+</div>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Teknik Finishing Lean &amp; Dip</h4>
+  <p>Perbandingan lean dan dip dengan slow-motion, serta analisis foto finish.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 6.5 -->
+<h2 class="sec">6.5 Peraturan Perlombaan Lari Jarak Pendek</h2>
+<h3>6.5.1 Aturan Penting</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Aspek</th><th>Aturan (World Athletics)</th></tr>
+  <tr><td>Start</td><td>Wajib menggunakan start block; tiga aba-aba: "On your marks" → "Set" → pistol</td></tr>
+  <tr><td>False start</td><td>Satu kali false start = diskualifikasi (aturan 2010)</td></tr>
+  <tr><td>Waktu reaksi</td><td>≤ 0,100 detik = false start (terlalu cepat untuk reaksi manusia)</td></tr>
+  <tr><td>Lintasan</td><td>Pelari harus tetap di lintasannya sendiri (tidak boleh keluar/masuk lintasan lain)</td></tr>
+  <tr><td>Gangguan</td><td>Sengaja menghalangi lawan = diskualifikasi</td></tr>
+  <tr><td>Finis</td><td>Ditentukan oleh torso yang pertama melewati bidang vertikal garis finis</td></tr>
+  <tr><td>Foto finish</td><td>Digunakan jika perbedaan waktu sangat tipis (hingga 1/1000 detik)</td></tr>
+</table>
+</div>
+
+<!-- 6.6 -->
+<h2 class="sec">6.6 Aturan Keselamatan dalam Lari Sprint</h2>
+<ul>
+  <li><strong>Pemanasan menyeluruh:</strong> 10–15 menit, termasuk jogging, dynamic stretching (leg swing, high knee, butt kick), dan 2–3 stride 50 m. Hamstring dan betis adalah otot paling rawan cedera sprint.</li>
+  <li><strong>Alas kaki:</strong> Sepatu spike untuk lintasan sintetis; sepatu lari biasa untuk latihan di aspal/rumput. Jangan sprint dengan sandal atau kaki telanjang di permukaan keras.</li>
+  <li><strong>Cek lintasan:</strong> Pastikan tidak ada benda asing, lubang, atau permukaan licin.</li>
+  <li><strong>Progressive overload:</strong> Jangan langsung sprint 100% dari dingin. Mulai dari 60%, naikkan bertahap.</li>
+  <li><strong>Pendinginan:</strong> Jogging pelan 5 menit + peregangan statis setelah sprint untuk mencegah DOMS (Delayed Onset Muscle Soreness).</li>
+  <li><strong>Hidrasi:</strong> Minum 200–300 ml air 30 menit sebelum latihan; hindari sprint dalam kondisi dehidrasi.</li>
+  <li><strong>Penanganan cedera:</strong> Untuk kram, hentikan, peregangan lembut, hidrasi. Untuk strain hamstring, terapkan <strong>RICE</strong> (Pertemuan 1) dan konsultasi medis.</li>
+</ul>
+
+<div class="box warn">
+  <h4>⚠️ Cedera Umum Sprinter</h4>
+  <ul>
+    <li><strong>Strain hamstring:</strong> Cedera paling umum; terjadi saat kaki terayun ke depan dengan kekuatan penuh.</li>
+    <li><strong>Shin splints:</strong> Nyeri tulang kering akibat latihan di permukaan keras.</li>
+    <li><strong>Achilles tendinitis:</strong> Peradangan tendon Achilles akibat pendaratan yang salah.</li>
+    <li><strong>Kram betis:</strong> Akibat dehidrasi atau kelelahan otot.</li>
+  </ul>
+  <p><strong>Pencegahan:</strong> Pemanasan yang cukup, teknik yang benar, progresi beban yang bijak, dan istirahat yang cukup.</p>
+</div>
+
+<!-- 6.7 -->
+<h2 class="sec">6.7 Latihan Terprogram untuk Sprinter Pemula</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Hari</th><th>Fokus</th><th>Contoh Latihan</th></tr>
+  <tr><td>Senin</td><td>Start &amp; Akselerasi</td><td>10 × 10 m start, 6 × 30 m akselerasi</td></tr>
+  <tr><td>Selasa</td><td>Drills &amp; Teknik</td><td>A-skip, B-skip, high knee, butt kick, 4 × 60 m stride</td></tr>
+  <tr><td>Rabu</td><td>Istirahat / Recovery</td><td>Stretching, foam rolling, renang ringan</td></tr>
+  <tr><td>Kamis</td><td>Kecepatan Maksimum</td><td>4 × 60 m, 3 × 80 m (90–95% kecepatan)</td></tr>
+  <tr><td>Jumat</td><td>Speed Endurance</td><td>3 × 150 m, 2 × 200 m (85% kecepatan)</td></tr>
+  <tr><td>Sabtu</td><td>Finishing &amp; Simulasi</td><td>6 × 100 m dengan finishing, 1 × simulasi lomba</td></tr>
+  <tr><td>Minggu</td><td>Istirahat Total</td><td>Tidur cukup, nutrisi baik</td></tr>
+</table>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Lari jarak pendek adalah seni mengoptimalkan tiga fase: <strong>start</strong> yang eksplosif, <strong>berlari</strong> yang efisien, dan <strong>finishing</strong> yang presisi. Start jongkok dengan tiga aba-aba mengajarkan disiplin; fase akselerasi–kecepatan maksimum–pemeliharaan mengajarkan kesabaran dan teknik; finishing lean/dip mengajarkan bahwa kemenangan ditentukan di meter terakhir. Semua itu dibungkus aturan keselamatan: pemanasan menyeluruh, sepatu yang layak, progresi beban yang bijak, dan penanganan cedera yang tepat. Kuasai tekniknya, pahami aturannya, nikmati kecepatannya — dan ingat: <em>sprinter tercepat bukan yang paling kuat, tetapi yang paling efisien mengubah tenaga menjadi kecepatan.</em></p>
+
+<div class="box ref">
+  <h4>📚 Daftar Pustaka</h4>
+  <ul>
+    <li>Bompa, T. O., &amp; Haff, G. G. (2009). <em>Periodization: Theory and Methodology of Training</em> (5th ed.). Champaign: Human Kinetics.</li>
+    <li>Mureika, J. R. (2001). A realistic quasi-physical model of the 100 m dash. <em>Canadian Journal of Physics</em>, 79(8), 697–713.</li>
+    <li>PASI. (2020). <em>Peraturan Perlombaan Atletik Indonesia</em>. Jakarta: Persatuan Atletik Seluruh Indonesia.</li>
+    <li>World Athletics. (2023). <em>Competition Rules 2023</em>. Monaco: World Athletics.</li>
+    <li>Yessis, M. (2009). <em>Explosive Running</em>. New York: McGraw-Hill.</li>
+  </ul>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="5.html">← Pertemuan 5: Bulu Tangkis</a>
+  <a class="btn btn-green" href="7.html">Pertemuan 7: Lompat Jauh →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="quiz-section" id="uji">
+  <h2>📋 Uji Formatif 6: Atletik — Lari Jarak Pendek</h2>
+  <div class="quiz-meta">
+    <span class="chip">📝 Bagian A: PG — 10 soal (skor 10/soal)</span>
+    <span class="chip">✍️ Bagian B: Essay — 5 soal (skor 20/soal)</span>
+    <span class="chip">📚 Materi: Teknik start, berlari, dan memasuki garis finis</span>
+  </div>
+  <p style="color:var(--red);font-weight:700">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</p>
+
+  <form id="ujiForm" action="https://formsubmit.co/da5470866@gmail.com" method="POST">
+    <!-- Hidden FormSubmit config -->
+    <input type="hidden" name="_subject" id="f_subject" value="Hasil Uji Formatif Pertemuan 6 PJOK">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_honey" style="display:none">
+    <input type="hidden" name="skor_pg" id="f_skorpg">
+    <input type="hidden" name="skor_essay" id="f_skoresay">
+    <input type="hidden" name="nilai_akhir" id="f_nilai">
+    <input type="hidden" name="predikat" id="f_pred">
+    <input type="hidden" name="waktu_submit" id="f_waktu">
+
+    <fieldset>
+      <legend>📋 Data Peserta Didik</legend>
+      <div class="grid2">
+        <div><label class="f">Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama_Lengkap" id="d_nama" placeholder="Nama lengkap"></div>
+        <div><label class="f">NIS / NISN <span class="req">*</span></label><input type="text" name="NIS_NISN" id="d_nis" placeholder="Nomor induk siswa"></div>
+        <div><label class="f">Kelas <span class="req">*</span></label>
+          <select name="Kelas" id="d_kelas">
+            <option value="">— Pilih Kelas —</option>
+            <option>VII</option><option>VIII</option><option>IX</option>
+            <option>X</option><option>XI</option><option>XII</option>
+          </select>
+        </div>
+        <div><label class="f">Asal Sekolah <span class="req">*</span></label><input type="text" name="Sekolah" id="d_sekolah" placeholder="Nama sekolah"></div>
+        <div><label class="f">Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal_Ujian" id="d_tanggal"></div>
+        <div><label class="f">Nomor Absen</label><input type="number" name="No_Absen" id="d_absen" placeholder="Opsional" min="1"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A — Pilihan Ganda</legend>
+      <div class="q"><div class="q-text">1. Induk organisasi atletik di Indonesia adalah...</div>
+        <label class="opt"><input type="radio" name="pg1" value="a"> a. PSSI</label>
+        <label class="opt"><input type="radio" name="pg1" value="b"> b. PASI</label>
+        <label class="opt"><input type="radio" name="pg1" value="c"> c. PERBASI</label>
+        <label class="opt"><input type="radio" name="pg1" value="d"> d. PBVSI</label></div>
+      <div class="q"><div class="q-text">2. Nomor-nomor standar lari jarak pendek adalah...</div>
+        <label class="opt"><input type="radio" name="pg2" value="a"> a. 100 m, 200 m, 400 m</label>
+        <label class="opt"><input type="radio" name="pg2" value="b"> b. 800 m, 1500 m, 3000 m</label>
+        <label class="opt"><input type="radio" name="pg2" value="c"> c. 5000 m, 10.000 m, maraton</label>
+        <label class="opt"><input type="radio" name="pg2" value="d"> d. 100 m, 800 m, 5000 m</label></div>
+      <div class="q"><div class="q-text">3. Start yang digunakan dalam lari jarak pendek adalah...</div>
+        <label class="opt"><input type="radio" name="pg3" value="a"> a. Start berdiri</label>
+        <label class="opt"><input type="radio" name="pg3" value="b"> b. Start melayang</label>
+        <label class="opt"><input type="radio" name="pg3" value="c"> c. Start jongkok</label>
+        <label class="opt"><input type="radio" name="pg3" value="d"> d. Start duduk</label></div>
+      <div class="q"><div class="q-text">4. Urutan tiga aba-aba start yang benar adalah...</div>
+        <label class="opt"><input type="radio" name="pg4" value="a"> a. "Set" → "On your marks" → pistol</label>
+        <label class="opt"><input type="radio" name="pg4" value="b"> b. "On your marks" → "Set" → pistol</label>
+        <label class="opt"><input type="radio" name="pg4" value="c"> c. "Siap" → "Bersedia" → pistol</label>
+        <label class="opt"><input type="radio" name="pg4" value="d"> d. Pistol → "On your marks" → "Set"</label></div>
+      <div class="q"><div class="q-text">5. Pada aba-aba "Set", posisi pinggul seharusnya...</div>
+        <label class="opt"><input type="radio" name="pg5" value="a"> a. Lebih rendah dari bahu</label>
+        <label class="opt"><input type="radio" name="pg5" value="b"> b. Sejajar dengan bahu</label>
+        <label class="opt"><input type="radio" name="pg5" value="c"> c. Lebih tinggi dari bahu</label>
+        <label class="opt"><input type="radio" name="pg5" value="d"> d. Menyentuh tanah</label></div>
+      <div class="q"><div class="q-text">6. Fase akselerasi dalam sprint terjadi pada jarak...</div>
+        <label class="opt"><input type="radio" name="pg6" value="a"> a. 0–30 m</label>
+        <label class="opt"><input type="radio" name="pg6" value="b"> b. 30–60 m</label>
+        <label class="opt"><input type="radio" name="pg6" value="c"> c. 60–80 m</label>
+        <label class="opt"><input type="radio" name="pg6" value="d"> d. 80–100 m</label></div>
+      <div class="q"><div class="q-text">7. Pendaratan kaki yang benar saat sprint adalah pada...</div>
+        <label class="opt"><input type="radio" name="pg7" value="a"> a. Tumit</label>
+        <label class="opt"><input type="radio" name="pg7" value="b"> b. Telapak kaki penuh</label>
+        <label class="opt"><input type="radio" name="pg7" value="c"> c. Telapak kaki depan (ball of foot)</label>
+        <label class="opt"><input type="radio" name="pg7" value="d"> d. Ujung jari</label></div>
+      <div class="q"><div class="q-text">8. Rekor dunia 100 m putra saat ini dipegang oleh...</div>
+        <label class="opt"><input type="radio" name="pg8" value="a"> a. Carl Lewis</label>
+        <label class="opt"><input type="radio" name="pg8" value="b"> b. Usain Bolt</label>
+        <label class="opt"><input type="radio" name="pg8" value="c"> c. Tyson Gay</label>
+        <label class="opt"><input type="radio" name="pg8" value="d"> d. Justin Gatlin</label></div>
+      <div class="q"><div class="q-text">9. Waktu reaksi yang dianggap false start adalah...</div>
+        <label class="opt"><input type="radio" name="pg9" value="a"> a. ≤ 0,050 detik</label>
+        <label class="opt"><input type="radio" name="pg9" value="b"> b. ≤ 0,100 detik</label>
+        <label class="opt"><input type="radio" name="pg9" value="c"> c. ≤ 0,150 detik</label>
+        <label class="opt"><input type="radio" name="pg9" value="d"> d. ≤ 0,200 detik</label></div>
+      <div class="q"><div class="q-text">10. Bagian tubuh yang menentukan pemenang di garis finis adalah...</div>
+        <label class="opt"><input type="radio" name="pg10" value="a"> a. Kepala</label>
+        <label class="opt"><input type="radio" name="pg10" value="b"> b. Tangan</label>
+        <label class="opt"><input type="radio" name="pg10" value="c"> c. Torso (badan)</label>
+        <label class="opt"><input type="radio" name="pg10" value="d"> d. Kaki</label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B — Essay</legend>
+      <div class="q"><div class="q-text">1. Jelaskan tiga jenis start jongkok (short, medium, long start) beserta karakteristik dan kapan masing-masing paling tepat digunakan!</div>
+        <textarea name="essay1" id="e1" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">2. Uraikan tiga aba-aba start ("On your marks", "Set", pistol) beserta posisi tubuh yang benar pada setiap aba-aba!</div>
+        <textarea name="essay2" id="e2" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">3. Jelaskan tiga fase berlari dalam sprint (akselerasi, kecepatan maksimum, pemeliharaan) beserta karakteristik tubuh pada setiap fase!</div>
+        <textarea name="essay3" id="e3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">4. Bandingkan teknik finishing lean dan dip! Kapan masing-masing paling tepat digunakan dan apa kelebihannya?</div>
+        <textarea name="essay4" id="e4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">5. Analisis kasus: seorang pelari selalu kalah di 10 meter terakhir padahal memimpin di 80 meter. Kaitkan dengan teknik finishing dan tawarkan solusi latihannya!</div>
+        <textarea name="essay5" id="e5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="score-panel" id="scorePanel">
+      <div style="font-size:.9rem;letter-spacing:1px;opacity:.85">HASIL UJI FORMATIF</div>
+      <div class="big" id="nilaiBig">0</div>
+      <div class="breakdown">Bagian A (PG): <span id="skorA">0</span>/100 &nbsp;|&nbsp; Bagian B (Essay): <span id="skorB">0</span>/100</div>
+      <div class="pred" id="predikat" style="display:none"></div>
+      <div style="font-size:.78rem;margin-top:10px;color:#c9d9ec">*Skor essay bersifat estimasi otomatis; nilai final ditetapkan guru.</div>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn btn-green" id="btnKirim">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-gray" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-red" id="btnEmail">✉️ KIRIM EMAIL DOSEN/GURU</button>
+      <button type="button" class="btn btn-primary" id="btnReset" style="background:var(--yellow);color:var(--navy)">🔄 MULAI ULANG</button>
+    </div>
+    <div id="statusMsg"></div>
+  </form>
+</section>
+
+<div class="nav-bottom" style="margin-bottom:20px">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="5.html">← Pertemuan 5: Bulu Tangkis</a>
+  <a class="btn btn-green" href="7.html">Pertemuan 7: Lompat Jauh →</a>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="thn">2026</span> DIEGO ARMANDO FAJRI — ABI CENTER | <a href="mailto:da5470866@gmail.com">da5470866@gmail.com</a></p>
+    <p style="font-style:italic;color:#9db8dd;margin-top:8px">"Sprinter tercepat bukan yang paling kuat, tetapi yang paling efisien mengubah tenaga menjadi kecepatan."</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('thn').textContent = new Date().getFullYear();
+
+/* ================= KUNCI JAWABAN & PENSKORAN ================= */
+const KUNCI_PG = {pg1:'b',pg2:'a',pg3:'c',pg4:'b',pg5:'c',pg6:'a',pg7:'c',pg8:'b',pg9:'b',pg10:'c'};
+const KEYWORD_ESSAY = {
+  essay1:['short','medium','long','bunch','elongated','start','jongkok','kaki','depan','belakang','tungkai','pendek','panjang','akselerasi','dorongan','telapak'],
+  essay2:['on','your','marks','set','pistol','bersedia','siap','tangan','lutut','pinggul','bahu','block','tembakan','reaksi','false','start'],
+  essay3:['akselerasi','kecepatan','maksimum','pemeliharaan','fase','tubuh','condong','tegak','langkah','frekuensi','panjang','0-30','30-60','60'],
+  essay4:['lean','dip','finishing','dada','condong','putar','torso','garis','finis','keuntungan','waktu','teknik','latihan'],
+  essay5:['kalah','menang','finishing','lean','dip','torso','garis','solusi','latihan','teknik','perlambatan','kecepatan','pemenang']
+};
+
+function getVal(id){return document.getElementById(id).value.trim()}
+function getRadio(name){const el=document.querySelector(`input[name="${name}"]:checked`);return el?el.value:''}
+
+function validateAll(){
+  const data=[['d_nama','Nama Lengkap'],['d_nis','NIS/NISN'],['d_kelas','Kelas'],['d_sekolah','Asal Sekolah'],['d_tanggal','Tanggal Ujian']];
+  for(const [id,label] of data){ if(!getVal(id)){ alert('⚠️ Mohon isi: '+label); document.getElementById(id).focus(); return false; } }
+  for(let i=1;i<=10;i++){ if(!getRadio('pg'+i)){ alert('⚠️ Bagian A belum lengkap! Soal PG nomor '+i+' belum dijawab.'); return false; } }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10){ alert('⚠️ Bagian B belum lengkap! Essay nomor '+i+' terlalu pendek/kosong.'); document.getElementById('e'+i).focus(); return false; } }
+  return true;
+}
+
+function gradeEssay(name){
+  const txt=getVal(name).toLowerCase();
+  const kws=KEYWORD_ESSAY[name];
+  let matches=0; kws.forEach(k=>{ if(txt.includes(k)) matches++; });
+  const lenScore=Math.min(8, Math.floor(txt.length/25));      // kedalaman jawaban
+  const kwScore=Math.min(12, matches*2);                       // ketepatan konsep
+  return Math.min(20, lenScore+kwScore);
+}
+
+let hasil={pg:0,essay:0,akhir:0,pred:''};
+
+function grade(){
+  let pg=0;
+  for(let i=1;i<=10;i++){ if(getRadio('pg'+i)===KUNCI_PG['pg'+i]) pg+=10; }
+  let es=0; for(let i=1;i<=5;i++){ es+=gradeEssay('essay'+i); }
+  const akhir=Math.round((pg+es)/2);
+  hasil={pg,essay:es,akhir,pred: akhir>=85?'Sangat Baik 🏅': akhir>=70?'Baik 👍': akhir>=60?'Cukup 🙂':'Perlu Remedial 📚'};
+  document.getElementById('nilaiBig').textContent=akhir;
+  document.getElementById('skorA').textContent=pg;
+  document.getElementById('skorB').textContent=es;
+  const p=document.getElementById('predikat'); p.textContent=hasil.pred; p.style.display='inline-block';
+  p.style.background= akhir>=70?'var(--green)': akhir>=60?'var(--orange)':'var(--red)';
+}
+
+function fillHidden(){
+  document.getElementById('f_subject').value=`🏅 Uji Formatif Pertemuan 6 (PJOK) — ${getVal('d_nama')} — Kelas ${getVal('d_kelas')} — Nilai ${hasil.akhir}`;
+  document.getElementById('f_skorpg').value=hasil.pg;
+  document.getElementById('f_skoresay').value=hasil.essay;
+  document.getElementById('f_nilai').value=hasil.akhir;
+  document.getElementById('f_pred').value=hasil.pred;
+  document.getElementById('f_waktu').value=new Date().toLocaleString('id-ID');
+}
+
+function setStatus(msg,cls){const s=document.getElementById('statusMsg');s.textContent=msg;s.className=cls;}
+
+/* ================= KIRIM VIA FORMSUBMIT (AJAX) ================= */
+document.getElementById('btnKirim').addEventListener('click', async ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('⏳ Mengirim jawaban ke guru (da5470866@gmail.com)...','wait');
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/da5470866@gmail.com',{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(document.getElementById('ujiForm'))
+    });
+    if(res.ok){ setStatus('✅ Jawaban terkirim! Hasil di atas adalah skor Anda. Terima kasih.','ok'); }
+    else{ throw new Error('Gagal'); }
+  }catch(e){
+    setStatus('⚠️ Hasil dihitung, namun pengiriman email gagal. Coba tombol "KIRIM EMAIL DOSEN/GURU" atau periksa koneksi.','err');
+  }
+});
+
+/* ================= UNDUH PDF (PRINT) ================= */
+document.getElementById('btnPdf').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  setStatus('💡 Pada dialog print, pilih "Save as PDF" untuk menyimpan sebagai PDF.','wait');
+  setTimeout(()=>window.print(),350);
+});
+
+/* ================= UNDUH SKOR (TXT) ================= */
+document.getElementById('btnSkor').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  const t=`==========================================
+LAPORAN SKOR UJI FORMATIF — PERTEMUAN 6
+Lari Jarak Pendek — Buku PJOK | Diego Armando Fajri
+==========================================
+Nama      : ${getVal('d_nama')}
+NIS/NISN  : ${getVal('d_nis')}
+Kelas     : ${getVal('d_kelas')}
+Sekolah   : ${getVal('d_sekolah')}
+Tanggal   : ${getVal('d_tanggal')}
+------------------------------------------
+Bagian A (PG)     : ${hasil.pg}/100
+Bagian B (Essay)  : ${hasil.essay}/100 (estimasi)
+NILAI AKHIR       : ${hasil.akhir}
+Predikat          : ${hasil.pred}
+------------------------------------------
+Dibuat: ${new Date().toLocaleString('id-ID')}
+==========================================`;
+  const blob=new Blob([t],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UjiFormatif6_${getVal('d_nama').replace(/\s+/g,'_')}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+  setStatus('📊 File skor berhasil diunduh.','ok');
+});
+
+/* ================= KIRIM EMAIL (SUBMIT LANGSUNG) ================= */
+document.getElementById('btnEmail').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('📤 Mengirim email ke guru...','wait');
+  document.getElementById('ujiForm').submit();
+});
+
+/* ================= MULAI ULANG ================= */
+document.getElementById('btnReset').addEventListener('click', ()=>{
+  if(!confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang?')) return;
+  document.getElementById('ujiForm').reset();
+  hasil={pg:0,essay:0,akhir:0,pred:''};
+  document.getElementById('nilaiBig').textContent='0';
+  document.getElementById('skorA').textContent='0';
+  document.getElementById('skorB').textContent='0';
+  document.getElementById('predikat').style.display='none';
+  setStatus('🔄 Form dikosongkan. Silakan mulai lagi!','ok');
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+});
+</script>
+</body>
+</html>

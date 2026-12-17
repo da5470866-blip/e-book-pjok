@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Permainan Bola Kecil — Bulu Tangkis | Buku PJOK | Diego Armando Fajri</title>
+<meta name="description" content="Materi Pertemuan 5: Bulu tangkis — cara memegang raket, servis, pukulan, dan peraturan. Dilengkapi uji formatif interaktif.">
+<style>
+  :root{
+    --navy:#123c6e; --blue:#1e6fd9; --sky:#eaf3fd; --yellow:#ffd54a;
+    --green:#3fae4a; --orange:#f59e0b; --red:#e11d48; --ink:#1c2b3a; --muted:#5b6b7c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.7}
+  a{text-decoration:none;color:var(--blue)}
+  .container{width:min(960px,94%);margin-inline:auto}
+  img{max-width:100%}
+
+  /* NAVBAR */
+  .navbar{position:fixed;inset:0 0 auto 0;z-index:1000;background:linear-gradient(90deg,var(--navy),var(--blue));box-shadow:0 3px 14px rgba(0,0,0,.25)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+  .brand{color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+  .brand span{background:var(--yellow);color:var(--navy);padding:2px 8px;border-radius:6px;font-size:.75rem}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{color:#dce9fb;font-size:.85rem;font-weight:600;padding:7px 11px;border-radius:8px;transition:.2s}
+  .nav-links a:hover{background:rgba(255,255,255,.15);color:#fff}
+  .nav-links a.nav-resp{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff}
+
+  /* HERO BAB */
+  .chapter-hero{background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--green));color:#fff;padding:130px 0 56px;text-align:center}
+  .chapter-badge{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:6px 18px;border-radius:999px;letter-spacing:1px;font-size:.85rem;margin-bottom:14px}
+  .chapter-hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15}
+  .chapter-hero p{max-width:680px;margin:14px auto 26px;color:#e6f0fb}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 22px;border-radius:12px;transition:.25s;font-size:.92rem;cursor:pointer;border:none}
+  .btn-primary{background:var(--yellow);color:var(--navy)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-gray{background:#64748b;color:#fff}
+
+  /* KONTEN */
+  .content{padding:50px 0 10px}
+  h2.sec{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--yellow)}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--blue);font-size:1.18rem;margin:26px 0 10px}
+  h4{color:var(--navy);font-size:1.02rem;margin:20px 0 8px}
+  .content p{margin-bottom:14px;text-align:justify}
+  .content ul,.content ol{margin:0 0 16px 26px}
+  .content li{margin-bottom:6px}
+
+  .box{border-radius:14px;padding:20px 24px;margin:22px 0;box-shadow:0 6px 16px rgba(18,60,110,.08)}
+  .box h4{margin-top:0}
+  .box.key{background:#fff8e1;border-left:6px solid var(--yellow)}
+  .box.case{background:var(--sky);border-left:6px solid var(--blue)}
+  .box.reflect{background:#eaf9ec;border-left:6px solid var(--green)}
+  .box.tips{background:#eef4ff;border-left:6px solid #60a5fa}
+  .box.warn{background:#fdeef2;border-left:6px solid var(--red)}
+  .box.ref{background:#f1f5f9;border-left:6px solid #64748b}
+  .box p:last-child{margin-bottom:0}
+
+  .table-wrap{overflow-x:auto;margin:20px 0;border-radius:12px;box-shadow:0 6px 16px rgba(18,60,110,.1)}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;min-width:560px}
+  th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px}
+  td{padding:11px 14px;border-bottom:1px solid #e8eef5;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fafd}
+  tr:last-child td{border-bottom:none}
+
+  .video-box{background:linear-gradient(135deg,#0b2a4d,var(--navy));color:#fff;border-radius:16px;padding:28px;text-align:center;margin:26px 0;border:2px dashed rgba(255,213,74,.5)}
+  .video-box .play{font-size:2.4rem}
+  .video-box h4{color:var(--yellow);margin:8px 0 6px}
+  .video-box p{color:#c9d9ec;font-size:.9rem;margin:0}
+  .video-box small{color:#9db8dd}
+
+  .nav-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:40px 0 10px}
+
+  /* UJI FORMATIF */
+  .quiz-section{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(18,60,110,.12);padding:34px;margin:56px 0;border-top:8px solid var(--green)}
+  .quiz-section h2{color:var(--navy);font-size:1.5rem;margin-bottom:6px}
+  .quiz-meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 26px}
+  .chip{background:var(--sky);color:var(--navy);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px}
+  fieldset{border:2px solid #dbe7f3;border-radius:14px;padding:20px;margin-bottom:24px}
+  legend{font-weight:800;color:var(--navy);padding:0 10px;font-size:1.02rem}
+  .q{margin-bottom:18px;padding-bottom:14px;border-bottom:1px dashed #dbe7f3}
+  .q:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .q-text{font-weight:700;margin-bottom:8px}
+  .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:var(--sky)}
+  .opt input{margin-right:10px}
+  textarea{width:100%;min-height:90px;border:2px solid #dbe7f3;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+  textarea:focus,input:focus,select:focus{outline:none;border-color:var(--blue)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{font-weight:700;font-size:.88rem;color:var(--navy);display:block;margin-bottom:4px}
+  input[type=text],input[type=number],input[type=date],select{width:100%;border:2px solid #dbe7f3;border-radius:10px;padding:10px 12px;font:inherit}
+  .req{color:var(--red)}
+  .score-panel{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:16px;padding:26px;text-align:center;margin:26px 0}
+  .score-panel .big{font-size:3.2rem;font-weight:900;color:var(--yellow);line-height:1}
+  .score-panel .breakdown{margin-top:8px;font-size:.95rem;color:#dce9fb}
+  .score-panel .pred{display:inline-block;margin-top:10px;background:var(--green);padding:6px 18px;border-radius:999px;font-weight:800}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  #statusMsg{margin-top:16px;text-align:center;font-weight:700;min-height:24px}
+  #statusMsg.ok{color:var(--green)} #statusMsg.err{color:var(--red)} #statusMsg.wait{color:var(--orange)}
+
+  footer{background:#0b2a4d;color:#c9d9ec;text-align:center;padding:28px 0;font-size:.88rem;margin-top:60px}
+  footer a{color:var(--yellow)}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.quiz-section{padding:20px}}
+
+  /* PRINT (UNDUH PDF) */
+  @media print{
+    .navbar,.hero-actions,.nav-bottom,.quiz-actions,.no-print,.video-box{display:none!important}
+    .chapter-hero{background:#fff;color:#000;padding:20px 0}
+    .chapter-hero p,.chapter-badge{color:#000}
+    .quiz-section{box-shadow:none;border:none;padding:0}
+    body{background:#fff}
+    .box{box-shadow:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================================================================
+     📌 CATATAN FORMSUBMIT.CO:
+     1. Aktivasi sudah dilakukan melalui submisi pertama (1.html).
+        Semua jawaban Pertemuan 5 langsung masuk sebagai email baru.
+     2. Email dikirim dengan _template=table → rapi berbasis tabel.
+     3. Ganti "index.html" di bawah jika nama file landing Anda
+        "Index.html" (huruf kapital) dan hosting Anda case-sensitive.
+================================================================ -->
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">🏅 PJOK <span>Pertemuan 5</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener" class="nav-resp">💬 Respon Pembaca</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="chapter-hero">
+  <div class="container">
+    <span class="chapter-badge">🏸 PERTEMUAN 5 • BAB 3</span>
+    <h1>Permainan Bola Kecil: Bulu Tangkis</h1>
+    <p>Menguasai teknik dasar <strong>memegang raket</strong>, <strong>servis</strong>, dan <strong>pukulan</strong> (lob, drop shot, smash, netting, drive) serta memahami <strong>peraturan permainan</strong> bulu tangkis.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="index.html#toc">← Kembali ke Daftar Bab</a>
+      <a class="btn btn-ghost" href="#sub1">Mulai Membaca ↓</a>
+      <a class="btn btn-green" href="#uji">📋 Ke Uji Formatif</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MATERI ================= -->
+<main class="container content">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Bulu tangkis (badminton) adalah olahraga raket yang dimainkan oleh dua pemain (tunggal) atau dua pasangan (ganda) yang saling berlawanan, dipisahkan oleh net. Tujuan permainan adalah memukul shuttlecock melewati net agar jatuh di bidang lapangan lawan, dan mencegah lawan melakukan hal yang sama. Bulu tangkis menjadi cabang olahraga yang sangat istimewa bagi Indonesia — karena di cabang inilah nama bangsa berkali-kali berkumandang di panggung dunia lewat Piala Thomas, Piala Uber, hingga medali Olimpiade.</p>
+<p>Keunggulan bulu tangkis sebagai materi PJOK adalah: <strong>biaya terjangkau, bisa dimainkan di ruang sempit, dan aman dari kontak fisik</strong>. Satu raket, satu shuttlecock, dan sebidang halaman sudah cukup untuk memulai. Namun, karena shuttlecock adalah objek ringan yang sangat aerodinamis, teknik memegang raket dan ayunan yang benar menjadi penentu utama — kesalahan kecil pada grip menghasilkan kesalahan besar pada arah dan kekuatan pukulan.</p>
+<p>Pertemuan 5 ini mengupas fondasi bulu tangkis secara runtut: <strong>teknik memegang raket</strong> (forehand &amp; backhand grip), <strong>servis</strong> (pendek, panjang, flick), <strong>pukulan</strong> (lob, drop shot, smash, netting, drive), serta <strong>peraturan permainan</strong> rally point system (PBSI, 2020; BWF, 2022).</p>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><strong>Grip (Pegangan Raket):</strong> Cara memegang raket yang menjadi pangkal semua pukulan. Dua pegangan dasar: <em>forehand grip</em> (membentuk huruf "V" antara ibu jari dan telunjuk) dan <em>backhand grip</em> (ibu jari menekan sisi lebar handle).</p>
+  <p><strong>Servis:</strong> Pukulan pembuka rally. Servis pendek (backhand) untuk ganda, servis panjang (forehand) untuk tunggal.</p>
+  <p><strong>Pukulan Dasar:</strong> Lob (melambung ke belakang), drop shot (jatuh dekat net), smash (keras menukik), netting (halus di net), drive (datar cepat).</p>
+  <p><strong>Rally Point System:</strong> Setiap rally menghasilkan poin; game dimenangkan pada 21 poin (selisih 2, batas 30), best of three.</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: Raket yang "Genggam Erat"</h4>
+  <p>Seorang siswa selalu memukul shuttlecock pendek dan sering menyangkut net, padahal ia sudah mengayun sekuat tenaga. Setelah diamati, guru menemukan penyebabnya: ia menggenggam raket terlalu erat seperti memegang martil, dan posisinya selalu sama (forehand grip) untuk semua pukulan. Akibatnya, pergelangan tangan kaku, ayunan tidak luwes, dan backhand-nya tidak pernah bisa digunakan. Guru melatihnya memegang raket "seperti berjabat tangan" (forehand) dan menambahkan ibu jari pada sisi handle (backhand), lalu latihan pergelangan 10 menit tiap sesi. Setelah 3 minggu, pukulannya jauh lebih bertenaga dan bervariasi.</p>
+  <p><strong>Pembelajaran:</strong> Dalam bulu tangkis, <em>tenaga bukan segalanya — grip dan pergelangan adalah segalanya</em>. Genggaman yang rileks dan tepat menghasilkan kecepatan ayunan yang lebih besar daripada otot lengan yang dipaksa.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Konteks Indonesia</h4>
+  <p>Bulu tangkis adalah "olahraga rakyat" Indonesia — dari gang sempit hingga lapangan semen desa, orang bermain badminton. Guru PJOK dapat memanfaatkan budaya ini: bentuk turnamen kelas dengan aturan sederhana, gunakan shuttlecock plastik (lebih tahan lama untuk latihan), dan ajarkan nilai sportivitas lewat tradisi "jabat tangan sebelum dan sesudah main". Bagi siswa, ingat bahwa teknik yang benar dibangun dari repetisi yang benar — bukan dari seberapa keras kita memukul.</p>
+</div>
+
+<!-- 5.1 -->
+<h2 class="sec" id="sub1">5.1 Hakikat dan Fakta Dasar Bulu Tangkis</h2>
+<p>Akar bulu tangkis dapat ditelusuri dari permainan "Poona" di India pada abad ke-19, yang kemudian dibawa oleh perwira Inggris ke <em>Badminton House</em>, Gloucestershire, dan menjadi nama "badminton" yang kita kenal. Federasi internasional <strong>IBF</strong> (kini <strong>BWF — Badminton World Federation</strong>) berdiri pada 1934. Bulu tangkis resmi menjadi cabang Olimpiade sejak Olimpiade Barcelona 1992.</p>
+<p>Di Indonesia, <strong>PBSI (Persatuan Bulu Tangkis Seluruh Indonesia)</strong> didirikan pada <strong>5 April 1951</strong>. Sejak meraih Piala Thomas pertama pada 1958, Indonesia menjadi salah satu kekuatan besar dunia bersama Tiongkok, Jepang, Denmark, dan Malaysia.</p>
+
+<h3>5.1.1 Fakta dan Spesifikasi Dasar</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Komponen</th><th>Spesifikasi (BWF/PBSI)</th></tr>
+  <tr><td>Lapangan</td><td>Panjang 13,40 m; lebar 6,10 m (ganda) / 5,18 m (tunggal)</td></tr>
+  <tr><td>Net</td><td>Tinggi 1,55 m di tiang; 1,524 m di tengah; jarak tiang ke garis samping 0,76 m</td></tr>
+  <tr><td>Shuttlecock</td><td>Berat 4,74–5,50 g; 14 helai bulu angsa dengan pangkal gabus; diameter lingkaran bulu 63–68 mm</td></tr>
+  <tr><td>Raket</td><td>Panjang maksimal 68 cm; lebar maksimal 23 cm; berat 70–100 g (umumnya 80–90 g)</td></tr>
+  <tr><td>Pemain</td><td>Tunggal: 1 vs 1 • Ganda: 2 vs 2 • Ganda campuran: pasangan putra-putri</td></tr>
+  <tr><td>Sistem Skor</td><td>Rally point system: 21 poin per game (menang selisih 2; batas 30), best of three</td></tr>
+  <tr><td>Induk organisasi</td><td>Dunia: <strong>BWF</strong> (berdiri 1934) • Indonesia: <strong>PBSI</strong> (berdiri 5 April 1951)</td></tr>
+</table>
+</div>
+
+<h3>5.1.2 Bulu Tangkis sebagai Open Skill dengan Tempo Tinggi</h3>
+<p>Bulu tangkis adalah <strong>open skill</strong> berkecepatan sangat tinggi: shuttlecock dapat melaju lebih dari 400 km/jam pada smash profesional, dan pemain harus bereaksi dalam hitungan milidetik sambil bergerak ke segala penjuru lapangan (footwork). Karena itu, latihan bulu tangkis tidak bisa hanya memukul — tetapi harus memadukan <strong>teknik + footwork + reaksi</strong> dalam satu kesatuan (Morton, 2004).</p>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Teknik Dasar Bulu Tangkis — Grip, Servis, Pukulan</h4>
+  <p>Demonstrasi lengkap pegangan raket, servis pendek/panjang, dan pukulan dasar dengan slow-motion.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 5.2 -->
+<h2 class="sec">5.2 Cara Memegang Raket (Grip)</h2>
+<p>Grip adalah <strong>pondasi semua teknik</strong>. Pegangan yang benar memungkinkan pergelangan tangan bebas bergerak, menghasilkan pukulan yang akurat dan bertenaga tanpa memaksa lengan. Pegangan yang salah membuat pukulan lemah, tidak terarah, dan berisiko cedera pergelangan.</p>
+
+<h3>5.2.1 Dua Pegangan Dasar</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Jenis Grip</th><th>Cara Memegang</th><th>Kelebihan</th><th>Kapan Digunakan</th></tr>
+  <tr><td><strong>Forehand Grip</strong></td><td>Raket dipegang seperti "berjabat tangan" dengan handle; ibu jari dan telunjuk membentuk huruf "V" di sisi atas handle; genggaman rileks</td><td>Ayunan luas, cocok untuk smash, lob, drive sisi kanan</td><td>Pukulan forehand (sisi dominan)</td></tr>
+  <tr><td><strong>Backhand Grip</strong></td><td>Dari posisi forehand, raket diputar sedikit; <strong>ibu jari menekan sisi lebar (pipi) handle</strong> sebagai tumpuan dorongan</td><td>Tenaga dorongan ibu jari, efektif untuk bola sempit di sisi non-dominan</td><td>Pukulan backhand, servis pendek, netting backhand</td></tr>
+</table>
+</div>
+
+<h3>5.2.2 Variasi Pegangan Tambahan</h3>
+<ul>
+  <li><strong>Finger grip (American grip):</strong> Genggaman digeser lebih ke atas handle untuk kontrol netting yang lebih halus.</li>
+  <li><strong>Combination grip:</strong> Pergantian cepat forehand ↔ backhand sesuai arah datangnya shuttlecock — inilah yang membedakan pemain mahir dari pemula.</li>
+</ul>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan Umum Grip</h4>
+  <ul>
+    <li><strong>Genggam martil:</strong> Semua jari menggenggam erat → pergelangan kaku, pukulan pendek.</li>
+    <li><strong>Posisi "V" salah:</strong> Huruf V ibu jari-telunjuk mengarah ke depan (bukan ke samping) → wajah raket miring, arah bola melenceng.</li>
+    <li><strong>Tidak pernah ganti ke backhand:</strong> Semua bola sisi kiri dipukul forehand dengan memutar badan → lambat dan tidak akurat.</li>
+    <li><strong>Genggam handle paling bawah:</strong> Tenaga ayunan besar tetapi kontrol hilang (hanya cocok untuk smash jarak jauh).</li>
+  </ul>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Grip: "5 Menit Tanpa Bola"</h4>
+  <ol>
+    <li>Ubah forehand → backhand → forehand secara bergantian tanpa melihat raket. 30 kali.</li>
+    <li>Pegang raket rileks, putar pergelangan membentuk angka 8 di udara. 1 menit.</li>
+    <li>Latih "snap" pergelangan: ayunkan raket pelan, rasakan getaran di ujung handle.</li>
+    <li>Uji: jika shuttlecock selalu jatuh miring, periksa apakah wajah raket tegak lurus arah target.</li>
+  </ol>
+</div>
+
+<!-- 5.3 -->
+<h2 class="sec">5.3 Teknik Dasar Servis</h2>
+<p>Servis adalah <strong>pukulan pembuka rally</strong>. Servis yang baik memaksa lawan mengembalikan bola dalam posisi tidak nyaman, sehingga kita siap menyerang pada pukulan berikutnya. Dalam bulu tangkis modern, servis — khususnya servis pendek — menjadi senjata strategis, bukan sekadar formalitas memulai permainan.</p>
+
+<h3>5.3.1 Jenis-Jenis Servis</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Jenis Servis</th><th>Teknik</th><th>Karakteristik</th><th>Kapan Digunakan</th></tr>
+  <tr><td><strong>Servis Pendek (Short Serve)</strong></td><td>Backhand grip; bola dipukul rendah melewati net, jatuh dekat garis servis pendek</td><td>Aman, sulit diserang smash, memaksa lawan bermain di net</td><td>Utama pada permainan ganda</td></tr>
+  <tr><td><strong>Servis Panjang (Long Serve)</strong></td><td>Forehand grip; bola dipukul melambung tinggi ke belakang lapangan</td><td>Mendorong lawan ke belakang, memberi waktu kita bersiap</td><td>Umum pada tunggal (sering mengejutkan lawan)</td></tr>
+  <tr><td><strong>Flick Serve</strong></td><td>Gerakan awal seperti servis pendek, lalu pergelangan "menyentak" memukul bola cepat ke belakang</td><td>Menipu, tiba-tiba</td><td>Saat lawan sudah maju ke depan</td></tr>
+  <tr><td><strong>Drive Serve</strong></td><td>Servis datar cepat ke sisi lawan</td><td>Agresif, berisiko</td><td>Langka; untuk kejutan</td></tr>
+</table>
+</div>
+
+<h3>5.3.2 Teknik Servis Pendek (Backhand) — Paling Sering Digunakan</h3>
+<ol>
+  <li><strong>Sikap awal:</strong> Berdiri dekat garis servis pendek, kaki kiri di depan (untuk pemain tangan kanan), lutut sedikit ditekuk.</li>
+  <li><strong>Pegangan:</strong> Raket dengan backhand grip; shuttlecock dipegang dengan tangan kiri di depan badan, bulu menghadap raket.</li>
+  <li><strong>Perkenaan:</strong> Pukul bola dengan dorongan ibu jari, wajah raket sedikit miring ke bawah agar bola meluncur tipis melewati net.</li>
+  <li><strong>Target:</strong> Bola jatuh sedekat mungkin dengan garis servis pendek lawan.</li>
+  <li><strong>Aturan penting:</strong> Saat memukul, kepala raket harus lebih rendah dari tangan, dan bola dipukul di bawah pinggang (1,15 m pada level internasional).</li>
+</ol>
+
+<h3>5.3.3 Teknik Servis Panjang (Forehand)</h3>
+<ol>
+  <li><strong>Sikap awal:</strong> Berdiri ± 1 m dari garis servis pendek, kaki kiri di depan, raket forehand grip di samping badan.</li>
+  <li><strong>Lambungan:</strong> Lepas shuttlecock dari tangan kiri sejajar pinggang.</li>
+  <li><strong>Ayunan:</strong> Ayunkan raket dari belakang ke depan-atas, pergelangan snap, bola dipukul saat turun setinggi pinggang.</li>
+  <li><strong>Target:</strong> Bola melambung tinggi dan jatuh sedekat mungkin dengan garis belakang lapangan lawan.</li>
+</ol>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: Servis Pendek yang Mengubah Ganda</h4>
+  <p>Sebuah pasangan ganda SMP selalu kalah karena servis mereka melambung tinggi dan langsung di-smash lawan. Guru PJOK melatih servis pendek backhand dengan target: 10 servis berturut-turut harus jatuh di area garis servis pendek (dibatasi koran yang digelar). Setelah 4 minggu, servis mereka menjadi rendah dan tajam, lawan kesulitan menyerang, dan pasangan tersebut berhasil lolos ke babak gugur turnamen kota.</p>
+  <p><strong>Pembelajaran:</strong> Servis pendek yang konsisten adalah "senjata pertama" ganda. Lebih baik servis aman dan rendah daripada servis keras tetapi melambung.</p>
+</div>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Servis Pendek &amp; Panjang yang Benar</h4>
+  <p>Perbandingan teknik backhand short serve dan forehand long serve dengan sudut pandang samping.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 5.4 -->
+<h2 class="sec">5.4 Teknik Dasar Pukulan</h2>
+<p>Setelah servis, permainan ditentukan oleh kualitas pukulan. Lima pukulan dasar berikut harus dikuasai agar pemain bisa menyerang, bertahan, dan mengatur tempo.</p>
+
+<h3>5.4.1 Lima Pukulan Dasar</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Pukulan</th><th>Teknik</th><th>Tujuan</th><th>Situasi Penggunaan</th></tr>
+  <tr><td><strong>Lob / Clear</strong></td><td>Ayunan penuh dari atas kepala, bola dipukul melambung tinggi ke belakang</td><td>Mendorong lawan ke belakang, memulihkan posisi</td><td>Bertahan, memberi waktu footwork</td></tr>
+  <tr><td><strong>Drop Shot</strong></td><td>Gerakan awal seperti smash/lob, tetapi perkenaan diperhalus agar bola jatuh dekat net</td><td>Menipu lawan yang mundur</td><td>Saat lawan berdiri di belakang</td></tr>
+  <tr><td><strong>Smash</strong></td><td>Ayunan keras dari atas dengan snap pergelangan, badan melompat, bola dipukul menukik</td><td>Menyerang, mencetak poin cepat</td><td>Bola melambung tinggi di depan</td></tr>
+  <tr><td><strong>Netting</strong></td><td>Pukulan halus dekat net, bola melintir tipis melewati net</td><td>Memaksa lawan mengangkat bola</td><td>Serangan halus di depan net</td></tr>
+  <tr><td><strong>Drive</strong></td><td>Pukulan datar cepat setinggi net, biasanya backhand</td><td>Menekan, mencegah lawan menyerang</td><td>Permainan cepat ganda</td></tr>
+</table>
+</div>
+
+<h3>5.4.2 Teknik Smash — Pukulan Penyerang Utama</h3>
+<ol>
+  <li><strong>Siap:</strong> Posisi badan menyamping net, bahu non-pukul menghadap net.</li>
+  <li><strong>Footwork &amp; lompat:</strong> Bergerak ke belakang bola, tolakkan kaki untuk melompat.</li>
+  <li><strong>Busur ayunan:</strong> Raket di belakang kepala, siku tinggi, badan melengkung (arch).</li>
+  <li><strong>Perkenaan:</strong> Pukul bola di titik tertinggi, wajah raket sedikit miring ke bawah, snap pergelangan.</li>
+  <li><strong>Follow through &amp; mendarat:</strong> Ayunan berlanjut ke samping, mendarat dengan lutut ditekuk.</li>
+</ol>
+
+<h3>5.4.3 Prinsip "Gerakan Menyamar" (Deception)</h3>
+<p>Kekuatan sejati pemain bulu tangkis terletak pada <strong>kesamaan gerakan awal</strong> untuk berbagai pukulan: lob, drop, dan smash dimulai dengan ayunan yang nyaris identik, baru berbeda pada momen perkenaan. Lawan tidak bisa membaca niat sebelum bola terpukul. Karena itu, latihan pukulan harus selalu <em>meniru</em> gerakan awal smash saat berlatih drop shot, dan sebaliknya (Morton, 2004).</p>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: Drop Shot yang Menangkan Final</h4>
+  <p>Pada final antar-SMP, seorang siswa yang fisiknya lebih lemah dari lawan memilih strategi: ia konsisten melakukan lob tinggi, lalu tiba-tiba mengganti ayunan smash-nya menjadi drop shot saat lawan sudah mundur. Lawan yang mengandalkan smash keras kehabisan tenaga berlari bolak-balik. Strategi drop shot + lob membuatnya menang 2-1.</p>
+  <p><strong>Pembelajaran:</strong> Bulu tangkis adalah "catur dengan raket". Variasi pukulan (lob–drop–smash) mengalahkan kekuatan tunggal. Pemain yang cerdik mengatur tempo, bukan hanya memukul keras.</p>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Mandiri: Shadow Badminton</h4>
+  <ol>
+    <li>Lakukan footwork dasar (6 penjuru) tanpa bola, 2 × 1 menit.</li>
+    <li>Shadow stroke: ayunan forehand 20 kali, backhand 20 kali, fokus snap pergelangan.</li>
+    <li>Latih servis pendek ke dinding (jarak 2 m, target garis setinggi net).</li>
+    <li>Rekam video ayunan sendiri, bandingkan dengan video tutorial.</li>
+  </ol>
+</div>
+
+<!-- 5.5 -->
+<h2 class="sec">5.5 Peraturan Permainan</h2>
+<h3>5.5.1 Aturan Skor dan Servis</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Aspek</th><th>Aturan (BWF/PBSI)</th></tr>
+  <tr><td>Format</td><td>Best of three games; setiap game 21 poin rally point</td></tr>
+  <tr><td>Deuce</td><td>Skor 20-20 → harus selisih 2 poin; batas maksimal 30 poin</td></tr>
+  <tr><td>Interval</td><td>Jeda 60 detik saat 11 poin; jeda 2 menit antar game</td></tr>
+  <tr><td>Tempat servis</td><td>Pemegang poin genap servis dari kotak kanan; poin ganjil dari kotak kiri</td></tr>
+  <tr><td>Servis valid</td><td>Bola dipukul di bawah pinggang; kepala raket lebih rendah dari tangan; bola mengenai raket utuh (tidak "carry")</td></tr>
+  <tr><td>Let</td><td>Poin diulang (mis. shuttlecock tersangkut di net saat servis, atau gangguan luar)</td></tr>
+</table>
+</div>
+
+<h3>5.5.2 Pelanggaran (Faults) Umum</h3>
+<ul>
+  <li><strong>Service fault:</strong> Memukul bola di atas pinggang atau raket lebih tinggi dari tangan saat servis.</li>
+  <li><strong>Out:</strong> Shuttlecock jatuh di luar garis lapangan.</li>
+  <li><strong>Net touch:</strong> Raket, badan, atau pakaian menyentuh net saat bola masih dalam permainan.</li>
+  <li><strong>Over the net:</strong> Memukul bola di atas net sebelum bola melewati net ke sisi kita.</li>
+  <li><strong>Double hit:</strong> Shuttlecock tersentuh dua kali oleh raket dalam satu pukulan.</li>
+  <li><strong>Shuttlecock tersangkut:</strong> Saat servis, bola tersangkut di pita net = fault (kecuali jatuh ke sisi lawan = servis sah).</li>
+</ul>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan yang Sering Terjadi Saat Bermain</h4>
+  <ul>
+    <li>Servis melambung tinggi → langsung di-smash lawan.</li>
+    <li>Berdiri diam setelah memukul → selalu kembali ke posisi tengah (base) dengan footwork.</li>
+    <li>Mengejar bola dengan tangan/raket menjulur → bergeraklah dengan kaki, bukan dengan tangan.</li>
+    <li>Protes berlebihan ke wasit → kartu kuning hingga diskualifikasi.</li>
+  </ul>
+</div>
+
+<!-- 5.6 -->
+<h2 class="sec">5.6 Keselamatan Bermain Bulu Tangkis</h2>
+<ul>
+  <li><strong>Pemanasan:</strong> 8–10 menit, fokus pada pergelangan tangan, siku, bahu, lutut, dan betis — area yang paling bekerja saat ayunan dan lompatan.</li>
+  <li><strong>Alas kaki:</strong> Sepatu indoor dengan sol karet tidak licin; hindari sepatu bersol keras di lantai licin.</li>
+  <li><strong>Cek场地:</strong> Pastikan lantai kering, tidak ada genangan, dan jarak antar-lapangan cukup agar tidak bertabrakan.</li>
+  <li><strong>Perhatikan lingkungan:</strong> Jangan mengayun raket saat ada orang di samping/belakang; awasi shuttlecock yang melayang di dekat wajah.</li>
+  <li><strong>Ukuran raket:</strong> Untuk siswa, gunakan raket ringan (70–85 g) dengan grip sesuai ukuran tangan agar pergelangan tidak terbebani.</li>
+  <li><strong>Penanganan cedera:</strong> Keseleo dan memar → metode <strong>RICE</strong> (Pertemuan 1); nyeri siku/bahu berkepanjangan → konsultasi medis (waspadai <em>tennis elbow</em> dari teknik ayunan yang salah).</li>
+</ul>
+
+<!-- 5.7 -->
+<h2 class="sec">5.7 Kesalahan Umum dan Cara Memperbaikinya</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Kesalahan</th><th>Penyebab</th><th>Solusi</th></tr>
+  <tr><td>Smash tidak tajam/menyangkut net</td><td>Perkenaan terlalu rendah, pergelangan tidak snap</td><td>Pukul di titik tertinggi; latihan snap pergelangan</td></tr>
+  <tr><td>Drop shot melambung</td><td>Wajah raket terlalu terbuka</td><td>Miringkan raket sedikit ke bawah, kontak halus</td></tr>
+  <tr><td>Backhand lemah</td><td>Belum pakai ibu jari sebagai tumpuan</td><td>Latih backhand grip + drive backhand berpasangan</td></tr>
+  <tr><td>Sering terlambat sampai bola</td><td>Footwork buruk, tidak kembali ke base</td><td>Latih shadow footwork 6 penjuru</td></tr>
+  <tr><td>Netting selalu tinggi</td><td>Pegangan terlalu erat, ayunan besar</td><td>Finger grip, ayunan kecil dari pergelangan</td></tr>
+</table>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Bulu tangkis dimulai dari yang paling sederhana: <strong>cara memegang raket</strong>. Dari grip yang benar lahir servis yang tajam, lob yang tinggi, drop yang menipu, smash yang menghunjam, dan netting yang halus. Servis pendek mengajarkan kesabaran, servis panjang mengajarkan penempatan, dan variasi pukulan mengajarkan kecerdasan membaca lawan. Semua dibungkus aturan rally point 21 dan keselamatan: pemanasan, sepatu layak, dan ayunan yang aman. Kuasai tekniknya, pahami aturannya, nikmati permainannya — dan ingat: <em>di bulu tangkis, yang menang bukan yang paling kuat memukul, tetapi yang paling cerdik mengatur tempo.</em></p>
+
+<div class="box ref">
+  <h4>📚 Daftar Pustaka</h4>
+  <ul>
+    <li>BWF. (2022). <em>Laws of Badminton 2022</em>. Kuala Lumpur: Badminton World Federation.</li>
+    <li>Lutan, R. (2001). <em>Belajar Keterampilan Motorik: Pengantar Teori dan Metode</em>. Jakarta: Direktorat Jenderal Olahraga Depdikbud.</li>
+    <li>Morton, B. (2004). <em>Badminton: Steps to Success</em>. Champaign: Human Kinetics.</li>
+    <li>PBSI. (2020). <em>Peraturan Permainan Bulu Tangkis</em>. Jakarta: Persatuan Bulu Tangkis Seluruh Indonesia.</li>
+    <li>Sukintaka. (2002). <em>Teori Bermain</em>. Jakarta: Direktorat Jenderal Olahraga Depdikbud.</li>
+  </ul>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="4.html">← Pertemuan 4: Bola Basket</a>
+  <a class="btn btn-green" href="6.html">Pertemuan 6: Atletik — Lari Jarak Pendek →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="quiz-section" id="uji">
+  <h2>📋 Uji Formatif 5: Permainan Bola Kecil — Bulu Tangkis</h2>
+  <div class="quiz-meta">
+    <span class="chip">📝 Bagian A: PG — 10 soal (skor 10/soal)</span>
+    <span class="chip">✍️ Bagian B: Essay — 5 soal (skor 20/soal)</span>
+    <span class="chip">📚 Materi: Cara memegang raket, servis, pukulan, dan peraturan</span>
+  </div>
+  <p style="color:var(--red);font-weight:700">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</p>
+
+  <form id="ujiForm" action="https://formsubmit.co/da5470866@gmail.com" method="POST">
+    <!-- Hidden FormSubmit config -->
+    <input type="hidden" name="_subject" id="f_subject" value="Hasil Uji Formatif Pertemuan 5 PJOK">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_honey" style="display:none">
+    <input type="hidden" name="skor_pg" id="f_skorpg">
+    <input type="hidden" name="skor_essay" id="f_skoresay">
+    <input type="hidden" name="nilai_akhir" id="f_nilai">
+    <input type="hidden" name="predikat" id="f_pred">
+    <input type="hidden" name="waktu_submit" id="f_waktu">
+
+    <fieldset>
+      <legend>📋 Data Peserta Didik</legend>
+      <div class="grid2">
+        <div><label class="f">Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama_Lengkap" id="d_nama" placeholder="Nama lengkap"></div>
+        <div><label class="f">NIS / NISN <span class="req">*</span></label><input type="text" name="NIS_NISN" id="d_nis" placeholder="Nomor induk siswa"></div>
+        <div><label class="f">Kelas <span class="req">*</span></label>
+          <select name="Kelas" id="d_kelas">
+            <option value="">— Pilih Kelas —</option>
+            <option>VII</option><option>VIII</option><option>IX</option>
+            <option>X</option><option>XI</option><option>XII</option>
+          </select>
+        </div>
+        <div><label class="f">Asal Sekolah <span class="req">*</span></label><input type="text" name="Sekolah" id="d_sekolah" placeholder="Nama sekolah"></div>
+        <div><label class="f">Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal_Ujian" id="d_tanggal"></div>
+        <div><label class="f">Nomor Absen</label><input type="number" name="No_Absen" id="d_absen" placeholder="Opsional" min="1"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A — Pilihan Ganda</legend>
+      <div class="q"><div class="q-text">1. Induk organisasi bulu tangkis Indonesia adalah...</div>
+        <label class="opt"><input type="radio" name="pg1" value="a"> a. PERBASI</label>
+        <label class="opt"><input type="radio" name="pg1" value="b"> b. PBVSI</label>
+        <label class="opt"><input type="radio" name="pg1" value="c"> c. PBSI</label>
+        <label class="opt"><input type="radio" name="pg1" value="d"> d. PSSI</label></div>
+      <div class="q"><div class="q-text">2. PBSI didirikan pada tanggal...</div>
+        <label class="opt"><input type="radio" name="pg2" value="a"> a. 5 April 1951</label>
+        <label class="opt"><input type="radio" name="pg2" value="b"> b. 23 Oktober 1951</label>
+        <label class="opt"><input type="radio" name="pg2" value="c"> c. 19 April 1930</label>
+        <label class="opt"><input type="radio" name="pg2" value="d"> d. 22 Januari 1955</label></div>
+      <div class="q"><div class="q-text">3. Tinggi net bulu tangkis adalah...</div>
+        <label class="opt"><input type="radio" name="pg3" value="a"> a. 2,43 m</label>
+        <label class="opt"><input type="radio" name="pg3" value="b"> b. 1,55 m</label>
+        <label class="opt"><input type="radio" name="pg3" value="c"> c. 3,05 m</label>
+        <label class="opt"><input type="radio" name="pg3" value="d"> d. 2,24 m</label></div>
+      <div class="q"><div class="q-text">4. Pegangan raket yang posisinya seperti "berjabat tangan" disebut...</div>
+        <label class="opt"><input type="radio" name="pg4" value="a"> a. Backhand grip</label>
+        <label class="opt"><input type="radio" name="pg4" value="b"> b. Forehand grip</label>
+        <label class="opt"><input type="radio" name="pg4" value="c"> c. American grip</label>
+        <label class="opt"><input type="radio" name="pg4" value="d"> d. Finger grip</label></div>
+      <div class="q"><div class="q-text">5. Pada backhand grip, tumpuan utama tenaga dorongan berasal dari...</div>
+        <label class="opt"><input type="radio" name="pg5" value="a"> a. Ibu jari yang menekan sisi handle</label>
+        <label class="opt"><input type="radio" name="pg5" value="b"> b. Kelingking</label>
+        <label class="opt"><input type="radio" name="pg5" value="c"> c. Telapak tangan</label>
+        <label class="opt"><input type="radio" name="pg5" value="d"> d. Siku</label></div>
+      <div class="q"><div class="q-text">6. Pukulan melambung tinggi ke belakang lapangan untuk memulihkan posisi disebut...</div>
+        <label class="opt"><input type="radio" name="pg6" value="a"> a. Smash</label>
+        <label class="opt"><input type="radio" name="pg6" value="b"> b. Drop shot</label>
+        <label class="opt"><input type="radio" name="pg6" value="c"> c. Lob / clear</label>
+        <label class="opt"><input type="radio" name="pg6" value="d"> d. Drive</label></div>
+      <div class="q"><div class="q-text">7. Servis pendek dalam permainan ganda umumnya menggunakan teknik...</div>
+        <label class="opt"><input type="radio" name="pg7" value="a"> a. Forehand long serve</label>
+        <label class="opt"><input type="radio" name="pg7" value="b"> b. Backhand short serve</label>
+        <label class="opt"><input type="radio" name="pg7" value="c"> c. Flick serve</label>
+        <label class="opt"><input type="radio" name="pg7" value="d"> d. Jump serve</label></div>
+      <div class="q"><div class="q-text">8. Pukulan keras menukik ke bawah untuk menyerang disebut...</div>
+        <label class="opt"><input type="radio" name="pg8" value="a"> a. Netting</label>
+        <label class="opt"><input type="radio" name="pg8" value="b"> b. Smash</label>
+        <label class="opt"><input type="radio" name="pg8" value="c"> c. Lob</label>
+        <label class="opt"><input type="radio" name="pg8" value="d"> d. Servis</label></div>
+      <div class="q"><div class="q-text">9. Sistem skor bulu tangkis (rally point) menetapkan satu game dimenangkan pada poin...</div>
+        <label class="opt"><input type="radio" name="pg9" value="a"> a. 11 poin</label>
+        <label class="opt"><input type="radio" name="pg9" value="b"> b. 15 poin</label>
+        <label class="opt"><input type="radio" name="pg9" value="c"> c. 21 poin</label>
+        <label class="opt"><input type="radio" name="pg9" value="d"> d. 25 poin</label></div>
+      <div class="q"><div class="q-text">10. Lebar lapangan bulu tangkis untuk permainan ganda adalah...</div>
+        <label class="opt"><input type="radio" name="pg10" value="a"> a. 5,18 m</label>
+        <label class="opt"><input type="radio" name="pg10" value="b"> b. 6,10 m</label>
+        <label class="opt"><input type="radio" name="pg10" value="c"> c. 7,00 m</label>
+        <label class="opt"><input type="radio" name="pg10" value="d"> d. 9,00 m</label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B — Essay</legend>
+      <div class="q"><div class="q-text">1. Jelaskan perbedaan forehand grip dan backhand grip beserta cara memegang dan kapan masing-masing digunakan!</div>
+        <textarea name="essay1" id="e1" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">2. Uraikan teknik servis pendek (backhand) dan servis panjang (forehand), termasuk aturan servis yang sah menurut BWF!</div>
+        <textarea name="essay2" id="e2" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">3. Bandingkan pukulan lob, drop shot, dan smash! Jelaskan tujuan dan situasi penggunaan masing-masing!</div>
+        <textarea name="essay3" id="e3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">4. Rancang satu latihan sederhana untuk meningkatkan footwork dan variasi pukulan di sekolah, beserta indikator keberhasilannya!</div>
+        <textarea name="essay4" id="e4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">5. Analisis kasus: seorang siswa selalu kalah karena servisnya melambung tinggi dan langsung di-smash lawan. Kaitkan dengan teknik servis pendek dan tawarkan solusi latihannya!</div>
+        <textarea name="essay5" id="e5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="score-panel" id="scorePanel">
+      <div style="font-size:.9rem;letter-spacing:1px;opacity:.85">HASIL UJI FORMATIF</div>
+      <div class="big" id="nilaiBig">0</div>
+      <div class="breakdown">Bagian A (PG): <span id="skorA">0</span>/100 &nbsp;|&nbsp; Bagian B (Essay): <span id="skorB">0</span>/100</div>
+      <div class="pred" id="predikat" style="display:none"></div>
+      <div style="font-size:.78rem;margin-top:10px;color:#c9d9ec">*Skor essay bersifat estimasi otomatis; nilai final ditetapkan guru.</div>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn btn-green" id="btnKirim">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-gray" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-red" id="btnEmail">✉️ KIRIM EMAIL DOSEN/GURU</button>
+      <button type="button" class="btn btn-primary" id="btnReset" style="background:var(--yellow);color:var(--navy)">🔄 MULAI ULANG</button>
+    </div>
+    <div id="statusMsg"></div>
+  </form>
+</section>
+
+<div class="nav-bottom" style="margin-bottom:20px">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="4.html">← Pertemuan 4: Bola Basket</a>
+  <a class="btn btn-green" href="6.html">Pertemuan 6: Atletik — Lari Jarak Pendek →</a>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="thn">2026</span> DIEGO ARMANDO FAJRI — ABI CENTER | <a href="mailto:da5470866@gmail.com">da5470866@gmail.com</a></p>
+    <p style="font-style:italic;color:#9db8dd;margin-top:8px">"Di bulu tangkis, yang menang bukan yang paling kuat memukul, tetapi yang paling cerdik mengatur tempo."</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('thn').textContent = new Date().getFullYear();
+
+/* ================= KUNCI JAWABAN & PENSKORAN ================= */
+const KUNCI_PG = {pg1:'c',pg2:'a',pg3:'b',pg4:'b',pg5:'a',pg6:'c',pg7:'b',pg8:'b',pg9:'c',pg10:'b'};
+const KEYWORD_ESSAY = {
+  essay1:['forehand','backhand','grip','pegangan','ibu jari','telunjuk','v','jabat','sisi','handle','pukulan','bola','kanan','kiri','raket','rileks'],
+  essay2:['servis','pendek','panjang','backhand','forehand','pinggang','raket','rendah','garis','target','net','aturan','sah','lambungan'],
+  essay3:['lob','drop','smash','melambung','dekat','net','keras','menukik','bertahan','menyerang','menipu','situasi','tujuan','ayunan'],
+  essay4:['latihan','footwork','pukulan','target','indikator','shadow','bergerak','base','repetisi','variasi','lob','drop','smash','jarak'],
+  essay5:['servis','melambung','smash','lawan','pendek','backhand','target','solusi','latihan','kalah','teknik','perbaikan','garis']
+};
+
+function getVal(id){return document.getElementById(id).value.trim()}
+function getRadio(name){const el=document.querySelector(`input[name="${name}"]:checked`);return el?el.value:''}
+
+function validateAll(){
+  const data=[['d_nama','Nama Lengkap'],['d_nis','NIS/NISN'],['d_kelas','Kelas'],['d_sekolah','Asal Sekolah'],['d_tanggal','Tanggal Ujian']];
+  for(const [id,label] of data){ if(!getVal(id)){ alert('⚠️ Mohon isi: '+label); document.getElementById(id).focus(); return false; } }
+  for(let i=1;i<=10;i++){ if(!getRadio('pg'+i)){ alert('⚠️ Bagian A belum lengkap! Soal PG nomor '+i+' belum dijawab.'); return false; } }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10){ alert('⚠️ Bagian B belum lengkap! Essay nomor '+i+' terlalu pendek/kosong.'); document.getElementById('e'+i).focus(); return false; } }
+  return true;
+}
+
+function gradeEssay(name){
+  const txt=getVal(name).toLowerCase();
+  const kws=KEYWORD_ESSAY[name];
+  let matches=0; kws.forEach(k=>{ if(txt.includes(k)) matches++; });
+  const lenScore=Math.min(8, Math.floor(txt.length/25));      // kedalaman jawaban
+  const kwScore=Math.min(12, matches*2);                       // ketepatan konsep
+  return Math.min(20, lenScore+kwScore);
+}
+
+let hasil={pg:0,essay:0,akhir:0,pred:''};
+
+function grade(){
+  let pg=0;
+  for(let i=1;i<=10;i++){ if(getRadio('pg'+i)===KUNCI_PG['pg'+i]) pg+=10; }
+  let es=0; for(let i=1;i<=5;i++){ es+=gradeEssay('essay'+i); }
+  const akhir=Math.round((pg+es)/2);
+  hasil={pg,essay:es,akhir,pred: akhir>=85?'Sangat Baik 🏅': akhir>=70?'Baik 👍': akhir>=60?'Cukup 🙂':'Perlu Remedial 📚'};
+  document.getElementById('nilaiBig').textContent=akhir;
+  document.getElementById('skorA').textContent=pg;
+  document.getElementById('skorB').textContent=es;
+  const p=document.getElementById('predikat'); p.textContent=hasil.pred; p.style.display='inline-block';
+  p.style.background= akhir>=70?'var(--green)': akhir>=60?'var(--orange)':'var(--red)';
+}
+
+function fillHidden(){
+  document.getElementById('f_subject').value=`🏅 Uji Formatif Pertemuan 5 (PJOK) — ${getVal('d_nama')} — Kelas ${getVal('d_kelas')} — Nilai ${hasil.akhir}`;
+  document.getElementById('f_skorpg').value=hasil.pg;
+  document.getElementById('f_skoresay').value=hasil.essay;
+  document.getElementById('f_nilai').value=hasil.akhir;
+  document.getElementById('f_pred').value=hasil.pred;
+  document.getElementById('f_waktu').value=new Date().toLocaleString('id-ID');
+}
+
+function setStatus(msg,cls){const s=document.getElementById('statusMsg');s.textContent=msg;s.className=cls;}
+
+/* ================= KIRIM VIA FORMSUBMIT (AJAX) ================= */
+document.getElementById('btnKirim').addEventListener('click', async ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('⏳ Mengirim jawaban ke guru (da5470866@gmail.com)...','wait');
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/da5470866@gmail.com',{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(document.getElementById('ujiForm'))
+    });
+    if(res.ok){ setStatus('✅ Jawaban terkirim! Hasil di atas adalah skor Anda. Terima kasih.','ok'); }
+    else{ throw new Error('Gagal'); }
+  }catch(e){
+    setStatus('⚠️ Hasil dihitung, namun pengiriman email gagal. Coba tombol "KIRIM EMAIL DOSEN/GURU" atau periksa koneksi.','err');
+  }
+});
+
+/* ================= UNDUH PDF (PRINT) ================= */
+document.getElementById('btnPdf').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  setStatus('💡 Pada dialog print, pilih "Save as PDF" untuk menyimpan sebagai PDF.','wait');
+  setTimeout(()=>window.print(),350);
+});
+
+/* ================= UNDUH SKOR (TXT) ================= */
+document.getElementById('btnSkor').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  const t=`==========================================
+LAPORAN SKOR UJI FORMATIF — PERTEMUAN 5
+Bulu Tangkis — Buku PJOK | Diego Armando Fajri
+==========================================
+Nama      : ${getVal('d_nama')}
+NIS/NISN  : ${getVal('d_nis')}
+Kelas     : ${getVal('d_kelas')}
+Sekolah   : ${getVal('d_sekolah')}
+Tanggal   : ${getVal('d_tanggal')}
+------------------------------------------
+Bagian A (PG)     : ${hasil.pg}/100
+Bagian B (Essay)  : ${hasil.essay}/100 (estimasi)
+NILAI AKHIR       : ${hasil.akhir}
+Predikat          : ${hasil.pred}
+------------------------------------------
+Dibuat: ${new Date().toLocaleString('id-ID')}
+==========================================`;
+  const blob=new Blob([t],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UjiFormatif5_${getVal('d_nama').replace(/\s+/g,'_')}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+  setStatus('📊 File skor berhasil diunduh.','ok');
+});
+
+/* ================= KIRIM EMAIL (SUBMIT LANGSUNG) ================= */
+document.getElementById('btnEmail').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('📤 Mengirim email ke guru...','wait');
+  document.getElementById('ujiForm').submit();
+});
+
+/* ================= MULAI ULANG ================= */
+document.getElementById('btnReset').addEventListener('click', ()=>{
+  if(!confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang?')) return;
+  document.getElementById('ujiForm').reset();
+  hasil={pg:0,essay:0,akhir:0,pred:''};
+  document.getElementById('nilaiBig').textContent='0';
+  document.getElementById('skorA').textContent='0';
+  document.getElementById('skorB').textContent='0';
+  document.getElementById('predikat').style.display='none';
+  setStatus('🔄 Form dikosongkan. Silakan mulai lagi!','ok');
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+});
+</script>
+</body>
+</html>

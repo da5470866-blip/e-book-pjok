@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 8: Evaluasi Tengah Semester (UTS) | Buku PJOK | Diego Armando Fajri</title>
+<meta name="description" content="Materi Pertemuan 8: Evaluasi Tengah Semester (UTS) — Ujian teori dan praktik materi pertemuan 1–7. Dilengkapi simulasi uji formatif interaktif.">
+<style>
+  :root{
+    --navy:#123c6e; --blue:#1e6fd9; --sky:#eaf3fd; --yellow:#ffd54a;
+    --green:#3fae4a; --orange:#f59e0b; --red:#e11d48; --ink:#1c2b3a; --muted:#5b6b7c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.7}
+  a{text-decoration:none;color:var(--blue)}
+  .container{width:min(960px,94%);margin-inline:auto}
+  img{max-width:100%}
+
+  .navbar{position:fixed;inset:0 0 auto 0;z-index:1000;background:linear-gradient(90deg,var(--navy),var(--blue));box-shadow:0 3px 14px rgba(0,0,0,.25)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+  .brand{color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+  .brand span{background:var(--yellow);color:var(--navy);padding:2px 8px;border-radius:6px;font-size:.75rem}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{color:#dce9fb;font-size:.85rem;font-weight:600;padding:7px 11px;border-radius:8px;transition:.2s}
+  .nav-links a:hover{background:rgba(255,255,255,.15);color:#fff}
+  .nav-links a.nav-resp{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff}
+
+  .chapter-hero{background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--green));color:#fff;padding:130px 0 56px;text-align:center}
+  .chapter-badge{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:6px 18px;border-radius:999px;letter-spacing:1px;font-size:.85rem;margin-bottom:14px}
+  .chapter-hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15}
+  .chapter-hero p{max-width:680px;margin:14px auto 26px;color:#e6f0fb}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 22px;border-radius:12px;transition:.25s;font-size:.92rem;cursor:pointer;border:none}
+  .btn-primary{background:var(--yellow);color:var(--navy)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-gray{background:#64748b;color:#fff}
+
+  .content{padding:50px 0 10px}
+  h2.sec{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--yellow)}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--blue);font-size:1.18rem;margin:26px 0 10px}
+  h4{color:var(--navy);font-size:1.02rem;margin:20px 0 8px}
+  .content p{margin-bottom:14px;text-align:justify}
+  .content ul,.content ol{margin:0 0 16px 26px}
+  .content li{margin-bottom:6px}
+
+  .box{border-radius:14px;padding:20px 24px;margin:22px 0;box-shadow:0 6px 16px rgba(18,60,110,.08)}
+  .box h4{margin-top:0}
+  .box.key{background:#fff8e1;border-left:6px solid var(--yellow)}
+  .box.case{background:var(--sky);border-left:6px solid var(--blue)}
+  .box.reflect{background:#eaf9ec;border-left:6px solid var(--green)}
+  .box.tips{background:#eef4ff;border-left:6px solid #60a5fa}
+  .box.warn{background:#fdeef2;border-left:6px solid var(--red)}
+  .box.ref{background:#f1f5f9;border-left:6px solid #64748b}
+  .box p:last-child{margin-bottom:0}
+
+  .table-wrap{overflow-x:auto;margin:20px 0;border-radius:12px;box-shadow:0 6px 16px rgba(18,60,110,.1)}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;min-width:560px}
+  th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px}
+  td{padding:11px 14px;border-bottom:1px solid #e8eef5;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fafd}
+  tr:last-child td{border-bottom:none}
+
+  .video-box{background:linear-gradient(135deg,#0b2a4d,var(--navy));color:#fff;border-radius:16px;padding:28px;text-align:center;margin:26px 0;border:2px dashed rgba(255,213,74,.5)}
+  .video-box .play{font-size:2.4rem}
+  .video-box h4{color:var(--yellow);margin:8px 0 6px}
+  .video-box p{color:#c9d9ec;font-size:.9rem;margin:0}
+  .video-box small{color:#9db8dd}
+
+  .nav-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:40px 0 10px}
+
+  .quiz-section{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(18,60,110,.12);padding:34px;margin:56px 0;border-top:8px solid var(--green)}
+  .quiz-section h2{color:var(--navy);font-size:1.5rem;margin-bottom:6px}
+  .quiz-meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 26px}
+  .chip{background:var(--sky);color:var(--navy);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px}
+  fieldset{border:2px solid #dbe7f3;border-radius:14px;padding:20px;margin-bottom:24px}
+  legend{font-weight:800;color:var(--navy);padding:0 10px;font-size:1.02rem}
+  .q{margin-bottom:18px;padding-bottom:14px;border-bottom:1px dashed #dbe7f3}
+  .q:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .q-text{font-weight:700;margin-bottom:8px}
+  .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:var(--sky)}
+  .opt input{margin-right:10px}
+  textarea{width:100%;min-height:90px;border:2px solid #dbe7f3;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+  textarea:focus,input:focus,select:focus{outline:none;border-color:var(--blue)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{font-weight:700;font-size:.88rem;color:var(--navy);display:block;margin-bottom:4px}
+  input[type=text],input[type=number],input[type=date],select{width:100%;border:2px solid #dbe7f3;border-radius:10px;padding:10px 12px;font:inherit}
+  .req{color:var(--red)}
+  .score-panel{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:16px;padding:26px;text-align:center;margin:26px 0}
+  .score-panel .big{font-size:3.2rem;font-weight:900;color:var(--yellow);line-height:1}
+  .score-panel .breakdown{margin-top:8px;font-size:.95rem;color:#dce9fb}
+  .score-panel .pred{display:inline-block;margin-top:10px;background:var(--green);padding:6px 18px;border-radius:999px;font-weight:800}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  #statusMsg{margin-top:16px;text-align:center;font-weight:700;min-height:24px}
+  #statusMsg.ok{color:var(--green)} #statusMsg.err{color:var(--red)} #statusMsg.wait{color:var(--orange)}
+
+  footer{background:#0b2a4d;color:#c9d9ec;text-align:center;padding:28px 0;font-size:.88rem;margin-top:60px}
+  footer a{color:var(--yellow)}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.quiz-section{padding:20px}}
+
+  @media print{
+    .navbar,.hero-actions,.nav-bottom,.quiz-actions,.no-print,.video-box{display:none!important}
+    .chapter-hero{background:#fff;color:#000;padding:20px 0}
+    .chapter-hero p,.chapter-badge{color:#000}
+    .quiz-section{box-shadow:none;border:none;padding:0}
+    body{background:#fff}
+    .box{box-shadow:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================================================================
+     📌 CATATAN FORMSUBMIT.CO:
+     1. Aktivasi sudah dilakukan melalui submisi pertama (1.html).
+        Semua jawaban Pertemuan 8 langsung masuk sebagai email baru.
+     2. Email dikirim dengan _template=table → rapi berbasis tabel.
+     3. Ganti "index.html" di bawah jika nama file landing Anda
+        "Index.html" (huruf kapital) dan hosting Anda case-sensitive.
+================================================================ -->
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">🏅 PJOK <span>Pertemuan 8</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener" class="nav-resp">💬 Respon Pembaca</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="chapter-hero">
+  <div class="container">
+    <span class="chapter-badge">📝 PERTEMUAN 8 • EVALUASI TENGAH SEMESTER (UTS)</span>
+    <h1>Evaluasi Tengah Semester (UTS)</h1>
+    <p>Ujian teori dan praktik komprehensif mencakup materi <strong>Pertemuan 1 s.d. 7</strong>: Hakikat PJOK, Permainan Bola Besar (Sepak Bola, Voli, Basket), Bola Kecil (Bulu Tangkis), dan Atletik (Lari Jarak Pendek, Lompat Jauh).</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="index.html#toc">← Kembali ke Daftar Bab</a>
+      <a class="btn btn-ghost" href="#sub1">Mulai Membaca ↓</a>
+      <a class="btn btn-green" href="#uji">📋 Ke Simulasi Ujian</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MATERI ================= -->
+<main class="container content">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Evaluasi Tengah Semester (UTS) bukan sekadar "tes untuk mendapat nilai". Ia adalah <strong>momentum refleksi</strong> — kesempatan bagi siswa dan guru untuk melihat sejauh mana pemahaman konsep, penguasaan teknik dasar, dan internalisasi nilai sportivitas telah terbangun selama 7 pertemuan pertama. Dalam PJOK, evaluasi bersifat <strong>holistik</strong>: mencakup ranah kognitif (pengetahuan), psikomotor (keterampilan gerak), dan afektif (sikap &amp; sportivitas).</p>
+<p>Cakupan UTS meliputi seluruh materi Bab 1 hingga Bab 4: <strong>Hakikat PJOK &amp; Keselamatan</strong>, <strong>Permainan Bola Besar</strong> (Sepak Bola, Bola Voli, Bola Basket), <strong>Permainan Bola Kecil</strong> (Bulu Tangkis), dan <strong>Aktivitas Atletik</strong> (Lari Jarak Pendek, Lompat Jauh). Ujian ini dirancang untuk mengukur kesiapan siswa memasuki paruh kedua semester yang akan membahas senam, bela diri, kebugaran, gerak berirama, dan pendidikan kesehatan.</p>
+
+<div class="box key">
+  <h4>🔑 Tujuan Evaluasi Tengah Semester</h4>
+  <ul>
+    <li><strong>Diagnostik:</strong> Mengidentifikasi materi yang sudah dikuasai dan yang perlu diperkuat (remedial/pengayaan).</li>
+    <li><strong>Formatif:</strong> Memberikan umpan balik kepada guru untuk menyesuaikan strategi pembelajaran di paruh kedua.</li>
+    <li><strong>Sumatif:</strong> Mencatat capaian kompetensi sebagai bagian dari rapor semester.</li>
+    <li><strong>Reflektif:</strong> Melatih siswa mengevaluasi perkembangan diri sendiri secara jujur dan objektif.</li>
+  </ul>
+</div>
+
+<!-- 8.1 -->
+<h2 class="sec" id="sub1">8.1 Kisi-Kisi Ujian Teori dan Praktik</h2>
+<p>UTS PJOK terdiri dari dua komponen: <strong>Ujian Teori</strong> (tertulis/lisan) dan <strong>Ujian Praktik</strong> (unjuk kerja di lapangan). Berikut kisi-kisi komprehensifnya:</p>
+
+<div class="table-wrap">
+<table>
+  <tr><th>Pertemuan</th><th>Materi Pokok</th><th>Fokus Ujian Teori</th><th>Fokus Ujian Praktik</th></tr>
+  <tr><td>1</td><td>Pengenalan PJOK</td><td>Hakikat PJOK, tujuan, manfaat olahraga, metode RICE</td><td>Demonstrasi pemanasan &amp; pendinginan yang benar</td></tr>
+  <tr><td>2</td><td>Sepak Bola</td><td>Teknik menendang, menggiring, mengoper; aturan offside</td><td>Drill passing berpasangan &amp; dribbling zig-zag</td></tr>
+  <tr><td>3</td><td>Bola Voli</td><td>Servis, passing bawah/atas; sistem rally point</td><td>Servis bawah &amp; passing bawah berpasangan</td></tr>
+  <tr><td>4</td><td>Bola Basket</td><td>Dribbling, chest pass, lay-up; pelanggaran traveling</td><td>Dribble kontrol &amp; chest pass ke target</td></tr>
+  <tr><td>5</td><td>Bulu Tangkis</td><td>Forehand/backhand grip; servis pendek/panjang; skor 21</td><td>Servis pendek backhand &amp; lob forehand</td></tr>
+  <tr><td>6</td><td>Lari Jarak Pendek</td><td>Start jongkok (3 aba-aba); fase sprint; teknik finishing</td><td>Sprint 40 m dengan start jongkok &amp; lean finis</td></tr>
+  <tr><td>7</td><td>Lompat Jauh</td><td>4 fase lompat; gaya melayang; aturan pengukuran</td><td>Lompat jauh dengan gaya jongkok/menggantung</td></tr>
+</table>
+</div>
+
+<!-- 8.2 -->
+<h2 class="sec">8.2 Panduan Pelaksanaan Ujian Praktik</h2>
+<p>Ujian praktik PJOK dilaksanakan di lapangan dengan memperhatikan keselamatan dan sportivitas. Berikut panduan standarnya:</p>
+
+<h3>8.2.1 Persiapan Peserta</h3>
+<ul>
+  <li><strong>Pakaian:</strong> Seragam olahraga lengkap, sepatu olahraga yang layak (bukan sandal/sepatu pantofel).</li>
+  <li><strong>Kondisi Fisik:</strong> Dalam keadaan sehat. Jika sedang sakit/cedera, wajib melapor ke guru untuk mendapat tugas alternatif (misal: menjadi asisten wasit atau analis video).</li>
+  <li><strong>Pemanasan:</strong> Wajib melakukan pemanasan mandiri 10 menit sebelum ujian dimulai.</li>
+</ul>
+
+<h3>8.2.2 Sikap Sportivitas &amp; Aturan Main</h3>
+<ul>
+  <li><strong>Fair Play:</strong> Menghormati keputusan guru/penguji, tidak protes berlebihan, dan menghargai teman yang sedang ujian.</li>
+  <li><strong>Antre dengan Tertib:</strong> Menunggu giliran di area yang ditentukan, tidak mengganggu peserta lain.</li>
+  <li><strong>Jujur:</strong> Tidak menyontek, tidak meminta bantuan terlarang, dan mengakui kesalahan teknik sendiri.</li>
+  <li><strong>Mendukung Teman:</strong> Memberikan tepuk tangan untuk teman yang berhasil, bukan mengejek yang gagal.</li>
+</ul>
+
+<div class="box case">
+  <h4>📖 Studi Kasus: Ujian yang Berubah Jadi Pembelajaran</h4>
+  <p>Pada UTS praktik di sebuah SMP, seorang siswa gugup dan gagal melakukan servis voli tiga kali berturut-turut. Alih-alih langsung memberi nilai 0, guru meminta siswa tersebut bernapas dulu, mengingat kembali teknik, dan diberi satu kesempatan tambahan dengan bimbingan verbal. Siswa itu akhirnya berhasil melakukan servis yang sah. Guru memberikan catatan: "Teknik sudah benar, perlu latihan mental." Nilai akhir tetap diberikan sesuai rubrik, tetapi siswa belajar bahwa <em>gagal dalam ujian bukan akhir dari segalanya — ia adalah bagian dari proses belajar</em>.</p>
+  <p><strong>Pembelajaran:</strong> Ujian PJOK bukan hanya mengukur "bisa atau tidak", tetapi juga ketahanan mental dan sikap terhadap kegagalan. Guru yang bijak menilai proses, bukan hanya hasil akhir.</p>
+</div>
+
+<!-- 8.3 -->
+<h2 class="sec">8.3 Rubrik Penilaian Praktik (Ringkasan)</h2>
+<p>Penilaian praktik menggunakan rubrik analitik dengan skala 1–4 untuk setiap aspek teknik:</p>
+
+<div class="table-wrap">
+<table>
+  <tr><th>Skor</th><th>Kriteria</th><th>Deskripsi</th></tr>
+  <tr><td><strong>4 (Sangat Baik)</strong></td><td>Konsisten &amp; Otomatis</td><td>Gerakan benar, lancar, terkontrol, dan dapat dilakukan berulang tanpa kesalahan signifikan.</td></tr>
+  <tr><td><strong>3 (Baik)</strong></td><td>Benar dengan Sedikit Kesalahan</td><td>Gerakan pada umumnya benar, ada 1–2 kesalahan kecil yang tidak mengganggu esensi teknik.</td></tr>
+  <tr><td><strong>2 (Cukup)</strong></td><td>Benar dengan Bantuan</td><td>Gerakan dasar benar tetapi butuh koreksi verbal atau demonstrasi ulang dari guru.</td></tr>
+  <tr><td><strong>1 (Perlu Bimbingan)</strong></td><td>Belum Menguasai</td><td>Gerakan belum sesuai prinsip biomekanika, perlu remedial teknik dasar.</td></tr>
+</table>
+</div>
+
+<!-- 8.4 -->
+<h2 class="sec">8.4 Tips Menghadapi UTS PJOK</h2>
+<div class="box tips">
+  <h4>💡 Strategi Sukses UTS Teori &amp; Praktik</h4>
+  <ol>
+    <li><strong>Review Materi Bertahap:</strong> Jangan belajar semalam sebelumnya (SKS). Review catatan pertemuan 1–7 selama 3–4 hari berturut-turut, masing-masing 30 menit.</li>
+    <li><strong>Latihan Praktik dengan Teman:</strong> Mintalah teman merekam video saat Anda melakukan teknik (servis, passing, sprint). Bandingkan dengan video tutorial.</li>
+    <li><strong>Kuasai Istilah Kunci:</strong> Pastikan Anda paham istilah seperti <em>rally point, traveling, offside, RICE, hitch-kick, forehand grip</em>, dll.</li>
+    <li><strong>Tidur Cukup:</strong> Otot dan sistem saraf butuh istirahat untuk performa optimal. Tidur 7–9 jam sebelum hari ujian.</li>
+    <li><strong>Sarapan Bergizi:</strong> Konsumsi karbohidrat kompleks (nasi, oat) dan protein 2 jam sebelum ujian untuk energi stabil.</li>
+    <li><strong>Mental Positif:</strong> Anggap ujian sebagai "panggung untuk menunjukkan hasil latihan", bukan "momok yang menakutkan".</li>
+  </ol>
+</div>
+
+<div class="box warn">
+  <h4>⚠️ Hal yang Harus Dihindari</h4>
+  <ul>
+    <li>Makan berat tepat sebelum ujian → perut begah, gerakan lambat.</li>
+    <li>Minum es berlebihan saat tubuh panas → risiko kram perut.</li>
+    <li>Terlalu fokus pada nilai hingga lupa menikmati proses bergerak.</li>
+    <li>Membandingkan diri dengan teman — fokus pada progres diri sendiri.</li>
+  </ul>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Evaluasi Tengah Semester adalah <strong>jembatan</strong> antara paruh pertama dan paruh kedua pembelajaran PJOK. Ia mengukur bukan hanya seberapa jauh Anda bisa berlari atau seberapa akurat servis Anda, tetapi juga seberapa dalam Anda memahami <em>mengapa</em> gerakan itu dilakukan, <em>bagaimana</em> melakukannya dengan aman, dan <em>sikap apa</em> yang harus Anda tunjukkan sebagai seorang pelajar olahraga. Gunakan hasil UTS ini sebagai cermin: rayakan keberhasilan, akui kekurangan, dan jadikan keduanya sebagai bahan bakar untuk paruh kedua semester yang lebih menantang. <em>Sukses bukan tentang tidak pernah gagal, tetapi tentang bangkit lebih kuat setiap kali jatuh.</em></p>
+
+<div class="box ref">
+  <h4>📚 Referensi Pendukung UTS</h4>
+  <ul>
+    <li>Seluruh referensi Pertemuan 1–7 (Dardari &amp; Subarjah, FIFA, FIVB, FIBA, BWF, World Athletics, PASI, PBSI, PERBASI, PBVSI).</li>
+    <li>Kemendikbudristek. (2022). <em>Capaian Pembelajaran PJOK Kurikulum Merdeka</em>. Jakarta.</li>
+    <li>Lutan, R. (2001). <em>Belajar Keterampilan Motorik: Pengantar Teori dan Metode</em>. Jakarta: Depdikbud.</li>
+  </ul>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="7.html">← Pertemuan 7: Lompat Jauh</a>
+  <a class="btn btn-green" href="9.html">Pertemuan 9: Tolak Peluru →</a>
+</div>
+
+<!-- ================= UJI FORMATIF (SIMULASI UTS) ================= -->
+<section class="quiz-section" id="uji">
+  <h2>📋 Simulasi UTS: Evaluasi Tengah Semester (Pertemuan 1–7)</h2>
+  <div class="quiz-meta">
+    <span class="chip">📝 Bagian A: PG — 10 soal (skor 10/soal)</span>
+    <span class="chip">✍️ Bagian B: Essay — 5 soal (skor 20/soal)</span>
+    <span class="chip">📚 Cakupan: Hakikat PJOK, Bola Besar, Bola Kecil, Atletik</span>
+  </div>
+  <p style="color:var(--red);font-weight:700">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</p>
+
+  <form id="ujiForm" action="https://formsubmit.co/da5470866@gmail.com" method="POST">
+    <!-- Hidden FormSubmit config -->
+    <input type="hidden" name="_subject" id="f_subject" value="Hasil Simulasi UTS PJOK (Pertemuan 1-7)">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_honey" style="display:none">
+    <input type="hidden" name="skor_pg" id="f_skorpg">
+    <input type="hidden" name="skor_essay" id="f_skoresay">
+    <input type="hidden" name="nilai_akhir" id="f_nilai">
+    <input type="hidden" name="predikat" id="f_pred">
+    <input type="hidden" name="waktu_submit" id="f_waktu">
+
+    <fieldset>
+      <legend>📋 Data Peserta Didik</legend>
+      <div class="grid2">
+        <div><label class="f">Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama_Lengkap" id="d_nama" placeholder="Nama lengkap"></div>
+        <div><label class="f">NIS / NISN <span class="req">*</span></label><input type="text" name="NIS_NISN" id="d_nis" placeholder="Nomor induk siswa"></div>
+        <div><label class="f">Kelas <span class="req">*</span></label>
+          <select name="Kelas" id="d_kelas">
+            <option value="">— Pilih Kelas —</option>
+            <option>VII</option><option>VIII</option><option>IX</option>
+            <option>X</option><option>XI</option><option>XII</option>
+          </select>
+        </div>
+        <div><label class="f">Asal Sekolah <span class="req">*</span></label><input type="text" name="Sekolah" id="d_sekolah" placeholder="Nama sekolah"></div>
+        <div><label class="f">Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal_Ujian" id="d_tanggal"></div>
+        <div><label class="f">Nomor Absen</label><input type="number" name="No_Absen" id="d_absen" placeholder="Opsional" min="1"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A — Pilihan Ganda (Cakupan Pertemuan 1–7)</legend>
+      <div class="q"><div class="q-text">1. Hakikat Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) adalah...</div>
+        <label class="opt"><input type="radio" name="pg1" value="a"> a. Melatih siswa menjadi atlet profesional</label>
+        <label class="opt"><input type="radio" name="pg1" value="b"> b. Proses pendidikan melalui aktivitas jasmani untuk perkembangan menyeluruh</label>
+        <label class="opt"><input type="radio" name="pg1" value="c"> c. Pelajaran bebas bermain di lapangan</label>
+        <label class="opt"><input type="radio" name="pg1" value="d"> d. Kompetisi antar-kelas untuk mencari juara</label></div>
+      <div class="q"><div class="q-text">2. Dalam metode penanganan cedera RICE, huruf "I" berarti...</div>
+        <label class="opt"><input type="radio" name="pg2" value="a"> a. Injection (suntikan)</label>
+        <label class="opt"><input type="radio" name="pg2" value="b"> b. Ice (kompres dingin)</label>
+        <label class="opt"><input type="radio" name="pg2" value="c"> c. Infection (infeksi)</label>
+        <label class="opt"><input type="radio" name="pg2" value="d"> d. Istirahat total seminggu</label></div>
+      <div class="q"><div class="q-text">3. Induk organisasi sepak bola internasional adalah...</div>
+        <label class="opt"><input type="radio" name="pg3" value="a"> a. PSSI</label>
+        <label class="opt"><input type="radio" name="pg3" value="b"> b. FIBA</label>
+        <label class="opt"><input type="radio" name="pg3" value="c"> c. FIFA</label>
+        <label class="opt"><input type="radio" name="pg3" value="d"> d. FIVB</label></div>
+      <div class="q"><div class="q-text">4. Tinggi net bola voli untuk putra adalah...</div>
+        <label class="opt"><input type="radio" name="pg4" value="a"> a. 2,24 m</label>
+        <label class="opt"><input type="radio" name="pg4" value="b"> b. 2,43 m</label>
+        <label class="opt"><input type="radio" name="pg4" value="c"> c. 3,05 m</label>
+        <label class="opt"><input type="radio" name="pg4" value="d"> d. 1,55 m</label></div>
+      <div class="q"><div class="q-text">5. Pelanggaran dalam bola basket ketika pemain berjalan lebih dari 2 langkah tanpa dribble disebut...</div>
+        <label class="opt"><input type="radio" name="pg5" value="a"> a. Double dribble</label>
+        <label class="opt"><input type="radio" name="pg5" value="b"> b. Carrying</label>
+        <label class="opt"><input type="radio" name="pg5" value="c"> c. Traveling</label>
+        <label class="opt"><input type="radio" name="pg5" value="d"> d. Backcourt violation</label></div>
+      <div class="q"><div class="q-text">6. Sistem skor rally point dalam bulu tangkis menetapkan satu game dimenangkan pada poin...</div>
+        <label class="opt"><input type="radio" name="pg6" value="a"> a. 15 poin</label>
+        <label class="opt"><input type="radio" name="pg6" value="b"> b. 25 poin</label>
+        <label class="opt"><input type="radio" name="pg6" value="c"> c. 21 poin</label>
+        <label class="opt"><input type="radio" name="pg6" value="d"> d. 11 poin</label></div>
+      <div class="q"><div class="q-text">7. Urutan tiga aba-aba start jongkok yang benar adalah...</div>
+        <label class="opt"><input type="radio" name="pg7" value="a"> a. "Set" → "On your marks" → pistol</label>
+        <label class="opt"><input type="radio" name="pg7" value="b"> b. "On your marks" → "Set" → pistol</label>
+        <label class="opt"><input type="radio" name="pg7" value="c"> c. Pistol → "On your marks" → "Set"</label>
+        <label class="opt"><input type="radio" name="pg7" value="d"> d. "Siap" → "Bersedia" → pistol</label></div>
+      <div class="q"><div class="q-text">8. Lebar papan tolakan lompat jauh adalah...</div>
+        <label class="opt"><input type="radio" name="pg8" value="a"> a. 10 cm</label>
+        <label class="opt"><input type="radio" name="pg8" value="b"> b. 20 cm</label>
+        <label class="opt"><input type="radio" name="pg8" value="c"> c. 30 cm</label>
+        <label class="opt"><input type="radio" name="pg8" value="d"> d. 50 cm</label></div>
+      <div class="q"><div class="q-text">9. Perbedaan mendasar antara permainan bola besar dan bola kecil adalah...</div>
+        <label class="opt"><input type="radio" name="pg9" value="a"> a. Ukuran bola dan dampak fisik yang ditimbulkan</label>
+        <label class="opt"><input type="radio" name="pg9" value="b"> b. Jumlah pemain di lapangan</label>
+        <label class="opt"><input type="radio" name="pg9" value="c"> c. Lama waktu permainan</label>
+        <label class="opt"><input type="radio" name="pg9" value="d"> d. Tidak ada perbedaan, hanya nama berbeda</label></div>
+      <div class="q"><div class="q-text">10. Sikap sportivitas (fair play) dalam olahraga ditunjukkan dengan cara...</div>
+        <label class="opt"><input type="radio" name="pg10" value="a"> a. Hanya bermain dengan teman yang selevel</label>
+        <label class="opt"><input type="radio" name="pg10" value="b"> b. Menghormati lawan, wasit, dan menerima hasil pertandingan dengan lapang dada</label>
+        <label class="opt"><input type="radio" name="pg10" value="c"> c. Melakukan segala cara untuk menang</label>
+        <label class="opt"><input type="radio" name="pg10" value="d"> d. Menyalahkan teman satu tim saat kalah</label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B — Essay (Analisis Lintas Materi)</legend>
+      <div class="q"><div class="q-text">1. Jelaskan perbedaan mendasar antara permainan bola besar dan bola kecil, sertakan masing-masing 2 contoh cabang olahraga beserta alasannya!</div>
+        <textarea name="essay1" id="e1" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">2. Bandingkan teknik servis dalam bola voli dengan servis dalam bulu tangkis! Jelaskan perbedaan posisi tubuh, alat yang digunakan, dan tujuan strategisnya!</div>
+        <textarea name="essay2" id="e2" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">3. Rancang rutinitas pemanasan dinamis 10 menit yang efektif untuk mempersiapkan ujian praktik sprint dan lompat jauh, beserta alasan ilmiah setiap gerakan!</div>
+        <textarea name="essay3" id="e3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">4. Seorang teman Anda mengalami keseleo pergelangan kaki saat bermain basket. Jelaskan langkah pertolongan pertama menggunakan metode RICE secara detail!</div>
+        <textarea name="essay4" id="e4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">5. Refleksikan pentingnya nilai sportivitas dan kerja sama tim dalam permainan beregu (sepak bola/voli/basket). Bagaimana nilai-nilai ini dapat diterapkan dalam kehidupan sehari-hari di luar lapangan?</div>
+        <textarea name="essay5" id="e5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="score-panel" id="scorePanel">
+      <div style="font-size:.9rem;letter-spacing:1px;opacity:.85">HASIL SIMULASI UTS</div>
+      <div class="big" id="nilaiBig">0</div>
+      <div class="breakdown">Bagian A (PG): <span id="skorA">0</span>/100 &nbsp;|&nbsp; Bagian B (Essay): <span id="skorB">0</span>/100</div>
+      <div class="pred" id="predikat" style="display:none"></div>
+      <div style="font-size:.78rem;margin-top:10px;color:#c9d9ec">*Skor essay bersifat estimasi otomatis; nilai final UTS ditetapkan guru.</div>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn btn-green" id="btnKirim">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-gray" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-red" id="btnEmail">✉️ KIRIM EMAIL DOSEN/GURU</button>
+      <button type="button" class="btn btn-primary" id="btnReset" style="background:var(--yellow);color:var(--navy)">🔄 MULAI ULANG</button>
+    </div>
+    <div id="statusMsg"></div>
+  </form>
+</section>
+
+<div class="nav-bottom" style="margin-bottom:20px">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="7.html">← Pertemuan 7: Lompat Jauh</a>
+  <a class="btn btn-green" href="9.html">Pertemuan 9: Tolak Peluru →</a>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="thn">2026</span> DIEGO ARMANDO FAJRI — ABI CENTER | <a href="mailto:da5470866@gmail.com">da5470866@gmail.com</a></p>
+    <p style="font-style:italic;color:#9db8dd;margin-top:8px">"Sukses bukan tentang tidak pernah gagal, tetapi tentang bangkit lebih kuat setiap kali jatuh."</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('thn').textContent = new Date().getFullYear();
+
+/* ================= KUNCI JAWABAN & PENSKORAN ================= */
+const KUNCI_PG = {pg1:'b',pg2:'b',pg3:'c',pg4:'b',pg5:'c',pg6:'c',pg7:'b',pg8:'b',pg9:'a',pg10:'b'};
+const KEYWORD_ESSAY = {
+  essay1:['bola','besar','kecil','ukuran','dampak','contoh','sepak','voli','basket','bulu','tangkis','tenis','meja','kasti','fisik','berat','ringan'],
+  essay2:['servis','voli','bulu','tangkis','raket','tangan','net','tinggi','rendah','teknik','perbedaan','pukulan','bola','backhand','forehand','strategis'],
+  essay3:['pemanasan','dinamis','sprint','lompat','jauh','otot','hamstring','betis','lutut','pinggul','dinamis','statis','cedera','rutinitas','latihan','jogging','leg','swing'],
+  essay4:['RICE','rest','ice','compression','elevation','istirahat','es','kompres','balut','angkat','cedera','keseleo','bengkak','pergelangan','kaki','pertolongan'],
+  essay5:['sportivitas','jujur','fair','play','menghormati','lawan','wasit','kalah','menang','kerja','sama','tim','nilai','kehidupan','sehari-hari','disiplin','tanggung','jawab']
+};
+
+function getVal(id){return document.getElementById(id).value.trim()}
+function getRadio(name){const el=document.querySelector(`input[name="${name}"]:checked`);return el?el.value:''}
+
+function validateAll(){
+  const data=[['d_nama','Nama Lengkap'],['d_nis','NIS/NISN'],['d_kelas','Kelas'],['d_sekolah','Asal Sekolah'],['d_tanggal','Tanggal Ujian']];
+  for(const [id,label] of data){ if(!getVal(id)){ alert('⚠️ Mohon isi: '+label); document.getElementById(id).focus(); return false; } }
+  for(let i=1;i<=10;i++){ if(!getRadio('pg'+i)){ alert('⚠️ Bagian A belum lengkap! Soal PG nomor '+i+' belum dijawab.'); return false; } }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10){ alert('⚠️ Bagian B belum lengkap! Essay nomor '+i+' terlalu pendek/kosong.'); document.getElementById('e'+i).focus(); return false; } }
+  return true;
+}
+
+function gradeEssay(name){
+  const txt=getVal(name).toLowerCase();
+  const kws=KEYWORD_ESSAY[name];
+  let matches=0; kws.forEach(k=>{ if(txt.includes(k)) matches++; });
+  const lenScore=Math.min(8, Math.floor(txt.length/25));
+  const kwScore=Math.min(12, matches*2);
+  return Math.min(20, lenScore+kwScore);
+}
+
+let hasil={pg:0,essay:0,akhir:0,pred:''};
+
+function grade(){
+  let pg=0;
+  for(let i=1;i<=10;i++){ if(getRadio('pg'+i)===KUNCI_PG['pg'+i]) pg+=10; }
+  let es=0; for(let i=1;i<=5;i++){ es+=gradeEssay('essay'+i); }
+  const akhir=Math.round((pg+es)/2);
+  hasil={pg,essay:es,akhir,pred: akhir>=85?'Sangat Baik 🏅': akhir>=70?'Baik 👍': akhir>=60?'Cukup 🙂':'Perlu Remedial 📚'};
+  document.getElementById('nilaiBig').textContent=akhir;
+  document.getElementById('skorA').textContent=pg;
+  document.getElementById('skorB').textContent=es;
+  const p=document.getElementById('predikat'); p.textContent=hasil.pred; p.style.display='inline-block';
+  p.style.background= akhir>=70?'var(--green)': akhir>=60?'var(--orange)':'var(--red)';
+}
+
+function fillHidden(){
+  document.getElementById('f_subject').value=`🏆 Simulasi UTS PJOK (Pertemuan 1-7) — ${getVal('d_nama')} — Kelas ${getVal('d_kelas')} — Nilai ${hasil.akhir}`;
+  document.getElementById('f_skorpg').value=hasil.pg;
+  document.getElementById('f_skoresay').value=hasil.essay;
+  document.getElementById('f_nilai').value=hasil.akhir;
+  document.getElementById('f_pred').value=hasil.pred;
+  document.getElementById('f_waktu').value=new Date().toLocaleString('id-ID');
+}
+
+function setStatus(msg,cls){const s=document.getElementById('statusMsg');s.textContent=msg;s.className=cls;}
+
+document.getElementById('btnKirim').addEventListener('click', async ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('⏳ Mengirim jawaban ke guru (da5470866@gmail.com)...','wait');
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/da5470866@gmail.com',{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(document.getElementById('ujiForm'))
+    });
+    if(res.ok){ setStatus('✅ Jawaban terkirim! Hasil di atas adalah skor Anda. Terima kasih.','ok'); }
+    else{ throw new Error('Gagal'); }
+  }catch(e){
+    setStatus('⚠️ Hasil dihitung, namun pengiriman email gagal. Coba tombol "KIRIM EMAIL DOSEN/GURU" atau periksa koneksi.','err');
+  }
+});
+
+document.getElementById('btnPdf').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  setStatus('💡 Pada dialog print, pilih "Save as PDF" untuk menyimpan sebagai PDF.','wait');
+  setTimeout(()=>window.print(),350);
+});
+
+document.getElementById('btnSkor').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  const t=`==========================================
+LAPORAN SKOR SIMULASI UTS PJOK (Pertemuan 1-7)
+Buku PJOK | Diego Armando Fajri | ABI CENTER
+==========================================
+Nama      : ${getVal('d_nama')}
+NIS/NISN  : ${getVal('d_nis')}
+Kelas     : ${getVal('d_kelas')}
+Sekolah   : ${getVal('d_sekolah')}
+Tanggal   : ${getVal('d_tanggal')}
+------------------------------------------
+Bagian A (PG)     : ${hasil.pg}/100
+Bagian B (Essay)  : ${hasil.essay}/100 (estimasi)
+NILAI AKHIR       : ${hasil.akhir}
+Predikat          : ${hasil.pred}
+------------------------------------------
+Dibuat: ${new Date().toLocaleString('id-ID')}
+==========================================`;
+  const blob=new Blob([t],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_SimulasiUTS_${getVal('d_nama').replace(/\s+/g,'_')}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+  setStatus('📊 File skor berhasil diunduh.','ok');
+});
+
+document.getElementById('btnEmail').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('📤 Mengirim email ke guru...','wait');
+  document.getElementById('ujiForm').submit();
+});
+
+document.getElementById('btnReset').addEventListener('click', ()=>{
+  if(!confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang?')) return;
+  document.getElementById('ujiForm').reset();
+  hasil={pg:0,essay:0,akhir:0,pred:''};
+  document.getElementById('nilaiBig').textContent='0';
+  document.getElementById('skorA').textContent='0';
+  document.getElementById('skorB').textContent='0';
+  document.getElementById('predikat').style.display='none';
+  setStatus('🔄 Form dikosongkan. Silakan mulai lagi!','ok');
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+});
+</script>
+</body>
+</html>

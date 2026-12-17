@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 7: Atletik — Lompat Jauh | Buku PJOK | Diego Armando Fajri</title>
+<meta name="description" content="Materi Pertemuan 7: Lompat jauh — teknik awalan, tolakan, melayang, dan pendaratan. Dilengkapi uji formatif interaktif.">
+<style>
+  :root{
+    --navy:#123c6e; --blue:#1e6fd9; --sky:#eaf3fd; --yellow:#ffd54a;
+    --green:#3fae4a; --orange:#f59e0b; --red:#e11d48; --ink:#1c2b3a; --muted:#5b6b7c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--ink);background:#f6f9fc;line-height:1.7}
+  a{text-decoration:none;color:var(--blue)}
+  .container{width:min(960px,94%);margin-inline:auto}
+  img{max-width:100%}
+
+  .navbar{position:fixed;inset:0 0 auto 0;z-index:1000;background:linear-gradient(90deg,var(--navy),var(--blue));box-shadow:0 3px 14px rgba(0,0,0,.25)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+  .brand{color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+  .brand span{background:var(--yellow);color:var(--navy);padding:2px 8px;border-radius:6px;font-size:.75rem}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{color:#dce9fb;font-size:.85rem;font-weight:600;padding:7px 11px;border-radius:8px;transition:.2s}
+  .nav-links a:hover{background:rgba(255,255,255,.15);color:#fff}
+  .nav-links a.nav-resp{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff}
+
+  .chapter-hero{background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--green));color:#fff;padding:130px 0 56px;text-align:center}
+  .chapter-badge{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:6px 18px;border-radius:999px;letter-spacing:1px;font-size:.85rem;margin-bottom:14px}
+  .chapter-hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15}
+  .chapter-hero p{max-width:680px;margin:14px auto 26px;color:#e6f0fb}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 22px;border-radius:12px;transition:.25s;font-size:.92rem;cursor:pointer;border:none}
+  .btn-primary{background:var(--yellow);color:var(--navy)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-gray{background:#64748b;color:#fff}
+
+  .content{padding:50px 0 10px}
+  h2.sec{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--yellow)}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--blue);font-size:1.18rem;margin:26px 0 10px}
+  h4{color:var(--navy);font-size:1.02rem;margin:20px 0 8px}
+  .content p{margin-bottom:14px;text-align:justify}
+  .content ul,.content ol{margin:0 0 16px 26px}
+  .content li{margin-bottom:6px}
+
+  .box{border-radius:14px;padding:20px 24px;margin:22px 0;box-shadow:0 6px 16px rgba(18,60,110,.08)}
+  .box h4{margin-top:0}
+  .box.key{background:#fff8e1;border-left:6px solid var(--yellow)}
+  .box.case{background:var(--sky);border-left:6px solid var(--blue)}
+  .box.reflect{background:#eaf9ec;border-left:6px solid var(--green)}
+  .box.tips{background:#eef4ff;border-left:6px solid #60a5fa}
+  .box.warn{background:#fdeef2;border-left:6px solid var(--red)}
+  .box.ref{background:#f1f5f9;border-left:6px solid #64748b}
+  .box p:last-child{margin-bottom:0}
+
+  .table-wrap{overflow-x:auto;margin:20px 0;border-radius:12px;box-shadow:0 6px 16px rgba(18,60,110,.1)}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;min-width:560px}
+  th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px}
+  td{padding:11px 14px;border-bottom:1px solid #e8eef5;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fafd}
+  tr:last-child td{border-bottom:none}
+
+  .video-box{background:linear-gradient(135deg,#0b2a4d,var(--navy));color:#fff;border-radius:16px;padding:28px;text-align:center;margin:26px 0;border:2px dashed rgba(255,213,74,.5)}
+  .video-box .play{font-size:2.4rem}
+  .video-box h4{color:var(--yellow);margin:8px 0 6px}
+  .video-box p{color:#c9d9ec;font-size:.9rem;margin:0}
+  .video-box small{color:#9db8dd}
+
+  .nav-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:40px 0 10px}
+
+  .quiz-section{background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(18,60,110,.12);padding:34px;margin:56px 0;border-top:8px solid var(--green)}
+  .quiz-section h2{color:var(--navy);font-size:1.5rem;margin-bottom:6px}
+  .quiz-meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 26px}
+  .chip{background:var(--sky);color:var(--navy);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px}
+  fieldset{border:2px solid #dbe7f3;border-radius:14px;padding:20px;margin-bottom:24px}
+  legend{font-weight:800;color:var(--navy);padding:0 10px;font-size:1.02rem}
+  .q{margin-bottom:18px;padding-bottom:14px;border-bottom:1px dashed #dbe7f3}
+  .q:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .q-text{font-weight:700;margin-bottom:8px}
+  .opt{display:block;padding:8px 12px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:var(--sky)}
+  .opt input{margin-right:10px}
+  textarea{width:100%;min-height:90px;border:2px solid #dbe7f3;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+  textarea:focus,input:focus,select:focus{outline:none;border-color:var(--blue)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.f{font-weight:700;font-size:.88rem;color:var(--navy);display:block;margin-bottom:4px}
+  input[type=text],input[type=number],input[type=date],select{width:100%;border:2px solid #dbe7f3;border-radius:10px;padding:10px 12px;font:inherit}
+  .req{color:var(--red)}
+  .score-panel{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:16px;padding:26px;text-align:center;margin:26px 0}
+  .score-panel .big{font-size:3.2rem;font-weight:900;color:var(--yellow);line-height:1}
+  .score-panel .breakdown{margin-top:8px;font-size:.95rem;color:#dce9fb}
+  .score-panel .pred{display:inline-block;margin-top:10px;background:var(--green);padding:6px 18px;border-radius:999px;font-weight:800}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  #statusMsg{margin-top:16px;text-align:center;font-weight:700;min-height:24px}
+  #statusMsg.ok{color:var(--green)} #statusMsg.err{color:var(--red)} #statusMsg.wait{color:var(--orange)}
+
+  footer{background:#0b2a4d;color:#c9d9ec;text-align:center;padding:28px 0;font-size:.88rem;margin-top:60px}
+  footer a{color:var(--yellow)}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}.quiz-section{padding:20px}}
+
+  @media print{
+    .navbar,.hero-actions,.nav-bottom,.quiz-actions,.no-print,.video-box{display:none!important}
+    .chapter-hero{background:#fff;color:#000;padding:20px 0}
+    .chapter-hero p,.chapter-badge{color:#000}
+    .quiz-section{box-shadow:none;border:none;padding:0}
+    body{background:#fff}
+    .box{box-shadow:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ================================================================
+     📌 CATATAN FORMSUBMIT.CO:
+     1. Aktivasi sudah dilakukan melalui submisi pertama (1.html).
+        Semua jawaban Pertemuan 7 langsung masuk sebagai email baru.
+     2. Email dikirim dengan _template=table → rapi berbasis tabel.
+     3. Ganti "index.html" di bawah jika nama file landing Anda
+        "Index.html" (huruf kapital) dan hosting Anda case-sensitive.
+================================================================ -->
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">🏅 PJOK <span>Pertemuan 7</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="respon-pembaca.html" target="_blank" rel="noopener" class="nav-resp">💬 Respon Pembaca</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="chapter-hero">
+  <div class="container">
+    <span class="chapter-badge">🦘 PERTEMUAN 7 • BAB 4</span>
+    <h1>Atletik: Lompat Jauh</h1>
+    <p>Menguasai empat fase fundamental lompat jauh: <strong>awalan</strong>, <strong>tolakan</strong>, <strong>melayang</strong>, dan <strong>pendaratan</strong> — serta memahami tiga gaya lompat jauh dan teknik pengukuran yang benar.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="index.html#toc">← Kembali ke Daftar Bab</a>
+      <a class="btn btn-ghost" href="#sub1">Mulai Membaca ↓</a>
+      <a class="btn btn-green" href="#uji">📋 Ke Uji Formatif</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MATERI ================= -->
+<main class="container content">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Lompat jauh (long jump) adalah nomor atletik yang mengombinasikan <strong>kecepatan sprint</strong> dengan <strong>daya ledak otot tungkai</strong> untuk menghasilkan lompatan sejauh mungkin ke bak pasir. Berbeda dengan lompat tinggi yang menantang batas vertikal, lompat jauh menantang batas horizontal — di mana atlet harus mengubah momentum lari menjadi gaya angkat dan dorongan ke depan dalam sepersekian detik.</p>
+<p>Lompat jauh adalah salah satu nomor tertua dalam sejarah Olimpiade, dipertandingkan sejak Olimpiade kuno di Yunani (708 SM) dan kembali dihidupkan pada Olimpiade modern Athena 1896. Di Indonesia, lompat jauh menjadi nomor unggulan di PON dan SEA Games, dengan atlet-atlet seperti <strong>Maria Natalia Londa</strong> (peraih medali emas Asian Games 2014) yang membuktikan bahwa atlet lompat jauh Indonesia mampu bersaing di level Asia.</p>
+<p>Pertemuan 7 ini mengupas empat fase fundamental lompat jauh: <strong>awalan (approach run)</strong> yang menentukan kecepatan optimal, <strong>tolakan (take-off)</strong> yang mengubah kecepatan horizontal menjadi vertikal, <strong>melayang (flight)</strong> dengan tiga gaya (jongkok, menggantung, berjalan di udara), dan <strong>pendaratan (landing)</strong> yang memaksimalkan jarak pengukuran. Keempat fase ini adalah satu kesatuan — kesalahan pada satu fase akan mengurangi jarak lompatan secara signifikan (Hay, 1993).</p>
+
+<div class="box key">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><strong>Lompat Jauh:</strong> Nomor atletik yang mengukur jarak lompatan horizontal dari papan tolakan hingga titik pendaratan terdekat di bak pasir.</p>
+  <p><strong>Papan Tolakan:</strong> Papan kayu selebar 20 cm yang ditanam 1 meter dari tepi bak pasir; atlet harus tolakan sebelum melewati garis depan papan.</p>
+  <p><strong>Empat Fase:</strong> Awalan (sprint terkontrol) → Tolakan (tolakan satu kaki) → Melayang (gerakan di udara) → Pendaratan (kedua kaki di bak pasir).</p>
+  <p><strong>Tiga Gaya Melayang:</strong> Gaya jongkok (sail), gaya menggantung (hang style), dan gaya berjalan di udara (hitch-kick) — gaya hitch-kick adalah yang paling efektif untuk jarak jauh.</p>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 1: Lompatan yang "Hilang" 30 cm</h4>
+  <p>Pada kejuaraan provinsi, seorang atlet lompat jauh SMP memiliki kecepatan awalan yang sangat baik — sprint 40 m-nya tercepat di kelas. Namun, jarak lompatannya hanya 4,2 meter, jauh di bawah potensi sebenarnya. Setelah dianalisis lewat video, guru menemukan dua masalah: (1) atlet melakukan tolakan dengan kaki yang salah (kaki non-dominan), dan (2) saat melayang, ia tidak melakukan gerakan apa pun (hanya "jatuh" ke bak pasir). Setelah 6 minggu latihan tolakan dengan kaki dominan dan latihan gaya hitch-kick, jarak lompatannya meningkat menjadi 5,1 meter — peningkatan hampir 1 meter!</p>
+  <p><strong>Pembelajaran:</strong> Kecepatan awalan saja tidak cukup. Teknik tolakan dan gerakan melayang adalah pengali yang menentukan seberapa banyak kecepatan horizontal diubah menjadi jarak lompatan.</p>
+</div>
+
+<div class="box reflect">
+  <h4>💭 Refleksi untuk Konteks Indonesia</h4>
+  <p>Tidak semua sekolah memiliki bak pasir lompat jauh yang standar. Jangan khawatir — teknik lompat jauh bisa dilatih dengan modifikasi: bak pasir diganti dengan matras busa atau tumpukan pasir di halaman; papan tolakan diganti dengan garis kapur; awalan bisa dilatih di lapangan apa pun. Yang paling penting: pahami prinsip biomekanika (kecepatan × sudut tolakan = jarak), lalu terapkan di mana pun Anda berada. Banyak atlet lompat jauh Indonesia lahir dari lapangan tanah, bukan stadion ber-AC.</p>
+</div>
+
+<!-- 7.1 -->
+<h2 class="sec" id="sub1">7.1 Hakikat dan Fakta Dasar Lompat Jauh</h2>
+<p>Lompat jauh adalah nomor atletik yang menguji <strong>kecepatan, daya ledak, koordinasi, dan teknik</strong> secara bersamaan. Berbeda dengan sprint yang murni mengandalkan kecepatan, lompat jauh memerlukan atlet untuk mengubah kecepatan horizontal menjadi gaya angkat vertikal pada momen tolakan, lalu mempertahankan momentum di udara sebelum mendarat sejauh mungkin.</p>
+
+<h3>7.1.1 Fakta dan Spesifikasi Dasar</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Komponen</th><th>Spesifikasi (World Athletics/PASI)</th></tr>
+  <tr><td>Lintasan awalan</td><td>Panjang minimal 40 m; lebar 1,22 m ± 0,01 m</td></tr>
+  <tr><td>Papan tolakan</td><td>Panjang 1,22 m; lebar 20 cm; tebal 10 cm; dicat putih; ditanam 1 m dari tepi bak pasir</td></tr>
+  <tr><td>Plastisin (indikator foul)</td><td>Dipasang di depan papan tolakan untuk mendeteksi jika kaki atlet melewati garis</td></tr>
+  <tr><td>Bak pasir</td><td>Lebar 2,75 m; panjang minimal 9 m; permukaan pasir rata dengan papan tolakan</td></tr>
+  <tr><td>Pengukuran</td><td>Dari garis depan papan tolakan hingga <strong>titik pendaratan terdekat</strong> (bukan terjauh) di bak pasir</td></tr>
+  <tr><td>Jumlah percobaan</td><td>6 kali lompatan (3 kualifikasi + 3 final); diambil jarak terbaik</td></tr>
+  <tr><td>Foul</td><td>Kaki tolakan melewati garis depan papan; tolakan di luar papan; menyentuh tanah di luar bak pasir saat melayang</td></tr>
+  <tr><td>Rekor dunia putra</td><td>Mike Powell (USA) — 8,95 m (Tokyo, 1991) — memecahkan rekor Bob Beamon 1968</td></tr>
+  <tr><td>Rekor dunia putri</td><td>Galina Chistyakova (URS) — 7,52 m (Leningrad, 1988)</td></tr>
+  <tr><td>Induk organisasi</td><td>Dunia: <strong>World Athletics</strong> (dulu IAAF, berdiri 1912) • Indonesia: <strong>PASI</strong> (Persatuan Atletik Seluruh Indonesia, berdiri 3 September 1950)</td></tr>
+</table>
+</div>
+
+<h3>7.1.2 Biomekanika Lompat Jauh</h3>
+<p>Lompat jauh adalah aplikasi biomekanika proyektil. Tiga faktor utama yang menentukan jarak lompatan (Hay, 1993):</p>
+<ul>
+  <li><strong>Kecepatan horizontal saat tolakan:</strong> Menyumbang ~70% dari jarak lompatan. Semakin cepat awalan, semakin jauh lompatan — asalkan teknik tolakan benar.</li>
+  <li><strong>Sudut tolakan:</strong> Sudut optimal adalah 18–22° (bukan 45° seperti proyektil ideal, karena atlet harus mempertahankan kecepatan horizontal).</li>
+  <li><strong>Tinggi pusat massa saat tolakan:</strong> Atlet yang lebih tinggi memiliki keuntungan mekanis karena pusat massa sudah lebih tinggi dari tanah.</li>
+</ul>
+
+<div class="table-wrap">
+<table>
+  <tr><th>Faktor</th><th>Kontribusi terhadap Jarak</th><th>Cara Melatih</th></tr>
+  <tr><td>Kecepatan awalan</td><td>~70%</td><td>Sprint 30–40 m, latihan akselerasi</td></tr>
+  <tr><td>Sudut &amp; kekuatan tolakan</td><td>~20%</td><td>Latihan plyometric, bounding, box jump</td></tr>
+  <tr><td>Teknik melayang &amp; pendaratan</td><td>~10%</td><td>Latihan gaya hitch-kick, pendaratan di bak pasir</td></tr>
+</table>
+</div>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Biomekanika Lompat Jauh — Analisis Mike Powell 8,95 m</h4>
+  <p>Slow-motion analisis teknik awalan, tolakan, melayang, dan pendaratan pemegang rekor dunia.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 7.2 -->
+<h2 class="sec">7.2 Fase 1: Awalan (Approach Run)</h2>
+<p>Awalan adalah <strong>sprint terkontrol</strong> yang bertujuan mencapai kecepatan optimal tepat di papan tolakan. Awalan yang baik bukan sekadar "lari kencang" — ia harus terukur, konsisten, dan memungkinkan atlet melakukan tolakan dengan kaki yang tepat pada posisi yang tepat.</p>
+
+<h3>7.2.1 Panjang dan Ritme Awalan</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Level Atlet</th><th>Panjang Awalan</th><th>Jumlah Langkah</th><th>Karakteristik</th></tr>
+  <tr><td>Pemula / Sekolah</td><td>15–20 m</td><td>8–10 langkah</td><td>Fokus pada konsistensi, bukan kecepatan maksimal</td></tr>
+  <tr><td>Atlet Regional</td><td>20–30 m</td><td>12–16 langkah</td><td>Kecepatan 85–90% dari maksimal</td></tr>
+  <tr><td>Atlet Elite</td><td>35–45 m</td><td>18–22 langkah</td><td>Kecepatan 95–100% dari maksimal; ritme sangat konsisten</td></tr>
+</table>
+</div>
+
+<h3>7.2.2 Teknik Awalan yang Benar</h3>
+<ol>
+  <li><strong>Posisi start:</strong> Berdiri di belakang garis start awalan; kaki dominan di depan (kaki yang akan digunakan untuk tolakan).</li>
+  <li><strong>Fase akselerasi:</strong> 5–8 langkah pertama adalah akselerasi progresif — tubuh condong 45°, langkah pendek dan cepat.</li>
+  <li><strong>Fase kecepatan maksimal:</strong> Setelah akselerasi, tubuh tegak, langkah panjang dan frekuensi tinggi.</li>
+  <li><strong>Fase persiapan tolakan:</strong> 2–3 langkah terakhir, atlet "menyiapkan" kaki tolakan — langkah sedikit lebih panjang untuk mempersiapkan tolakan.</li>
+  <li><strong>Konsistensi:</strong> Setiap awalan harus menghasilkan posisi kaki tolakan yang sama di papan — latih dengan menandai titik start dan menghitung langkah.</li>
+</ol>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan Umum Awalan</h4>
+  <ul>
+    <li><strong>Awalan tidak konsisten:</strong> Titik start berubah-ubah → kaki tolakan tidak pas di papan → foul atau tolakan buruk.</li>
+    <li><strong>Terlalu cepat di awal:</strong> Kelelahan sebelum papan tolakan → kecepatan turun.</li>
+    <li><strong>Terlalu lambat di awal:</strong> Kecepatan maksimal tidak tercapai → jarak lompatan pendek.</li>
+    <li><strong>Melihat papan tolakan:</strong> Kepala menunduk → ritme langkah terganggu.</li>
+    <li><strong>Tidak menghitung langkah:</strong> Mengandalkan "feeling" saja → inkonsisten.</li>
+  </ul>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Awalan</h4>
+  <ol>
+    <li><strong>Latihan ritme:</strong> Lari awalan tanpa tolakan, fokus pada konsistensi langkah. 10 repetisi.</li>
+    <li><strong>Latihan tanda:</strong> Pasang tanda di tanah setiap 2 langkah untuk memastikan ritme konsisten.</li>
+    <li><strong>Latihan "check mark":</strong> Tandai titik di mana atlet harus mencapai kecepatan tertentu (mis. 10 langkah dari papan).</li>
+    <li><strong>Rekam video:</strong> Analisis apakah kaki tolakan selalu mendarat di papan dengan konsisten.</li>
+  </ol>
+</div>
+
+<!-- 7.3 -->
+<h2 class="sec">7.3 Fase 2: Tolakan (Take-Off)</h2>
+<p>Tolakan adalah <strong>fase paling kritis</strong> dalam lompat jauh. Dalam waktu ~0,10–0,20 detik, atlet harus mengubah kecepatan horizontal menjadi gaya angkat vertikal tanpa kehilangan terlalu banyak momentum ke depan. Tolakan yang buruk akan "membunuh" lompatan, betapapun cepatnya awalan.</p>
+
+<h3>7.3.1 Teknik Tolakan yang Benar</h3>
+<ol>
+  <li><strong>Kaki tolakan:</strong> Gunakan kaki dominan (kaki yang lebih kuat). Kaki diletakkan <strong>telapak kaki penuh</strong> di papan tolakan — bukan tumit, bukan ujung jari.</li>
+  <li><strong>Lutut:</strong> Lutut kaki tolakan sedikit ditekuk saat mendarat di papan, lalu diluruskan eksplosif untuk mendorong tubuh ke atas-depan.</li>
+  <li><strong>Kaki ayun (swing leg):</strong> Kaki non-tolakan diayun kuat ke depan-atas (lutut setinggi pinggul) untuk membantu mengangkat pusat massa tubuh.</li>
+  <li><strong>Lengan:</strong> Kedua lengan diayun ke atas secara bersamaan (seperti gerakan "double arm drive") untuk menambah gaya angkat.</li>
+  <li><strong>Sudut tolakan:</strong> Tubuh condong sedikit ke belakang (~18–22°) saat tolakan — bukan tegak lurus, bukan condong ke depan.</li>
+  <li><strong>Mata:</strong> Tatap lurus ke depan atau sedikit ke atas — jangan menunduk.</li>
+</ol>
+
+<h3>7.3.2 Latihan Tolakan</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Latihan</th><th>Deskripsi</th><th>Tujuan</th></tr>
+  <tr><td><strong>Bounding</strong></td><td>Lari dengan langkah lebar, setiap langkah adalah lompatan dari satu kaki ke kaki lainnya</td><td>Melatih daya ledak tolakan dan koordinasi kaki ayun</td></tr>
+  <tr><td><strong>Box Jump</strong></td><td>Melompat ke atas kotak/peti dengan kedua kaki</td><td>Melatih kekuatan eksplosif tungkai</td></tr>
+  <tr><td><strong>Single-leg hop</strong></td><td>Melompat dengan satu kaki (kaki tolakan) sejauh mungkin</td><td>Melatih kekuatan spesifik kaki tolakan</td></tr>
+  <tr><td><strong>Approach + take-off</strong></td><td>Awalan 6–8 langkah, tolakan di papan, mendarat di bak pasir (tanpa gaya melayang)</td><td>Melatih konsistensi tolakan</td></tr>
+  <tr><td><strong>Plyometric</strong></td><td>Lompat tali, lompat hurdle rendah, depth jump</td><td>Meningkatkan reactive strength</td></tr>
+</table>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 2: Kaki Tolakan yang "Salah"</h4>
+  <p>Seorang siswa SMP selalu melakukan foul (melebihi papan) atau tolakan buruk. Setelah dianalisis, guru menemukan bahwa ia menggunakan kaki kiri untuk tolakan padahal kaki kanannya lebih kuat. Ia "terbiasa" dengan kaki kiri karena sering bermain sepak bola dengan kaki kiri. Guru melatihnya selama 4 minggu untuk beralih ke kaki kanan sebagai kaki tolakan — awalnya canggung, tetapi setelah konsisten, jarak lompatannya meningkat 40 cm.</p>
+  <p><strong>Pembelajaran:</strong> Kaki tolakan haruslah kaki yang lebih kuat, bukan kaki yang "terbiasa". Tes sederhana: lompat satu kaki sejauh mungkin — kaki yang menghasilkan lompatan terjauh adalah kaki tolakan yang ideal.</p>
+</div>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Teknik Tolakan Lompat Jauh yang Benar</h4>
+  <p>Slow-motion analisis kaki tolakan, ayunan kaki, dan ayunan lengan saat take-off.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 7.4 -->
+<h2 class="sec">7.4 Fase 3: Melayang (Flight)</h2>
+<p>Setelah tolakan, atlet memasuki fase melayang di udara. Meskipun jarak horizontal sudah "terkunci" saat tolakan, gerakan melayang yang benar dapat <strong>memaksimalkan jarak pendaratan</strong> dengan menjaga keseimbangan dan mempersiapkan pendaratan optimal. Ada tiga gaya melayang yang diakui dalam lompat jauh.</p>
+
+<h3>7.4.1 Tiga Gaya Melayang</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Gaya</th><th>Nama Lain</th><th>Teknik</th><th>Kelebihan</th><th>Kekurangan</th><th>Cocok Untuk</th></tr>
+  <tr><td><strong>Gaya Jongkok</strong></td><td>Sail style</td><td>Setelah tolakan, kedua kaki ditarik ke depan, badan membungkuk seperti jongkok di udara</td><td>Paling mudah dipelajari; stabil</td><td>Kurang efisien untuk jarak jauh; pusat massa turun cepat</td><td><strong>Pemula</strong>; sekolah; atlet dengan kecepatan sedang</td></tr>
+  <tr><td><strong>Gaya Menggantung</strong></td><td>Hang style</td><td>Setelah tolakan, badan tegak, kedua lengan ke atas, kaki tergantung lurus ke bawah</td><td>Lebih stabil dari sail; mudah dikontrol</td><td>Kurang efektif dari hitch-kick</td><td>Atlet menengah; transisi dari sail ke hitch-kick</td></tr>
+  <tr><td><strong>Gaya Berjalan di Udara</strong></td><td>Hitch-kick</td><td>Setelah tolakan, kaki melakukan gerakan seperti berlari di udara (3–5 langkah udara); lengan berayun berlawanan</td><td>Paling efektif; mempertahankan keseimbangan; memaksimalkan jarak pendaratan</td><td>Paling sulit; butuh koordinasi tinggi</td><td><strong>Atlet advanced</strong>; kompetisi; yang mengutamakan jarak</td></tr>
+</table>
+</div>
+
+<h3>7.4.2 Teknik Gaya Berjalan di Udara (Hitch-Kick) — Paling Efektif</h3>
+<ol>
+  <li><strong>Setelah tolakan:</strong> Kaki tolakan lurus ke belakang, kaki ayun di depan (posisi "split").</li>
+  <li><strong>Langkah udara 1:</strong> Kaki tolakan diayun ke depan, kaki ayun ditarik ke belakang — seperti langkah berlari.</li>
+  <li><strong>Langkah udara 2–3:</strong> Lanjutkan gerakan berlari di udara (total 3–5 langkah tergantung kecepatan).</li>
+  <li><strong>Lengan:</strong> Berayun berlawanan dengan kaki (seperti sprint) untuk menjaga keseimbangan rotasi.</li>
+  <li><strong>Persiapan pendaratan:</strong> 1–2 langkah sebelum mendarat, hentikan gerakan berlari, tarik kedua kaki ke depan.</li>
+</ol>
+
+<div class="box warn">
+  <h4>⚠️ Kesalahan Umum Fase Melayang</h4>
+  <ul>
+    <li><strong>Tidak ada gerakan di udara:</strong> Atlet hanya "jatuh" seperti batu → pendaratan buruk, jarak hilang.</li>
+    <li><strong>Rotasi tubuh terlalu cepat:</strong> Badan berputar ke depan → wajah jatuh ke pasir, jarak terukur pendek.</li>
+    <li><strong>Kaki tidak siap di depan:</strong> Saat pendaratan, kaki masih di belakang → pantat mendarat lebih dulu, jarak terukur dari pantat (bukan kaki).</li>
+    <li><strong>Lengan tidak berayun:</strong> Kehilangan keseimbangan rotasi.</li>
+  </ul>
+</div>
+
+<!-- 7.5 -->
+<h2 class="sec">7.5 Fase 4: Pendaratan (Landing)</h2>
+<p>Pendaratan adalah <strong>fase penentu jarak terukur</strong>. Pengukuran lompat jauh dilakukan dari garis depan papan tolakan hingga <strong>titik pendaratan terdekat</strong> yang dibuat oleh bagian tubuh mana pun di bak pasir. Karena itu, pendaratan yang buruk bisa "menghapus" 20–50 cm jarak lompatan.</p>
+
+<h3>7.5.1 Teknik Pendaratan yang Benar</h3>
+<ol>
+  <li><strong>Persiapan di udara:</strong> 1–2 langkah sebelum mendarat, hentikan gerakan hitch-kick, tarik kedua kaki ke depan.</li>
+  <li><strong>Lutut ditekuk:</strong> Kedua lutut ditekuk, kaki sejajar atau sedikit staggered (satu depan, satu belakang).</li>
+  <li><strong>Lengan:</strong> Lengan diulurkan ke depan untuk membantu keseimbangan dan mencegah badan jatuh ke belakang.</li>
+  <li><strong>Kontak pasir:</strong> Tumit kaki menyentuh pasir lebih dulu, lalu telapak kaki, lalu lutut ditekuk untuk meredam benturan.</li>
+  <li><strong>Badan condong ke depan:</strong> Setelah kaki mendarat, badan condong ke depan (jangan jatuh ke belakang!) agar titik terukur adalah kaki, bukan pantat atau tangan.</li>
+  <li><strong>Keluar dari bak:</strong> Berdiri dan keluar dari bak pasir dari <strong>samping atau depan</strong> — jangan berjalan mundur (akan menghapus jejak dan bisa dianggap foul).</li>
+</ol>
+
+<h3>7.5.2 Pengukuran Lompat Jauh</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Aspek</th><th>Aturan (World Athletics)</th></tr>
+  <tr><td>Titik ukur</td><td>Dari garis depan papan tolakan hingga <strong>titik terdekat</strong> yang dibuat oleh bagian tubuh mana pun di bak pasir</td></tr>
+  <tr><td>Alat ukur</td><td>Pita ukur baja atau alat ukur elektronik; ditarik tegak lurus dari garis papan ke titik terdekat</td></tr>
+  <tr><td>Pembulatan</td><td>Dibulatkan ke bawah ke 1 cm terdekat (mis. 5,239 m → 5,23 m)</td></tr>
+  <tr><td>Jumlah percobaan</td><td>6 kali lompatan; diambil jarak terbaik</td></tr>
+  <tr><td>Foul</td><td>Kaki tolakan melewati garis depan papan; tolakan di luar papan; menyentuh tanah di luar bak pasir saat melayang; keluar bak dari belakang</td></tr>
+</table>
+</div>
+
+<div class="box case">
+  <h4>📖 Studi Kasus 3: Pendaratan yang "Menghapus" 40 cm</h4>
+  <p>Pada kejuaraan kota, seorang siswa melompat dengan teknik yang baik — awalan cepat, tolakan eksplosif, melayang dengan hitch-kick. Namun, saat pendaratan, ia kehilangan keseimbangan dan jatuh ke belakang, sehingga pantatnya mendarat lebih dekat ke papan tolakan daripada kakinya. Pengukuran dilakukan dari pantat (titik terdekat), dan jaraknya hanya 4,6 m — padahal jika pendaratan benar, jaraknya bisa 5,0 m.</p>
+  <p><strong>Pembelajaran:</strong> Pendaratan adalah "penjaga gawang" jarak lompatan. Latihan pendaratan harus sama seriusnya dengan latihan awalan dan tolakan.</p>
+</div>
+
+<div class="box tips">
+  <h4>💡 Tips Latihan Pendaratan</h4>
+  <ol>
+    <li><strong>Pendaratan dari tempat:</strong> Berdiri di tepi bak pasir, lompat ke depan, latih pendaratan dengan kaki di depan dan badan condong ke depan. 10 repetisi.</li>
+    <li><strong>Pendaratan dari lompat kecil:</strong> Lompat dari kotak rendah (30 cm), latih pendaratan dengan lutut ditekuk dan badan condong ke depan.</li>
+    <li><strong>Latihan "reach":</strong> Saat melayang, ulurkan kaki sejauh mungkin ke depan sebelum mendarat — ini menambah jarak 10–20 cm.</li>
+    <li><strong>Latihan keluar bak:</strong> Setelah pendaratan, latih berdiri dan keluar dari bak dari samping — jangan berjalan mundur.</li>
+  </ol>
+</div>
+
+<div class="video-box">
+  <div class="play">🎬</div>
+  <h4>Video: Teknik Pendaratan Lompat Jauh yang Benar</h4>
+  <p>Demonstrasi pendaratan dengan kaki di depan, badan condong, dan cara keluar bak yang benar.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan — (tempel kode embed di sini)</small>
+</div>
+
+<!-- 7.6 -->
+<h2 class="sec">7.6 Peraturan Perlombaan Lompat Jauh</h2>
+<h3>7.6.1 Aturan Penting</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Aspek</th><th>Aturan (World Athletics)</th></tr>
+  <tr><td>Awalan</td><td>Atlet boleh menggunakan lintasan awalan sepanjang minimal 40 m; boleh mulai dari mana saja di lintasan</td></tr>
+  <tr><td>Tolakan</td><td>Harus dilakukan dengan <strong>satu kaki</strong> di papan tolakan; kaki harus mendarat di dalam garis depan papan</td></tr>
+  <tr><td>Foul</td><td>Kaki tolakan melewati garis depan papan (terdeteksi oleh plastisin); tolakan di luar papan; menyentuh tanah di luar bak pasir saat melayang</td></tr>
+  <tr><td>Pendaratan</td><td>Harus mendarat di bak pasir; keluar dari bak dari samping atau depan (bukan mundur)</td></tr>
+  <tr><td>Pengukuran</td><td>Dari garis depan papan tolakan hingga titik terdekat yang dibuat oleh bagian tubuh mana pun di bak pasir</td></tr>
+  <tr><td>Jumlah percobaan</td><td>6 kali lompatan; diambil jarak terbaik</td></tr>
+  <tr><td>Seri</td><td>Jika jarak terbaik sama, diambil jarak kedua terbaik, dst.</td></tr>
+</table>
+</div>
+
+<!-- 7.7 -->
+<h2 class="sec">7.7 Aturan Keselamatan dalam Lompat Jauh</h2>
+<ul>
+  <li><strong>Pemanasan menyeluruh:</strong> 10–15 menit, termasuk jogging, dynamic stretching (leg swing, high knee, butt kick), dan 2–3 stride 50 m. Fokus pada pergelangan kaki, lutut, pinggul, dan punggung bawah.</li>
+  <li><strong>Cek bak pasir:</strong> Pastikan pasir gembur, rata, dan tidak ada benda asing (batu, kaca, paku). Pasir harus dibalik dan diratakan sebelum setiap sesi latihan.</li>
+  <li><strong>Cek papan tolakan:</strong> Pastikan papan tidak licin, tidak retak, dan plastisin terpasang dengan benar.</li>
+  <li><strong>Alas kaki:</strong> Gunakan sepatu spike untuk lintasan sintetis; sepatu lari biasa untuk latihan di aspal/rumput. Jangan lompat dengan sandal atau kaki telanjang di permukaan keras.</li>
+  <li><strong>Progresi beban:</strong> Jangan langsung lompat 100% dari dingin. Mulai dari lompat kecil, naikkan intensitas bertahap.</li>
+  <li><strong>Pendinginan:</strong> Jogging pelan 5 menit + peregangan statis setelah latihan untuk mencegah DOMS.</li>
+  <li><strong>Penanganan cedera:</strong> Untuk keseleo pergelangan kaki atau lutut, terapkan <strong>RICE</strong> (Pertemuan 1) dan konsultasi medis. Untuk nyeri punggung bawah (common pada lompat jauh), istirahat dan peregangan lembut.</li>
+</ul>
+
+<div class="box warn">
+  <h4>⚠️ Cedera Umum Lompat Jauh</h4>
+  <ul>
+    <li><strong>Shin splints:</strong> Nyeri tulang kering akibat tolakan berulang di permukaan keras.</li>
+    <li><strong>Achilles tendinitis:</strong> Peradangan tendon Achilles akibat tolakan eksplosif.</li>
+    <li><strong>Lutut sakit (patellar tendinitis):</strong> Akibat tolakan berulang dengan lutut ditekuk.</li>
+    <li><strong>Nyeri punggung bawah:</strong> Akibat hiper-ekstensi saat tolakan dan pendaratan.</li>
+    <li><strong>Keseleo pergelangan kaki:</strong> Akibat pendaratan yang salah di bak pasir.</li>
+  </ul>
+  <p><strong>Pencegahan:</strong> Pemanasan yang cukup, teknik yang benar, progresi beban yang bijak, sepatu yang layak, dan istirahat yang cukup.</p>
+</div>
+
+<!-- 7.8 -->
+<h2 class="sec">7.8 Program Latihan Lompat Jauh untuk Pemula</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Hari</th><th>Fokus</th><th>Contoh Latihan</th></tr>
+  <tr><td>Senin</td><td>Kecepatan &amp; Awalan</td><td>Sprint 30 m × 6, latihan ritme awalan 10 repetisi</td></tr>
+  <tr><td>Selasa</td><td>Tolakan &amp; Plyometric</td><td>Bounding 20 m × 4, box jump × 10, single-leg hop × 8</td></tr>
+  <tr><td>Rabu</td><td>Istirahat / Recovery</td><td>Stretching, foam rolling, renang ringan</td></tr>
+  <tr><td>Kamis</td><td>Teknik Melayang</td><td>Latihan hitch-kick dari tempat × 10, approach + take-off + hang × 6</td></tr>
+  <tr><td>Jumat</td><td>Pendaratan &amp; Full Jump</td><td>Full approach + jump × 8, fokus pendaratan benar</td></tr>
+  <tr><td>Sabtu</td><td>Simulasi Lomba</td><td>6 kali lompatan dengan pengukuran, ambil jarak terbaik</td></tr>
+  <tr><td>Minggu</td><td>Istirahat Total</td><td>Tidur cukup, nutrisi baik</td></tr>
+</table>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Lompat jauh adalah seni mengoptimalkan empat fase: <strong>awalan</strong> yang cepat dan konsisten, <strong>tolakan</strong> yang eksplosif dengan kaki dominan, <strong>melayang</strong> dengan gaya yang sesuai level (jongkok → menggantung → hitch-kick), dan <strong>pendaratan</strong> yang memaksimalkan jarak terukur. Setiap fase adalah pengali dari fase sebelumnya — awalan cepat × tolakan benar × melayang efisien × pendaratan optimal = lompatan terjauh. Semua itu dibungkus aturan keselamatan: bak pasir yang aman, pemanasan menyeluruh, sepatu yang layak, dan progresi beban yang bijak. Kuasai tekniknya, pahami aturannya, nikmati lompatannya — dan ingat: <em>lompat jauh bukan sekadar melompat — ia adalah sprint yang diterbangkan.</em></p>
+
+<div class="box ref">
+  <h4>📚 Daftar Pustaka</h4>
+  <ul>
+    <li>Bompa, T. O., &amp; Haff, G. G. (2009). <em>Periodization: Theory and Methodology of Training</em> (5th ed.). Champaign: Human Kinetics.</li>
+    <li>Hay, J. G. (1993). <em>The Biomechanics of Sports Techniques</em> (4th ed.). Englewood Cliffs: Prentice Hall.</li>
+    <li>PASI. (2020). <em>Peraturan Perlombaan Atletik Indonesia</em>. Jakarta: Persatuan Atletik Seluruh Indonesia.</li>
+    <li>World Athletics. (2023). <em>Competition Rules 2023</em>. Monaco: World Athletics.</li>
+    <li>Yessis, M. (2009). <em>Explosive Running</em>. New York: McGraw-Hill.</li>
+  </ul>
+</div>
+
+<div class="nav-bottom">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="6.html">← Pertemuan 6: Lari Jarak Pendek</a>
+  <a class="btn btn-green" href="8.html">Pertemuan 8: Evaluasi Tengah Semester (UTS) →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section class="quiz-section" id="uji">
+  <h2>📋 Uji Formatif 7: Atletik — Lompat Jauh</h2>
+  <div class="quiz-meta">
+    <span class="chip">📝 Bagian A: PG — 10 soal (skor 10/soal)</span>
+    <span class="chip">✍️ Bagian B: Essay — 5 soal (skor 20/soal)</span>
+    <span class="chip">📚 Materi: Awalan, tolakan, melayang, dan pendaratan</span>
+  </div>
+  <p style="color:var(--red);font-weight:700">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</p>
+
+  <form id="ujiForm" action="https://formsubmit.co/da5470866@gmail.com" method="POST">
+    <!-- Hidden FormSubmit config -->
+    <input type="hidden" name="_subject" id="f_subject" value="Hasil Uji Formatif Pertemuan 7 PJOK">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_honey" style="display:none">
+    <input type="hidden" name="skor_pg" id="f_skorpg">
+    <input type="hidden" name="skor_essay" id="f_skoresay">
+    <input type="hidden" name="nilai_akhir" id="f_nilai">
+    <input type="hidden" name="predikat" id="f_pred">
+    <input type="hidden" name="waktu_submit" id="f_waktu">
+
+    <fieldset>
+      <legend>📋 Data Peserta Didik</legend>
+      <div class="grid2">
+        <div><label class="f">Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama_Lengkap" id="d_nama" placeholder="Nama lengkap"></div>
+        <div><label class="f">NIS / NISN <span class="req">*</span></label><input type="text" name="NIS_NISN" id="d_nis" placeholder="Nomor induk siswa"></div>
+        <div><label class="f">Kelas <span class="req">*</span></label>
+          <select name="Kelas" id="d_kelas">
+            <option value="">— Pilih Kelas —</option>
+            <option>VII</option><option>VIII</option><option>IX</option>
+            <option>X</option><option>XI</option><option>XII</option>
+          </select>
+        </div>
+        <div><label class="f">Asal Sekolah <span class="req">*</span></label><input type="text" name="Sekolah" id="d_sekolah" placeholder="Nama sekolah"></div>
+        <div><label class="f">Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal_Ujian" id="d_tanggal"></div>
+        <div><label class="f">Nomor Absen</label><input type="number" name="No_Absen" id="d_absen" placeholder="Opsional" min="1"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A — Pilihan Ganda</legend>
+      <div class="q"><div class="q-text">1. Induk organisasi atletik di Indonesia adalah...</div>
+        <label class="opt"><input type="radio" name="pg1" value="a"> a. PSSI</label>
+        <label class="opt"><input type="radio" name="pg1" value="b"> b. PASI</label>
+        <label class="opt"><input type="radio" name="pg1" value="c"> c. PERBASI</label>
+        <label class="opt"><input type="radio" name="pg1" value="d"> d. PBVSI</label></div>
+      <div class="q"><div class="q-text">2. Rekor dunia lompat jauh putra saat ini dipegang oleh...</div>
+        <label class="opt"><input type="radio" name="pg2" value="a"> a. Usain Bolt</label>
+        <label class="opt"><input type="radio" name="pg2" value="b"> b. Bob Beamon</label>
+        <label class="opt"><input type="radio" name="pg2" value="c"> c. Mike Powell</label>
+        <label class="opt"><input type="radio" name="pg2" value="d"> d. Carl Lewis</label></div>
+      <div class="q"><div class="q-text">3. Lebar papan tolakan lompat jauh adalah...</div>
+        <label class="opt"><input type="radio" name="pg3" value="a"> a. 10 cm</label>
+        <label class="opt"><input type="radio" name="pg3" value="b"> b. 20 cm</label>
+        <label class="opt"><input type="radio" name="pg3" value="c"> c. 30 cm</label>
+        <label class="opt"><input type="radio" name="pg3" value="d"> d. 50 cm</label></div>
+      <div class="q"><div class="q-text">4. Fase lompat jauh yang bertujuan mencapai kecepatan optimal tepat di papan tolakan adalah...</div>
+        <label class="opt"><input type="radio" name="pg4" value="a"> a. Tolakan</label>
+        <label class="opt"><input type="radio" name="pg4" value="b"> b. Melayang</label>
+        <label class="opt"><input type="radio" name="pg4" value="c"> c. Awalan</label>
+        <label class="opt"><input type="radio" name="pg4" value="d"> d. Pendaratan</label></div>
+      <div class="q"><div class="q-text">5. Kaki yang digunakan untuk tolakan sebaiknya adalah...</div>
+        <label class="opt"><input type="radio" name="pg5" value="a"> a. Kaki non-dominan</label>
+        <label class="opt"><input type="radio" name="pg5" value="b"> b. Kaki yang lebih lemah</label>
+        <label class="opt"><input type="radio" name="pg5" value="c"> c. Kaki dominan (lebih kuat)</label>
+        <label class="opt"><input type="radio" name="pg5" value="d"> d. Kedua kaki bersamaan</label></div>
+      <div class="q"><div class="q-text">6. Gaya melayang yang paling efektif untuk jarak jauh tetapi paling sulit dipelajari adalah...</div>
+        <label class="opt"><input type="radio" name="pg6" value="a"> a. Gaya jongkok (sail)</label>
+        <label class="opt"><input type="radio" name="pg6" value="b"> b. Gaya menggantung (hang)</label>
+        <label class="opt"><input type="radio" name="pg6" value="c"> c. Gaya berjalan di udara (hitch-kick)</label>
+        <label class="opt"><input type="radio" name="pg6" value="d"> d. Gaya bebas</label></div>
+      <div class="q"><div class="q-text">7. Pengukuran lompat jauh dilakukan dari...</div>
+        <label class="opt"><input type="radio" name="pg7" value="a"> a. Garis belakang papan tolakan hingga titik terjauh di bak pasir</label>
+        <label class="opt"><input type="radio" name="pg7" value="b"> b. Garis depan papan tolakan hingga titik terdekat di bak pasir</label>
+        <label class="opt"><input type="radio" name="pg7" value="c"> c. Titik start awalan hingga titik pendaratan</label>
+        <label class="opt"><input type="radio" name="pg7" value="d"> d. Garis depan papan tolakan hingga titik terjauh di bak pasir</label></div>
+      <div class="q"><div class="q-text">8. Sudut tolakan optimal dalam lompat jauh adalah sekitar...</div>
+        <label class="opt"><input type="radio" name="pg8" value="a"> a. 10–15°</label>
+        <label class="opt"><input type="radio" name="pg8" value="b"> b. 18–22°</label>
+        <label class="opt"><input type="radio" name="pg8" value="c"> c. 45°</label>
+        <label class="opt"><input type="radio" name="pg8" value="d"> d. 60–70°</label></div>
+      <div class="q"><div class="q-text">9. Yang BUKAN merupakan foul dalam lompat jauh adalah...</div>
+        <label class="opt"><input type="radio" name="pg9" value="a"> a. Kaki tolakan melewati garis depan papan</label>
+        <label class="opt"><input type="radio" name="pg9" value="b"> b. Tolakan di luar papan</label>
+        <label class="opt"><input type="radio" name="pg9" value="c"> c. Mendarat dengan kedua kaki di bak pasir</label>
+        <label class="opt"><input type="radio" name="pg9" value="d"> d. Menyentuh tanah di luar bak pasir saat melayang</label></div>
+      <div class="q"><div class="q-text">10. Jumlah percobaan lompat jauh dalam satu perlombaan adalah...</div>
+        <label class="opt"><input type="radio" name="pg10" value="a"> a. 3 kali</label>
+        <label class="opt"><input type="radio" name="pg10" value="b"> b. 4 kali</label>
+        <label class="opt"><input type="radio" name="pg10" value="c"> c. 5 kali</label>
+        <label class="opt"><input type="radio" name="pg10" value="d"> d. 6 kali</label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B — Essay</legend>
+      <div class="q"><div class="q-text">1. Jelaskan empat fase lompat jauh (awalan, tolakan, melayang, pendaratan) beserta tujuan dan teknik kunci setiap fase!</div>
+        <textarea name="essay1" id="e1" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">2. Bandingkan tiga gaya melayang (jongkok, menggantung, berjalan di udara) beserta kelebihan, kekurangan, dan kapan masing-masing paling tepat digunakan!</div>
+        <textarea name="essay2" id="e2" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">3. Jelaskan teknik tolakan yang benar, termasuk posisi kaki, lutut, kaki ayun, lengan, dan sudut tubuh!</div>
+        <textarea name="essay3" id="e3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">4. Rancang satu latihan sederhana untuk meningkatkan teknik pendaratan lompat jauh di sekolah, beserta indikator keberhasilannya!</div>
+        <textarea name="essay4" id="e4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="q-text">5. Analisis kasus: seorang atlet memiliki kecepatan awalan sangat baik tetapi jarak lompatannya pendek. Kaitkan dengan kemungkinan kesalahan pada fase tolakan, melayang, atau pendaratan, dan tawarkan solusinya!</div>
+        <textarea name="essay5" id="e5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="score-panel" id="scorePanel">
+      <div style="font-size:.9rem;letter-spacing:1px;opacity:.85">HASIL UJI FORMATIF</div>
+      <div class="big" id="nilaiBig">0</div>
+      <div class="breakdown">Bagian A (PG): <span id="skorA">0</span>/100 &nbsp;|&nbsp; Bagian B (Essay): <span id="skorB">0</span>/100</div>
+      <div class="pred" id="predikat" style="display:none"></div>
+      <div style="font-size:.78rem;margin-top:10px;color:#c9d9ec">*Skor essay bersifat estimasi otomatis; nilai final ditetapkan guru.</div>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn btn-green" id="btnKirim">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+      <button type="button" class="btn btn-blue" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-gray" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-red" id="btnEmail">✉️ KIRIM EMAIL DOSEN/GURU</button>
+      <button type="button" class="btn btn-primary" id="btnReset" style="background:var(--yellow);color:var(--navy)">🔄 MULAI ULANG</button>
+    </div>
+    <div id="statusMsg"></div>
+  </form>
+</section>
+
+<div class="nav-bottom" style="margin-bottom:20px">
+  <a class="btn btn-blue" href="index.html#toc">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-gray" href="6.html">← Pertemuan 6: Lari Jarak Pendek</a>
+  <a class="btn btn-green" href="8.html">Pertemuan 8: Evaluasi Tengah Semester (UTS) →</a>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="thn">2026</span> DIEGO ARMANDO FAJRI — ABI CENTER | <a href="mailto:da5470866@gmail.com">da5470866@gmail.com</a></p>
+    <p style="font-style:italic;color:#9db8dd;margin-top:8px">"Lompat jauh bukan sekadar melompat — ia adalah sprint yang diterbangkan."</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('thn').textContent = new Date().getFullYear();
+
+/* ================= KUNCI JAWABAN & PENSKORAN ================= */
+const KUNCI_PG = {pg1:'b',pg2:'c',pg3:'b',pg4:'c',pg5:'c',pg6:'c',pg7:'b',pg8:'b',pg9:'c',pg10:'d'};
+const KEYWORD_ESSAY = {
+  essay1:['awalan','tolakan','melayang','pendaratan','fase','kecepatan','optimal','kaki','dominan','gaya','jongkok','hitch','kick','bak','pasir','papan','tolakan'],
+  essay2:['jongkok','sail','menggantung','hang','berjalan','udara','hitch','kick','efektif','mudah','sulit','pemula','advanced','jarak','kelebihan','kekurangan'],
+  essay3:['tolakan','kaki','dominan','telapak','lutut','ditekuk','lurus','ayun','lengan','atas','sudut','18-22','condong','eksplosif'],
+  essay4:['latihan','pendaratan','kaki','depan','lutut','tekuk','badan','condong','bak','pasir','indikator','jarak','ukur','titik','terdekat'],
+  essay5:['kecepatan','awalan','baik','jarak','pendek','tolakan','melayang','pendaratan','kesalahan','solusi','latihan','teknik','kaki','dominan','hitch','kick']
+};
+
+function getVal(id){return document.getElementById(id).value.trim()}
+function getRadio(name){const el=document.querySelector(`input[name="${name}"]:checked`);return el?el.value:''}
+
+function validateAll(){
+  const data=[['d_nama','Nama Lengkap'],['d_nis','NIS/NISN'],['d_kelas','Kelas'],['d_sekolah','Asal Sekolah'],['d_tanggal','Tanggal Ujian']];
+  for(const [id,label] of data){ if(!getVal(id)){ alert('⚠️ Mohon isi: '+label); document.getElementById(id).focus(); return false; } }
+  for(let i=1;i<=10;i++){ if(!getRadio('pg'+i)){ alert('⚠️ Bagian A belum lengkap! Soal PG nomor '+i+' belum dijawab.'); return false; } }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10){ alert('⚠️ Bagian B belum lengkap! Essay nomor '+i+' terlalu pendek/kosong.'); document.getElementById('e'+i).focus(); return false; } }
+  return true;
+}
+
+function gradeEssay(name){
+  const txt=getVal(name).toLowerCase();
+  const kws=KEYWORD_ESSAY[name];
+  let matches=0; kws.forEach(k=>{ if(txt.includes(k)) matches++; });
+  const lenScore=Math.min(8, Math.floor(txt.length/25));
+  const kwScore=Math.min(12, matches*2);
+  return Math.min(20, lenScore+kwScore);
+}
+
+let hasil={pg:0,essay:0,akhir:0,pred:''};
+
+function grade(){
+  let pg=0;
+  for(let i=1;i<=10;i++){ if(getRadio('pg'+i)===KUNCI_PG['pg'+i]) pg+=10; }
+  let es=0; for(let i=1;i<=5;i++){ es+=gradeEssay('essay'+i); }
+  const akhir=Math.round((pg+es)/2);
+  hasil={pg,essay:es,akhir,pred: akhir>=85?'Sangat Baik 🏅': akhir>=70?'Baik 👍': akhir>=60?'Cukup 🙂':'Perlu Remedial 📚'};
+  document.getElementById('nilaiBig').textContent=akhir;
+  document.getElementById('skorA').textContent=pg;
+  document.getElementById('skorB').textContent=es;
+  const p=document.getElementById('predikat'); p.textContent=hasil.pred; p.style.display='inline-block';
+  p.style.background= akhir>=70?'var(--green)': akhir>=60?'var(--orange)':'var(--red)';
+}
+
+function fillHidden(){
+  document.getElementById('f_subject').value=`🏅 Uji Formatif Pertemuan 7 (PJOK) — ${getVal('d_nama')} — Kelas ${getVal('d_kelas')} — Nilai ${hasil.akhir}`;
+  document.getElementById('f_skorpg').value=hasil.pg;
+  document.getElementById('f_skoresay').value=hasil.essay;
+  document.getElementById('f_nilai').value=hasil.akhir;
+  document.getElementById('f_pred').value=hasil.pred;
+  document.getElementById('f_waktu').value=new Date().toLocaleString('id-ID');
+}
+
+function setStatus(msg,cls){const s=document.getElementById('statusMsg');s.textContent=msg;s.className=cls;}
+
+document.getElementById('btnKirim').addEventListener('click', async ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('⏳ Mengirim jawaban ke guru (da5470866@gmail.com)...','wait');
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/da5470866@gmail.com',{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(document.getElementById('ujiForm'))
+    });
+    if(res.ok){ setStatus('✅ Jawaban terkirim! Hasil di atas adalah skor Anda. Terima kasih.','ok'); }
+    else{ throw new Error('Gagal'); }
+  }catch(e){
+    setStatus('⚠️ Hasil dihitung, namun pengiriman email gagal. Coba tombol "KIRIM EMAIL DOSEN/GURU" atau periksa koneksi.','err');
+  }
+});
+
+document.getElementById('btnPdf').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  setStatus('💡 Pada dialog print, pilih "Save as PDF" untuk menyimpan sebagai PDF.','wait');
+  setTimeout(()=>window.print(),350);
+});
+
+document.getElementById('btnSkor').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade();
+  const t=`==========================================
+LAPORAN SKOR UJI FORMATIF — PERTEMUAN 7
+Lompat Jauh — Buku PJOK | Diego Armando Fajri
+==========================================
+Nama      : ${getVal('d_nama')}
+NIS/NISN  : ${getVal('d_nis')}
+Kelas     : ${getVal('d_kelas')}
+Sekolah   : ${getVal('d_sekolah')}
+Tanggal   : ${getVal('d_tanggal')}
+------------------------------------------
+Bagian A (PG)     : ${hasil.pg}/100
+Bagian B (Essay)  : ${hasil.essay}/100 (estimasi)
+NILAI AKHIR       : ${hasil.akhir}
+Predikat          : ${hasil.pred}
+------------------------------------------
+Dibuat: ${new Date().toLocaleString('id-ID')}
+==========================================`;
+  const blob=new Blob([t],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UjiFormatif7_${getVal('d_nama').replace(/\s+/g,'_')}.txt`;
+  a.click(); URL.revokeObjectURL(a.href);
+  setStatus('📊 File skor berhasil diunduh.','ok');
+});
+
+document.getElementById('btnEmail').addEventListener('click', ()=>{
+  if(!validateAll()) return;
+  grade(); fillHidden();
+  setStatus('📤 Mengirim email ke guru...','wait');
+  document.getElementById('ujiForm').submit();
+});
+
+document.getElementById('btnReset').addEventListener('click', ()=>{
+  if(!confirm('Yakin ingin mengosongkan semua jawaban dan memulai ulang?')) return;
+  document.getElementById('ujiForm').reset();
+  hasil={pg:0,essay:0,akhir:0,pred:''};
+  document.getElementById('nilaiBig').textContent='0';
+  document.getElementById('skorA').textContent='0';
+  document.getElementById('skorB').textContent='0';
+  document.getElementById('predikat').style.display='none';
+  setStatus('🔄 Form dikosongkan. Silakan mulai lagi!','ok');
+  window.scrollTo({top:document.getElementById('uji').offsetTop-70,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
